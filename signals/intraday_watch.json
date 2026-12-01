@@ -1,7 +1,88 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-11-30T20:30:16.093750+00:00",
-  "observations": [],
+  "generated_at_utc": "2026-12-01T16:41:52.161165+00:00",
+  "observations": [
+    {
+      "symbol": "SP500",
+      "bar_start_utc": "2026-12-01T15:30:00+00:00",
+      "events": [
+        "FAILED_HIGH_20H"
+      ],
+      "gap_pct": 0.0,
+      "hourly_move_pct": 0.44,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "WTI_FUT",
+      "bar_start_utc": "2026-12-01T15:00:00+00:00",
+      "events": [
+        "FAILED_HIGH_20H"
+      ],
+      "gap_pct": -0.02,
+      "hourly_move_pct": -0.12,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "BRENT_FUT",
+      "bar_start_utc": "2026-12-01T15:00:00+00:00",
+      "events": [
+        "FAILED_HIGH_20H"
+      ],
+      "gap_pct": -0.01,
+      "hourly_move_pct": -0.1,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "US30Y_BOND_FUT",
+      "bar_start_utc": "2026-12-01T15:00:00+00:00",
+      "events": [
+        "HOURLY_SHOCK_2_5ATR"
+      ],
+      "gap_pct": 0.0,
+      "hourly_move_pct": -0.5,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "US10Y_NOTE_FUT",
+      "bar_start_utc": "2026-12-01T15:00:00+00:00",
+      "events": [
+        "HOURLY_SHOCK_2_5ATR"
+      ],
+      "gap_pct": -0.01,
+      "hourly_move_pct": -0.28,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "USDSEK",
+      "bar_start_utc": "2026-12-01T15:00:00+00:00",
+      "events": [
+        "FAILED_HIGH_20H"
+      ],
+      "gap_pct": -0.01,
+      "hourly_move_pct": 0.14,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "ABB",
+      "bar_start_utc": "2026-12-01T15:00:00+00:00",
+      "events": [
+        "FAILED_HIGH_20H"
+      ],
+      "gap_pct": -0.19,
+      "hourly_move_pct": -0.02,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "MICROSOFT",
+      "bar_start_utc": "2026-12-01T15:30:00+00:00",
+      "events": [
+        "FAILED_LOW_20H"
+      ],
+      "gap_pct": -0.01,
+      "hourly_move_pct": -0.06,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    }
+  ],
   "excluded": {
     "OVX": "STALE_HOURLY",
     "GVZ": "STALE_HOURLY"

@@ -61,7 +61,7 @@
       },
       "final_test": {
         "n": 9,
-        "mean_r": 0.773,
+        "mean_r": 0.957,
         "median_r": -1.0,
         "stops": 5,
         "measured_target_hits": 1,
@@ -1379,7 +1379,7 @@
       "r2_low": 0.881,
       "weekly": {
         "risk": 8.2887,
-        "realized_r": 1.582,
+        "realized_r": 3.241,
         "mfe_r": 5.364,
         "mae_r": 0.934,
         "fixed_r_before_stop": {
@@ -1439,8 +1439,8 @@
     "schema_version": 1,
     "engine": "weekly_pattern_mtf_v2",
     "dataset": {
-      "manifest_sha256": "440ceaf8fecad01825d99d5428e7ebd8a0a26bf728282e40b7c0bacfdfcedec3",
-      "manifest_bytes": 27688
+      "manifest_sha256": "25ce78b595be3755de069b22b22862a0eb17d152dfcf17bcde1d9f143fdceddf",
+      "manifest_bytes": 27619
     },
     "model_version": "rules-v2-corrected-2026-09-30",
     "reproducibility": {
