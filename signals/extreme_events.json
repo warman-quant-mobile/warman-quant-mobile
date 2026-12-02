@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T16:36:15.207756+00:00",
+  "generated_at_utc": "2026-12-02T04:57:22.743326+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,13 +8,43 @@
     "daily_range_atr": 2.5
   },
   "observations": {
+    "WTI_FUT": {
+      "session_date": "2026-12-01",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "UP",
+          "magnitude_pct": 4.79,
+          "subtype": "GAP_CONTINUATION_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        },
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 5.27,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "BRENT_FUT": {
+      "session_date": "2026-12-01",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "DOWN",
+          "magnitude_pct": -4.04,
+          "subtype": "GAP_FADE_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        }
+      ]
+    },
     "VIX": {
-      "session_date": "2026-11-30",
+      "session_date": "2026-12-01",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -7.77,
+          "magnitude_pct": -12.3,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
@@ -27,18 +57,6 @@
           "direction": "DOWN",
           "magnitude_pct": -5.26,
           "note": "Magnitude alone is not an entry signal."
-        }
-      ]
-    },
-    "TESLA": {
-      "session_date": "2026-11-30",
-      "events": [
-        {
-          "type": "GAP",
-          "direction": "UP",
-          "magnitude_pct": 3.75,
-          "subtype": "GAP_FADE_WATCH",
-          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         }
       ]
     }
