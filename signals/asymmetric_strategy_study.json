@@ -3,7 +3,7 @@
   "families": {
     "SP500": {
       "SHOCK_TREND_CONTINUATION": {
-        "events": 26,
+        "events": 25,
         "sample_qualified": false,
         "train": {
           "n": 15,
@@ -13,9 +13,9 @@
           "hit_10r": 0,
           "hit_15r": 0,
           "hit_20r": 0,
-          "p50_mfe": 0.781,
-          "p75_mfe": 3.0,
-          "p90_mfe": 3.662,
+          "p50_mfe": 0.824,
+          "p75_mfe": 3.484,
+          "p90_mfe": 4.106,
           "max_mfe": 7.899,
           "fixed_target_ev": {
             "5": {
@@ -37,64 +37,64 @@
           }
         },
         "oos": {
-          "n": 11,
-          "mean_r": 0.014,
+          "n": 10,
+          "mean_r": 0.116,
           "median_r": -1.0,
           "hit_5r": 0,
           "hit_10r": 0,
           "hit_15r": 0,
           "hit_20r": 0,
-          "p50_mfe": 0.591,
-          "p75_mfe": 2.46,
-          "p90_mfe": 3.875,
+          "p50_mfe": 0.756,
+          "p75_mfe": 2.733,
+          "p90_mfe": 3.919,
           "max_mfe": 4.314,
           "fixed_target_ev": {
             "5": {
-              "mean_r": 0.014,
+              "mean_r": 0.116,
               "wins": 0
             },
             "10": {
-              "mean_r": 0.014,
+              "mean_r": 0.116,
               "wins": 0
             },
             "15": {
-              "mean_r": 0.014,
+              "mean_r": 0.116,
               "wins": 0
             },
             "20": {
-              "mean_r": 0.014,
+              "mean_r": 0.116,
               "wins": 0
             }
           }
         },
         "oos_positive": false,
         "all": {
-          "n": 26,
-          "mean_r": -0.095,
+          "n": 25,
+          "mean_r": -0.059,
           "median_r": -1.0,
           "hit_5r": 1,
           "hit_10r": 0,
           "hit_15r": 0,
           "hit_20r": 0,
-          "p50_mfe": 0.686,
-          "p75_mfe": 2.894,
-          "p90_mfe": 3.814,
+          "p50_mfe": 0.824,
+          "p75_mfe": 3.444,
+          "p90_mfe": 4.138,
           "max_mfe": 7.899,
           "fixed_target_ev": {
             "5": {
-              "mean_r": -0.046,
+              "mean_r": -0.008,
               "wins": 1
             },
             "10": {
-              "mean_r": -0.095,
+              "mean_r": -0.059,
               "wins": 0
             },
             "15": {
-              "mean_r": -0.095,
+              "mean_r": -0.059,
               "wins": 0
             },
             "20": {
-              "mean_r": -0.095,
+              "mean_r": -0.059,
               "wins": 0
             }
           }
@@ -606,7 +606,7 @@
           "hit_15r": 0,
           "hit_20r": 0,
           "p50_mfe": 0.704,
-          "p75_mfe": 2.253,
+          "p75_mfe": 2.229,
           "p90_mfe": 3.261,
           "max_mfe": 10.541,
           "fixed_target_ev": {
@@ -669,7 +669,7 @@
           "hit_15r": 0,
           "hit_20r": 0,
           "p50_mfe": 0.411,
-          "p75_mfe": 2.253,
+          "p75_mfe": 2.229,
           "p90_mfe": 3.302,
           "max_mfe": 10.541,
           "fixed_target_ev": {

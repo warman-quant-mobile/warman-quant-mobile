@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "RESEARCH_ONLY",
-  "generated_at_utc": "2026-12-01T16:39:20.015119+00:00",
+  "generated_at_utc": "2026-12-02T22:05:10.534494+00:00",
   "rules": [
     "turtle_55",
     "volatility_contraction",
@@ -116,7 +116,7 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": -0.211,
+        "mean_realized_r": -0.183,
         "reached_5r_mfe": 1,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -126,7 +126,7 @@
       },
       "rsi2_reversal": {
         "events": 28,
-        "mean_realized_r": 0.045,
+        "mean_realized_r": 0.08,
         "reached_5r_mfe": 3,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -178,17 +178,17 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.204,
+        "mean_realized_r": 0.273,
         "reached_5r_mfe": 1,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
-        "max_mfe_r": 5.876,
+        "max_mfe_r": 6.011,
         "insufficient_sample": true
       },
       "rsi2_reversal": {
         "events": 32,
-        "mean_realized_r": 0.147,
+        "mean_realized_r": 0.155,
         "reached_5r_mfe": 3,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -240,7 +240,7 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.624,
+        "mean_realized_r": 0.661,
         "reached_5r_mfe": 5,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -250,8 +250,8 @@
       },
       "rsi2_reversal": {
         "events": 31,
-        "mean_realized_r": 0.787,
-        "reached_5r_mfe": 4,
+        "mean_realized_r": 0.726,
+        "reached_5r_mfe": 3,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
@@ -302,7 +302,7 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.659,
+        "mean_realized_r": 0.719,
         "reached_5r_mfe": 7,
         "reached_10r_mfe": 1,
         "reached_15r_mfe": 0,
@@ -344,7 +344,7 @@
       },
       "failed_breakout": {
         "events": 28,
-        "mean_realized_r": -0.645,
+        "mean_realized_r": -0.602,
         "reached_5r_mfe": 1,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -364,7 +364,7 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.489,
+        "mean_realized_r": 0.549,
         "reached_5r_mfe": 6,
         "reached_10r_mfe": 3,
         "reached_15r_mfe": 2,
@@ -405,8 +405,8 @@
         "insufficient_sample": true
       },
       "failed_breakout": {
-        "events": 32,
-        "mean_realized_r": -0.176,
+        "events": 33,
+        "mean_realized_r": -0.201,
         "reached_5r_mfe": 1,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -426,7 +426,7 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": -0.126,
+        "mean_realized_r": -0.13,
         "reached_5r_mfe": 2,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -488,7 +488,7 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": -0.102,
+        "mean_realized_r": -0.091,
         "reached_5r_mfe": 2,
         "reached_10r_mfe": 1,
         "reached_15r_mfe": 0,
@@ -498,8 +498,8 @@
       },
       "rsi2_reversal": {
         "events": 22,
-        "mean_realized_r": 0.452,
-        "reached_5r_mfe": 3,
+        "mean_realized_r": 0.478,
+        "reached_5r_mfe": 4,
         "reached_10r_mfe": 2,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
@@ -550,12 +550,12 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": 0.021,
-        "reached_5r_mfe": 3,
-        "reached_10r_mfe": 1,
+        "mean_realized_r": -0.151,
+        "reached_5r_mfe": 2,
+        "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
-        "max_mfe_r": 12.086,
+        "max_mfe_r": 5.723,
         "insufficient_sample": true
       },
       "rsi2_reversal": {
@@ -612,12 +612,12 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.303,
-        "reached_5r_mfe": 1,
+        "mean_realized_r": 0.041,
+        "reached_5r_mfe": 0,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
-        "max_mfe_r": 7.072,
+        "max_mfe_r": 4.884,
         "insufficient_sample": true
       },
       "rsi2_reversal": {
@@ -674,7 +674,7 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": 0.366,
+        "mean_realized_r": 0.367,
         "reached_5r_mfe": 4,
         "reached_10r_mfe": 1,
         "reached_15r_mfe": 0,
@@ -984,12 +984,12 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": -0.1,
+        "mean_realized_r": -0.108,
         "reached_5r_mfe": 0,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
-        "max_mfe_r": 3.855,
+        "max_mfe_r": 3.939,
         "insufficient_sample": true
       },
       "rsi2_reversal": {
@@ -1046,7 +1046,7 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": -0.103,
+        "mean_realized_r": -0.1,
         "reached_5r_mfe": 0,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -1232,7 +1232,7 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": -0.074,
+        "mean_realized_r": -0.057,
         "reached_5r_mfe": 1,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -1294,7 +1294,7 @@
       },
       "time_series_momentum": {
         "events": 37,
-        "mean_realized_r": 0.024,
+        "mean_realized_r": 0.025,
         "reached_5r_mfe": 3,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -1336,7 +1336,7 @@
       },
       "failed_breakout": {
         "events": 33,
-        "mean_realized_r": -0.044,
+        "mean_realized_r": -0.135,
         "reached_5r_mfe": 1,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -1356,8 +1356,8 @@
       },
       "time_series_momentum": {
         "events": 35,
-        "mean_realized_r": 0.526,
-        "reached_5r_mfe": 6,
+        "mean_realized_r": 0.469,
+        "reached_5r_mfe": 5,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
@@ -1366,8 +1366,8 @@
       },
       "rsi2_reversal": {
         "events": 30,
-        "mean_realized_r": 0.928,
-        "reached_5r_mfe": 8,
+        "mean_realized_r": 0.923,
+        "reached_5r_mfe": 7,
         "reached_10r_mfe": 1,
         "reached_15r_mfe": 0,
         "realized_10r": 1,
@@ -1407,8 +1407,8 @@
         "insufficient_sample": true
       },
       "momentum_ignition": {
-        "events": 11,
-        "mean_realized_r": -0.385,
+        "events": 10,
+        "mean_realized_r": -0.323,
         "reached_5r_mfe": 1,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -1418,18 +1418,18 @@
       },
       "time_series_momentum": {
         "events": 37,
-        "mean_realized_r": 0.239,
+        "mean_realized_r": 0.292,
         "reached_5r_mfe": 4,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
-        "max_mfe_r": 6.336,
+        "max_mfe_r": 6.426,
         "insufficient_sample": true
       },
       "rsi2_reversal": {
         "events": 29,
-        "mean_realized_r": 0.889,
-        "reached_5r_mfe": 3,
+        "mean_realized_r": 0.83,
+        "reached_5r_mfe": 2,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
@@ -1480,7 +1480,7 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.314,
+        "mean_realized_r": 0.305,
         "reached_5r_mfe": 5,
         "reached_10r_mfe": 1,
         "reached_15r_mfe": 0,
@@ -1604,22 +1604,22 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.579,
+        "mean_realized_r": 0.557,
         "reached_5r_mfe": 4,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
-        "max_mfe_r": 9.353,
+        "max_mfe_r": 8.505,
         "insufficient_sample": true
       },
       "rsi2_reversal": {
         "events": 27,
-        "mean_realized_r": 0.544,
+        "mean_realized_r": 0.577,
         "reached_5r_mfe": 3,
-        "reached_10r_mfe": 0,
+        "reached_10r_mfe": 1,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
-        "max_mfe_r": 9.353,
+        "max_mfe_r": 10.223,
         "insufficient_sample": true
       }
     },
@@ -1645,9 +1645,9 @@
         "insufficient_sample": true
       },
       "failed_breakout": {
-        "events": 32,
-        "mean_realized_r": -0.441,
-        "reached_5r_mfe": 2,
+        "events": 33,
+        "mean_realized_r": -0.274,
+        "reached_5r_mfe": 3,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
@@ -1666,8 +1666,8 @@
       },
       "time_series_momentum": {
         "events": 36,
-        "mean_realized_r": 0.273,
-        "reached_5r_mfe": 4,
+        "mean_realized_r": 0.268,
+        "reached_5r_mfe": 3,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
         "realized_10r": 0,
@@ -1676,7 +1676,7 @@
       },
       "rsi2_reversal": {
         "events": 27,
-        "mean_realized_r": 0.354,
+        "mean_realized_r": 0.284,
         "reached_5r_mfe": 3,
         "reached_10r_mfe": 0,
         "reached_15r_mfe": 0,
@@ -1688,7 +1688,7 @@
     "BITCOIN": {
       "turtle_55": {
         "events": 37,
-        "mean_realized_r": 2.386,
+        "mean_realized_r": 2.369,
         "reached_5r_mfe": 8,
         "reached_10r_mfe": 6,
         "reached_15r_mfe": 4,
@@ -1728,12 +1728,12 @@
       },
       "time_series_momentum": {
         "events": 49,
-        "mean_realized_r": 1.743,
+        "mean_realized_r": 1.77,
         "reached_5r_mfe": 9,
         "reached_10r_mfe": 7,
         "reached_15r_mfe": 3,
         "realized_10r": 4,
-        "max_mfe_r": 35.324,
+        "max_mfe_r": 36.95,
         "insufficient_sample": true
       },
       "rsi2_reversal": {
