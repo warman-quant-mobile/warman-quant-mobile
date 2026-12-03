@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T22:00:29.122078+00:00",
+  "generated_at_utc": "2026-12-03T09:24:22.147146+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,26 +8,15 @@
     "daily_range_atr": 2.5
   },
   "observations": {
-    "BRENT_FUT": {
-      "session_date": "2026-12-01",
+    "VIX": {
+      "session_date": "2026-12-02",
       "events": [
         {
           "type": "GAP",
-          "direction": "DOWN",
-          "magnitude_pct": -5.4,
+          "direction": "UP",
+          "magnitude_pct": 3.12,
           "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
-        }
-      ]
-    },
-    "VIX": {
-      "session_date": "2026-12-01",
-      "events": [
-        {
-          "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -12.3,
-          "note": "Magnitude alone is not an entry signal."
         }
       ]
     }
