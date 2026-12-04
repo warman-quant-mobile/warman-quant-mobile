@@ -1,59 +1,25 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-04T09:00:49.856430+00:00",
+  "generated_at_utc": "2026-12-04T23:31:01.952323+00:00",
   "observations": [
     {
-      "symbol": "GOLD_FUT",
-      "bar_start_utc": "2026-12-04T08:00:00+00:00",
+      "symbol": "ETHEREUM",
+      "bar_start_utc": "2026-12-04T22:00:00+00:00",
       "events": [
-        "FAILED_LOW_20H"
+        "HOURLY_SHOCK_2_5ATR"
       ],
       "gap_pct": -0.01,
-      "hourly_move_pct": 0.16,
+      "hourly_move_pct": -6.31,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     },
     {
-      "symbol": "BRENT_FUT",
-      "bar_start_utc": "2026-12-04T08:00:00+00:00",
+      "symbol": "SOLANA",
+      "bar_start_utc": "2026-12-04T22:00:00+00:00",
       "events": [
-        "HOURLY_SHOCK_2_5ATR",
-        "FAILED_HIGH_20H",
-        "FAILED_LOW_20H"
-      ],
-      "gap_pct": -0.06,
-      "hourly_move_pct": 2.38,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "VIX",
-      "bar_start_utc": "2026-12-04T08:00:00+00:00",
-      "events": [
-        "GAP_3PCT",
         "HOURLY_SHOCK_2_5ATR"
       ],
-      "gap_pct": 16.48,
-      "hourly_move_pct": 14.85,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "ATLAS_A",
-      "bar_start_utc": "2026-12-04T08:00:00+00:00",
-      "events": [
-        "GAP_3PCT",
-        "HOURLY_SHOCK_2_5ATR"
-      ],
-      "gap_pct": -3.22,
-      "hourly_move_pct": -2.56,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "BITCOIN",
-      "bar_start_utc": "2026-12-04T08:00:00+00:00",
-      "events": [
-        "FAILED_LOW_20H"
-      ],
-      "gap_pct": 0.0,
-      "hourly_move_pct": 1.16,
+      "gap_pct": -0.05,
+      "hourly_move_pct": -6.8,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     }
   ],

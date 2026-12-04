@@ -2,14 +2,6 @@
   "status": "RESEARCH_ONLY",
   "setups": [
     {
-      "date": "2025-06-18",
-      "vix": 20.14,
-      "spx": 5980.87,
-      "tags": [
-        "SPX_RSI2_LE_10"
-      ]
-    },
-    {
       "date": "2025-06-20",
       "vix": 20.62,
       "spx": 5967.84,
@@ -807,6 +799,14 @@
       "spx": 7182.78,
       "tags": [
         "VIX_TOP_5PCT",
+        "SPX_RSI2_LE_10"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "vix": 21.67,
+      "spx": 7297.07,
+      "tags": [
         "SPX_RSI2_LE_10"
       ]
     }
