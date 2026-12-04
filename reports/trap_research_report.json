@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T07:53:20.915516+00:00",
+  "generated_at": "2026-12-04T16:58:08.685248+00:00",
   "validated_edge": false,
   "research_only": true,
-  "split_date": "2023-11-28",
+  "split_date": "2023-11-29",
   "method": "Failed downside break and same-day reclaim of previous 10/20-session low, enter next open, stop at signal low, 3R target, 2/5 day timeout, adverse same-bar stop precedence, 20-30bp costs",
   "results": {
     "10d_2d": {
@@ -1859,11 +1859,11 @@
         "mean_R": -0.126
       },
       "holdout": {
-        "n": 202,
-        "mean_net_pct": -0.549,
-        "profit_factor": 0.618,
-        "win_rate": 0.351,
-        "mean_R": -0.293
+        "n": 203,
+        "mean_net_pct": -0.57,
+        "profit_factor": 0.608,
+        "win_rate": 0.35,
+        "mean_R": -0.296
       },
       "holdout_trades": [
         {
@@ -2962,6 +2962,15 @@
           "exit_date": "2026-10-30",
           "return": -0.025184322460033767,
           "R": -1.135230634399795,
+          "reason": "stop"
+        },
+        {
+          "symbol": "MICROSOFT",
+          "signal_date": "2026-11-25",
+          "entry_date": "2026-11-27",
+          "exit_date": "2026-12-01",
+          "return": -0.04776147486806415,
+          "R": -1.0670219202750273,
           "reason": "stop"
         },
         {
@@ -4838,11 +4847,11 @@
         "mean_R": -0.121
       },
       "holdout": {
-        "n": 124,
-        "mean_net_pct": -0.521,
-        "profit_factor": 0.662,
-        "win_rate": 0.355,
-        "mean_R": -0.21
+        "n": 125,
+        "mean_net_pct": -0.555,
+        "profit_factor": 0.646,
+        "win_rate": 0.352,
+        "mean_R": -0.217
       },
       "holdout_trades": [
         {
@@ -5491,6 +5500,15 @@
           "exit_date": "2026-06-22",
           "return": -0.009547057856534421,
           "R": -1.4582210919376275,
+          "reason": "stop"
+        },
+        {
+          "symbol": "MICROSOFT",
+          "signal_date": "2026-11-25",
+          "entry_date": "2026-11-27",
+          "exit_date": "2026-12-01",
+          "return": -0.04776147486806415,
+          "R": -1.0670219202750273,
           "reason": "stop"
         },
         {

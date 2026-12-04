@@ -20,8 +20,8 @@ VOLVO_B,relative_momentum,10,5,2.2029,2,-2.9528,0.287,False
 VOLVO_B,weekly_close_reversal,3,14,-0.8951,11,-0.487,0.648,False
 VOLVO_B,weekly_close_reversal,5,14,0.4789,11,-0.5923,0.556,False
 VOLVO_B,weekly_close_reversal,10,12,-0.4805,11,0.1713,1.168,False
-VOLVO_B,breakout,3,77,-0.2391,31,-0.2838,0.758,True
-VOLVO_B,breakout,5,65,0.1631,24,0.4994,1.401,True
+VOLVO_B,breakout,3,77,-0.2391,31,-0.2473,0.789,True
+VOLVO_B,breakout,5,65,0.1631,23,0.3539,1.273,True
 VOLVO_B,breakout,10,49,1.0576,19,1.2692,1.773,True
 ATLAS_A,relative_reversal,3,6,-1.115,3,-0.5481,0.531,False
 ATLAS_A,relative_reversal,5,6,0.8068,3,0.0477,1.088,False
@@ -46,7 +46,7 @@ ABB,weekly_close_reversal,5,12,0.6001,9,-0.5484,0.81,False
 ABB,weekly_close_reversal,10,12,2.7913,7,-1.6374,0.472,False
 ABB,breakout,3,85,-0.0411,42,-0.2016,0.787,True
 ABB,breakout,5,76,0.0081,39,-0.349,0.714,True
-ABB,breakout,10,55,0.4288,28,0.8764,1.747,True
+ABB,breakout,10,56,0.4588,28,0.8764,1.747,True
 NVIDIA,relative_reversal,3,17,0.1315,8,-3.2527,0.175,False
 NVIDIA,relative_reversal,5,17,1.8479,8,-2.6257,0.378,False
 NVIDIA,relative_reversal,10,15,0.7481,7,2.8889,2.671,False
