@@ -31,146 +31,146 @@
   "robustness": {
     "20": {
       "trail20": {
-        "n": 3191,
-        "pooled_mean_r": 0.132,
+        "n": 3194,
+        "pooled_mean_r": 0.173,
         "seed_mean_r": [
-          0.226,
-          0.572,
-          -0.039,
-          0.105,
-          0.153,
-          0.261,
-          0.006,
-          -0.057,
-          0.12,
-          -0.03
+          0.29,
+          0.551,
+          0.08,
+          0.17,
+          0.272,
+          0.079,
+          0.043,
+          -0.029,
+          0.402,
+          -0.129
         ],
-        "positive_seeds": 7,
-        "min_seed": -0.057,
-        "max_seed": 0.572
+        "positive_seeds": 8,
+        "min_seed": -0.129,
+        "max_seed": 0.551
       },
       "be2_trail20": {
-        "n": 3191,
-        "pooled_mean_r": 0.128,
+        "n": 3194,
+        "pooled_mean_r": 0.132,
         "seed_mean_r": [
-          0.254,
-          0.472,
-          -0.045,
-          0.151,
-          0.1,
-          0.204,
-          0.008,
-          -0.018,
-          0.152,
-          -0.003
+          0.27,
+          0.322,
+          0.029,
+          0.215,
+          0.299,
+          0.047,
+          -0.008,
+          -0.001,
+          0.263,
+          -0.122
         ],
         "positive_seeds": 7,
-        "min_seed": -0.045,
-        "max_seed": 0.472
+        "min_seed": -0.122,
+        "max_seed": 0.322
       }
     },
     "50": {
       "trail20": {
-        "n": 3191,
-        "pooled_mean_r": 0.041,
+        "n": 3194,
+        "pooled_mean_r": 0.078,
         "seed_mean_r": [
-          0.129,
-          0.439,
-          -0.112,
-          0.013,
-          0.059,
-          0.163,
-          -0.077,
-          -0.123,
-          0.03,
-          -0.109
+          0.182,
+          0.42,
+          -0.005,
+          0.073,
+          0.162,
+          0.001,
+          -0.043,
+          -0.099,
+          0.283,
+          -0.197
         ],
         "positive_seeds": 6,
-        "min_seed": -0.123,
-        "max_seed": 0.439
+        "min_seed": -0.197,
+        "max_seed": 0.42
       },
       "be2_trail20": {
-        "n": 3191,
-        "pooled_mean_r": 0.038,
+        "n": 3194,
+        "pooled_mean_r": 0.05,
         "seed_mean_r": [
-          0.14,
-          0.338,
-          -0.098,
-          0.043,
-          0.004,
-          0.15,
-          -0.074,
-          -0.099,
-          0.064,
-          -0.09
+          0.151,
+          0.208,
+          -0.027,
+          0.104,
+          0.182,
+          -0.0,
+          -0.067,
+          -0.08,
+          0.195,
+          -0.168
         ],
-        "positive_seeds": 6,
-        "min_seed": -0.099,
-        "max_seed": 0.338
+        "positive_seeds": 5,
+        "min_seed": -0.168,
+        "max_seed": 0.208
       }
     },
     "100": {
       "trail20": {
-        "n": 3191,
-        "pooled_mean_r": -0.079,
+        "n": 3194,
+        "pooled_mean_r": -0.048,
         "seed_mean_r": [
-          0.001,
-          0.264,
-          -0.21,
-          -0.107,
-          -0.064,
-          0.032,
-          -0.186,
-          -0.214,
-          -0.09,
-          -0.212
+          0.041,
+          0.25,
+          -0.118,
+          -0.055,
+          0.018,
+          -0.105,
+          -0.156,
+          -0.194,
+          0.128,
+          -0.287
         ],
-        "positive_seeds": 3,
-        "min_seed": -0.214,
-        "max_seed": 0.264
+        "positive_seeds": 4,
+        "min_seed": -0.287,
+        "max_seed": 0.25
       },
       "be2_trail20": {
-        "n": 3191,
-        "pooled_mean_r": -0.085,
+        "n": 3194,
+        "pooled_mean_r": -0.074,
         "seed_mean_r": [
-          0.013,
-          0.178,
-          -0.199,
-          -0.089,
-          -0.126,
-          0.015,
-          -0.187,
-          -0.199,
-          -0.064,
-          -0.188
+          0.012,
+          0.073,
+          -0.128,
+          -0.038,
+          0.018,
+          -0.11,
+          -0.182,
+          -0.182,
+          0.055,
+          -0.257
         ],
-        "positive_seeds": 3,
-        "min_seed": -0.199,
-        "max_seed": 0.178
+        "positive_seeds": 4,
+        "min_seed": -0.257,
+        "max_seed": 0.073
       }
     }
   },
   "side_attribution_20bps": {
     "trail20": {
-      "LONG": 0.692,
-      "SHORT": -0.448
+      "LONG": 0.769,
+      "SHORT": -0.443
     },
     "be2_trail20": {
-      "LONG": 0.67,
-      "SHORT": -0.433
+      "LONG": 0.673,
+      "SHORT": -0.428
     }
   },
   "symbol_attribution_20bps": {
     "trail20": {
-      "SP500": 0.047,
-      "GOLD_FUT": 1.003,
-      "SILVER_FUT": 1.975,
-      "WTI_FUT": 0.185,
-      "BRENT_FUT": 0.039,
-      "INVESTOR_B": -0.284,
-      "VOLVO_B": 0.347,
-      "ATLAS_A": -0.118,
-      "ABB": -0.038,
+      "SP500": 0.042,
+      "GOLD_FUT": 0.9,
+      "SILVER_FUT": 2.741,
+      "WTI_FUT": 0.148,
+      "BRENT_FUT": 0.065,
+      "INVESTOR_B": -0.28,
+      "VOLVO_B": 0.263,
+      "ATLAS_A": -0.178,
+      "ABB": 0.066,
       "NVIDIA": -0.271,
       "MICROSOFT": -0.082,
       "APPLE": -0.163,
@@ -179,15 +179,15 @@
       "META": -0.613
     },
     "be2_trail20": {
-      "SP500": 0.071,
-      "GOLD_FUT": 0.963,
-      "SILVER_FUT": 1.801,
-      "WTI_FUT": 0.192,
-      "BRENT_FUT": 0.045,
-      "INVESTOR_B": -0.253,
-      "VOLVO_B": 0.324,
-      "ATLAS_A": -0.095,
-      "ABB": -0.02,
+      "SP500": 0.066,
+      "GOLD_FUT": 0.839,
+      "SILVER_FUT": 2.249,
+      "WTI_FUT": 0.138,
+      "BRENT_FUT": -0.043,
+      "INVESTOR_B": -0.278,
+      "VOLVO_B": 0.27,
+      "ATLAS_A": -0.166,
+      "ABB": 0.008,
       "NVIDIA": -0.253,
       "MICROSOFT": -0.099,
       "APPLE": -0.113,
@@ -201,8 +201,8 @@
     "schema_version": 1,
     "engine": "random_entry_exit_robustness",
     "dataset": {
-      "manifest_sha256": "59ba46269dec3f38107a832e20dbd9605c740725be4e7997698796ef8ab62a5b",
-      "manifest_bytes": 27659
+      "manifest_sha256": "66556419091f37b6c080028f97a893fabfc0681e20328c71fa050928317de6c9",
+      "manifest_bytes": 27654
     },
     "model_version": "robustness-v1-frozen-2026-09-30",
     "reproducibility": {

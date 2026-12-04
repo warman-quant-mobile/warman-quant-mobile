@@ -1,45 +1,25 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-03T09:24:23.328496+00:00",
+  "generated_at_utc": "2026-12-04T01:32:39.702606+00:00",
   "observations": [
     {
       "symbol": "OMXS30",
-      "bar_start_utc": "2026-12-03T08:00:00+00:00",
+      "bar_start_utc": "2026-12-03T16:00:00+00:00",
       "events": [
         "FAILED_HIGH_20H"
       ],
-      "gap_pct": 0.38,
-      "hourly_move_pct": 0.37,
+      "gap_pct": 0.0,
+      "hourly_move_pct": 0.02,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     },
     {
-      "symbol": "BRENT_FUT",
-      "bar_start_utc": "2026-12-03T08:00:00+00:00",
+      "symbol": "ABB",
+      "bar_start_utc": "2026-12-03T16:00:00+00:00",
       "events": [
-        "FAILED_LOW_20H"
+        "FAILED_HIGH_20H"
       ],
       "gap_pct": -0.02,
-      "hourly_move_pct": -0.35,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "VOLVO_B",
-      "bar_start_utc": "2026-12-03T08:00:00+00:00",
-      "events": [
-        "HOURLY_SHOCK_2_5ATR"
-      ],
-      "gap_pct": 2.11,
-      "hourly_move_pct": 2.8,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "ATLAS_A",
-      "bar_start_utc": "2026-12-03T08:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": 1.34,
-      "hourly_move_pct": 0.59,
+      "hourly_move_pct": -0.32,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     }
   ],
