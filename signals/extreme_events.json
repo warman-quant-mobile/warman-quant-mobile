@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T01:27:30.461691+00:00",
+  "generated_at_utc": "2026-12-04T09:00:48.110122+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,33 +8,44 @@
     "daily_range_atr": 2.5
   },
   "observations": {
-    "SILVER_FUT": {
+    "GVZ": {
       "session_date": "2026-12-03",
       "events": [
         {
           "type": "GAP",
           "direction": "UP",
-          "magnitude_pct": 4.36,
+          "magnitude_pct": 5.27,
           "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         }
       ]
     },
-    "BRENT_FUT": {
+    "NVIDIA": {
       "session_date": "2026-12-03",
       "events": [
         {
           "type": "GAP",
           "direction": "DOWN",
-          "magnitude_pct": -5.43,
+          "magnitude_pct": -3.66,
           "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
-        },
+        }
+      ]
+    },
+    "BITCOIN": {
+      "session_date": "2026-12-03",
+      "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -5.28,
+          "magnitude_pct": -10.37,
           "note": "Magnitude alone is not an entry signal."
+        },
+        {
+          "type": "EXTREME_RANGE",
+          "range_atr": 2.87,
+          "close_location": 0.225,
+          "note": "Possible exhaustion or acceleration; requires follow-through confirmation."
         }
       ]
     }
