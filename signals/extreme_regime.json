@@ -1,16 +1,10 @@
 {
   "status": "RESEARCH_WARNING_ONLY",
-  "generated_at_utc": "2026-12-04T23:31:02.533074+00:00",
+  "generated_at_utc": "2026-12-05T08:30:34.123605+00:00",
   "level": "ELEVATED",
   "stress_score": 7,
   "cross_asset_tail_count": 1,
   "events": [
-    {
-      "symbol": "SP500",
-      "tags": [
-        "VOL_TOP_5PCT"
-      ]
-    },
     {
       "symbol": "NASDAQ100",
       "tags": [
@@ -26,11 +20,12 @@
     {
       "symbol": "BITCOIN",
       "tags": [
-        "TAIL_99_5PCT"
+        "TAIL_99_5PCT",
+        "VOL_TOP_5PCT"
       ]
     },
     {
-      "symbol": "GVZ",
+      "symbol": "VIX",
       "tags": [
         "GAP_3PCT"
       ]
@@ -38,139 +33,139 @@
   ],
   "metrics": {
     "SP500": {
-      "ret1": 0.00064,
-      "gap": -0.00601,
-      "tail_rank": 0.0712,
-      "rv_rank": 0.9664,
-      "prior_rv_rank": 0.9752,
-      "atr_move": 0.02983,
-      "dd20": -0.03676
+      "ret1": -0.01471,
+      "gap": -0.00733,
+      "tail_rank": 0.8568,
+      "rv_rank": 0.924,
+      "prior_rv_rank": 0.9664,
+      "atr_move": 0.70388,
+      "dd20": -0.0423
     },
     "NASDAQ100": {
-      "ret1": 0.00889,
-      "gap": -0.00218,
-      "tail_rank": 0.5304,
-      "rv_rank": 0.9816,
-      "prior_rv_rank": 0.9824,
-      "atr_move": 0.27508,
-      "dd20": -0.02905
+      "ret1": -0.02592,
+      "gap": -0.0178,
+      "tail_rank": 0.9208,
+      "rv_rank": 0.9664,
+      "prior_rv_rank": 0.9816,
+      "atr_move": 0.81614,
+      "dd20": -0.05212
     },
     "GOLD_FUT": {
-      "ret1": 0.02484,
-      "gap": 0.00207,
-      "tail_rank": 0.9416,
-      "rv_rank": 0.9576,
-      "prior_rv_rank": 0.9648,
-      "atr_move": 0.7782,
-      "dd20": -0.08351
+      "ret1": 0.00329,
+      "gap": -0.00313,
+      "tail_rank": 0.2696,
+      "rv_rank": 0.9552,
+      "prior_rv_rank": 0.9576,
+      "atr_move": 0.10613,
+      "dd20": -0.0805
     },
     "SILVER_FUT": {
-      "ret1": 0.03818,
-      "gap": -0.00513,
-      "tail_rank": 0.8952,
-      "rv_rank": 0.9432,
-      "prior_rv_rank": 0.9512,
-      "atr_move": 0.90663,
-      "dd20": -0.12628
+      "ret1": -0.00529,
+      "gap": -0.00753,
+      "tail_rank": 0.248,
+      "rv_rank": 0.9416,
+      "prior_rv_rank": 0.9432,
+      "atr_move": 0.13071,
+      "dd20": -0.13091
     },
     "WTI_FUT": {
-      "ret1": -0.03023,
-      "gap": 0.00517,
-      "tail_rank": 0.8128,
-      "rv_rank": 0.6536,
-      "prior_rv_rank": 0.8016,
-      "atr_move": 0.67915,
-      "dd20": -0.07123
+      "ret1": -0.01434,
+      "gap": 0.00036,
+      "tail_rank": 0.4816,
+      "rv_rank": 0.6064,
+      "prior_rv_rank": 0.6544,
+      "atr_move": 0.34166,
+      "dd20": -0.08455
     },
     "BRENT_FUT": {
-      "ret1": -0.02507,
-      "gap": 0.00493,
-      "tail_rank": 0.7672,
-      "rv_rank": 0.6824,
-      "prior_rv_rank": 0.8416,
-      "atr_move": 0.55222,
-      "dd20": -0.05472
+      "ret1": -0.0141,
+      "gap": -0.00065,
+      "tail_rank": 0.5168,
+      "rv_rank": 0.6096,
+      "prior_rv_rank": 0.6832,
+      "atr_move": 0.33465,
+      "dd20": -0.06804
     },
     "US30Y_BOND_FUT": {
-      "ret1": 0.00029,
+      "ret1": 0.0053,
       "gap": 0.00147,
-      "tail_rank": 0.036,
-      "rv_rank": 0.5128,
-      "prior_rv_rank": 0.532,
-      "atr_move": 0.02833,
-      "dd20": -0.02301
+      "tail_rank": 0.5712,
+      "rv_rank": 0.5176,
+      "prior_rv_rank": 0.5136,
+      "atr_move": 0.51355,
+      "dd20": -0.01783
     },
     "EURUSD": {
-      "ret1": -0.00225,
-      "gap": -0.0023,
-      "tail_rank": 0.4392,
-      "rv_rank": 0.212,
-      "prior_rv_rank": 0.232,
-      "atr_move": 0.32471,
-      "dd20": -0.03351
+      "ret1": -0.00417,
+      "gap": -0.0042,
+      "tail_rank": 0.7,
+      "rv_rank": 0.2136,
+      "prior_rv_rank": 0.2128,
+      "atr_move": 0.61277,
+      "dd20": -0.03754
     },
     "USDSEK": {
-      "ret1": 0.00083,
-      "gap": 0.00091,
-      "tail_rank": 0.1136,
-      "rv_rank": 0.088,
-      "prior_rv_rank": 0.1184,
-      "atr_move": 0.08389,
-      "dd20": 0.00083
+      "ret1": 0.00392,
+      "gap": 0.00409,
+      "tail_rank": 0.476,
+      "rv_rank": 0.0816,
+      "prior_rv_rank": 0.0888,
+      "atr_move": 0.40349,
+      "dd20": 0.00392
     },
     "BITCOIN": {
-      "ret1": -0.10374,
+      "ret1": -0.1403,
       "gap": 0.0,
-      "tail_rank": 0.9976,
-      "rv_rank": 0.864,
-      "prior_rv_rank": 0.5464,
-      "atr_move": 1.99333,
-      "dd20": -0.22694
+      "tail_rank": 0.9992,
+      "rv_rank": 0.9528,
+      "prior_rv_rank": 0.864,
+      "atr_move": 2.23377,
+      "dd20": -0.30544
     },
     "VIX": {
-      "ret1": 0.00435,
-      "gap": 0.01251,
-      "tail_rank": 0.0592,
-      "rv_rank": 0.9288,
-      "prior_rv_rank": 0.9952,
-      "atr_move": 0.01403,
-      "dd20": -0.48565
+      "ret1": 0.17389,
+      "gap": 0.16414,
+      "tail_rank": 0.9672,
+      "rv_rank": 0.9304,
+      "prior_rv_rank": 0.9296,
+      "atr_move": 0.60509,
+      "dd20": -0.39621
     },
     "OVX": {
-      "ret1": -0.02589,
-      "gap": 0.00513,
-      "tail_rank": 0.444,
-      "rv_rank": 0.2232,
-      "prior_rv_rank": 0.232,
-      "atr_move": 0.43978,
-      "dd20": -0.30735
+      "ret1": -0.00742,
+      "gap": -0.00311,
+      "tail_rank": 0.124,
+      "rv_rank": 0.1992,
+      "prior_rv_rank": 0.224,
+      "atr_move": 0.12914,
+      "dd20": -0.31249
     },
     "GVZ": {
-      "ret1": 0.03255,
-      "gap": 0.05272,
-      "tail_rank": 0.5896,
-      "rv_rank": 0.8608,
-      "prior_rv_rank": 0.88,
-      "atr_move": 0.42192,
-      "dd20": -0.18583
+      "ret1": 0.03701,
+      "gap": 0.02947,
+      "tail_rank": 0.6448,
+      "rv_rank": 0.848,
+      "prior_rv_rank": 0.8608,
+      "atr_move": 0.49564,
+      "dd20": -0.15569
     },
     "US30Y_YIELD": {
-      "ret1": -0.00129,
-      "gap": -0.00848,
-      "tail_rank": 0.076,
-      "rv_rank": 0.3592,
-      "prior_rv_rank": 0.3824,
-      "atr_move": 0.10518,
-      "dd20": -0.01149
+      "ret1": -0.00738,
+      "gap": 0.0,
+      "tail_rank": 0.4488,
+      "rv_rank": 0.3696,
+      "prior_rv_rank": 0.36,
+      "atr_move": 0.60242,
+      "dd20": -0.01879
     },
     "US10Y_YIELD": {
-      "ret1": 0.0,
-      "gap": -0.01024,
-      "tail_rank": 0.0128,
-      "rv_rank": 0.4496,
-      "prior_rv_rank": 0.4768,
-      "atr_move": 0.0,
-      "dd20": -0.01513
+      "ret1": -0.01064,
+      "gap": 0.00039,
+      "tail_rank": 0.528,
+      "rv_rank": 0.444,
+      "prior_rv_rank": 0.4504,
+      "atr_move": 0.6638,
+      "dd20": -0.02561
     }
   },
   "interpretation": "Fragility/tail-state indicator, not a crash forecast and never an automatic trade.",

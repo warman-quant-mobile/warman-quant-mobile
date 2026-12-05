@@ -10248,8 +10248,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "66556419091f37b6c080028f97a893fabfc0681e20328c71fa050928317de6c9",
-      "manifest_bytes": 27654
+      "manifest_sha256": "44eabb510e96791558acf7f878249564b17599ef4b859a024f202308bfd98648",
+      "manifest_bytes": 27688
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {
