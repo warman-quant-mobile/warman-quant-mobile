@@ -1,9 +1,9 @@
 {
   "status": "RESEARCH_WARNING_ONLY",
-  "generated_at_utc": "2026-12-05T08:30:34.123605+00:00",
+  "generated_at_utc": "2026-12-07T21:00:18.731718+00:00",
   "level": "ELEVATED",
-  "stress_score": 7,
-  "cross_asset_tail_count": 1,
+  "stress_score": 5,
+  "cross_asset_tail_count": 0,
   "events": [
     {
       "symbol": "NASDAQ100",
@@ -20,7 +20,6 @@
     {
       "symbol": "BITCOIN",
       "tags": [
-        "TAIL_99_5PCT",
         "VOL_TOP_5PCT"
       ]
     },
@@ -114,13 +113,13 @@
       "dd20": 0.00392
     },
     "BITCOIN": {
-      "ret1": -0.1403,
+      "ret1": 0.07882,
       "gap": 0.0,
-      "tail_rank": 0.9992,
-      "rv_rank": 0.9528,
-      "prior_rv_rank": 0.864,
-      "atr_move": 2.23377,
-      "dd20": -0.30544
+      "tail_rank": 0.988,
+      "rv_rank": 0.9824,
+      "prior_rv_rank": 0.952,
+      "atr_move": 0.91959,
+      "dd20": -0.28485
     },
     "VIX": {
       "ret1": 0.17389,

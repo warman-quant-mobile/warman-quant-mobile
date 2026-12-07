@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "NO_10R_PROPOSALS",
-  "generated_at_utc": "2026-12-05T08:36:03.336152+00:00",
+  "generated_at_utc": "2026-12-07T21:00:19.270540+00:00",
   "minimum_net_r": 10,
   "proposals": [],
   "raw_signal_counts": {
-    "turtle_55": 2,
+    "turtle_55": 1,
     "volatility_contraction": 0,
     "failed_breakout": 0,
     "momentum_ignition": 0,

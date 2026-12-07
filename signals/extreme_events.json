@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-05T08:23:29.772088+00:00",
+  "generated_at_utc": "2026-12-07T21:00:16.393966+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -26,6 +26,18 @@
         }
       ]
     },
+    "ATLAS_A": {
+      "session_date": "2026-12-04",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "DOWN",
+          "magnitude_pct": -3.22,
+          "subtype": "GAP_FADE_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        }
+      ]
+    },
     "NVIDIA": {
       "session_date": "2026-12-04",
       "events": [
@@ -45,53 +57,35 @@
       ]
     },
     "BITCOIN": {
-      "session_date": "2026-12-04",
+      "session_date": "2026-12-06",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -14.03,
+          "direction": "UP",
+          "magnitude_pct": 7.88,
           "note": "Magnitude alone is not an entry signal."
-        },
-        {
-          "type": "EXTREME_RANGE",
-          "range_atr": 3.49,
-          "close_location": 0.295,
-          "note": "Possible exhaustion or acceleration; requires follow-through confirmation."
         }
       ]
     },
     "ETHEREUM": {
-      "session_date": "2026-12-04",
+      "session_date": "2026-12-06",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -12.33,
+          "direction": "UP",
+          "magnitude_pct": 7.79,
           "note": "Magnitude alone is not an entry signal."
-        },
-        {
-          "type": "EXTREME_RANGE",
-          "range_atr": 2.79,
-          "close_location": 0.276,
-          "note": "Possible exhaustion or acceleration; requires follow-through confirmation."
         }
       ]
     },
     "SOLANA": {
-      "session_date": "2026-12-04",
+      "session_date": "2026-12-06",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -16.3,
+          "direction": "UP",
+          "magnitude_pct": 8.32,
           "note": "Magnitude alone is not an entry signal."
-        },
-        {
-          "type": "EXTREME_RANGE",
-          "range_atr": 3.57,
-          "close_location": 0.224,
-          "note": "Possible exhaustion or acceleration; requires follow-through confirmation."
         }
       ]
     }

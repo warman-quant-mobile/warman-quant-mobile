@@ -1,49 +1,17 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-05T08:23:01.599378+00:00",
-  "source_manifest_utc": "2026-12-05T08:22:28.329474+00:00",
+  "generated_at_utc": "2026-12-07T21:00:15.458300+00:00",
+  "source_manifest_utc": "2026-12-07T20:59:38.047162+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
   "rejected": {},
   "screening_funnel": {
     "eligible": 30,
-    "directional_breakouts": 5,
-    "positive_reference_reward": 1,
+    "directional_breakouts": 1,
+    "positive_reference_reward": 0,
     "reference_10r": 0
   },
   "diagnostic_watchlist": [
-    {
-      "symbol": "ATLAS_A",
-      "direction": "LONG",
-      "session_date": "2026-12-03",
-      "reference_reward_risk_after_proxy_cost": 1.4,
-      "reason": "BELOW_10R_REFERENCE",
-      "note": "Research diagnostics only; historical reference is not a validated target."
-    },
-    {
-      "symbol": "SOLANA",
-      "direction": "SHORT",
-      "session_date": "2026-12-04",
-      "reference_reward_risk_after_proxy_cost": -0.31,
-      "reason": "BELOW_10R_REFERENCE",
-      "note": "Research diagnostics only; historical reference is not a validated target."
-    },
-    {
-      "symbol": "ETHEREUM",
-      "direction": "SHORT",
-      "session_date": "2026-12-04",
-      "reference_reward_risk_after_proxy_cost": -0.44,
-      "reason": "BELOW_10R_REFERENCE",
-      "note": "Research diagnostics only; historical reference is not a validated target."
-    },
-    {
-      "symbol": "BITCOIN",
-      "direction": "SHORT",
-      "session_date": "2026-12-04",
-      "reference_reward_risk_after_proxy_cost": -1.69,
-      "reason": "BELOW_10R_REFERENCE",
-      "note": "Research diagnostics only; historical reference is not a validated target."
-    },
     {
       "symbol": "EURUSD",
       "direction": "SHORT",
