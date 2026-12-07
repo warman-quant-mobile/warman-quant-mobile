@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:01:03.140705+00:00",
+  "generated_at": "2026-12-07T21:51:01.970544+00:00",
   "validated_edge": false,
   "research_only": true,
   "split_date": "2023-11-30",
@@ -7,18 +7,18 @@
   "results": {
     "10d_2d": {
       "train": {
-        "n": 569,
+        "n": 568,
         "mean_net_pct": -0.178,
         "profit_factor": 0.843,
-        "win_rate": 0.443,
+        "win_rate": 0.444,
         "mean_R": -0.249
       },
       "holdout": {
-        "n": 203,
-        "mean_net_pct": -0.355,
-        "profit_factor": 0.65,
-        "win_rate": 0.414,
-        "mean_R": -0.243
+        "n": 204,
+        "mean_net_pct": -0.357,
+        "profit_factor": 0.647,
+        "win_rate": 0.412,
+        "mean_R": -0.25
       },
       "holdout_trades": [
         {
@@ -1129,6 +1129,15 @@
           "reason": "time_exit_close"
         },
         {
+          "symbol": "MICROSOFT",
+          "signal_date": "2026-12-02",
+          "entry_date": "2026-12-03",
+          "exit_date": "2026-12-03",
+          "return": -0.007762795275462861,
+          "R": -1.6298822070844776,
+          "reason": "stop"
+        },
+        {
           "symbol": "APPLE",
           "signal_date": "2023-12-27",
           "entry_date": "2023-12-28",
@@ -1852,11 +1861,11 @@
     },
     "10d_5d": {
       "train": {
-        "n": 569,
-        "mean_net_pct": 0.135,
-        "profit_factor": 1.094,
+        "n": 568,
+        "mean_net_pct": 0.136,
+        "profit_factor": 1.095,
         "win_rate": 0.415,
-        "mean_R": -0.124
+        "mean_R": -0.121
       },
       "holdout": {
         "n": 203,
@@ -3704,11 +3713,11 @@
         "mean_R": -0.191
       },
       "holdout": {
-        "n": 125,
-        "mean_net_pct": -0.246,
-        "profit_factor": 0.762,
-        "win_rate": 0.464,
-        "mean_R": -0.157
+        "n": 126,
+        "mean_net_pct": -0.25,
+        "profit_factor": 0.757,
+        "win_rate": 0.46,
+        "mean_R": -0.168
       },
       "holdout_trades": [
         {
@@ -4367,6 +4376,15 @@
           "return": -0.027132058014173843,
           "R": -0.6061475430411186,
           "reason": "time_exit_close"
+        },
+        {
+          "symbol": "MICROSOFT",
+          "signal_date": "2026-12-02",
+          "entry_date": "2026-12-03",
+          "exit_date": "2026-12-03",
+          "return": -0.007762795275462861,
+          "R": -1.6298822070844776,
+          "reason": "stop"
         },
         {
           "symbol": "APPLE",
