@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:53:52.606316+00:00",
+  "generated_at": "2026-12-07T08:01:02.518999+00:00",
   "research_only": true,
   "validated_edge": false,
   "roundtrip_cost_bps": 20,
@@ -195,10 +195,10 @@
         "win_rate": 0.505
       },
       "holdout": {
-        "n": 41,
-        "mean_net_pct": 0.0223,
-        "profit_factor": 1.033,
-        "win_rate": 0.561
+        "n": 40,
+        "mean_net_pct": -0.0173,
+        "profit_factor": 0.975,
+        "win_rate": 0.55
       },
       "sufficient_sample": true
     },
@@ -214,10 +214,10 @@
         "win_rate": 0.5
       },
       "holdout": {
-        "n": 34,
-        "mean_net_pct": 0.1182,
-        "profit_factor": 1.125,
-        "win_rate": 0.588
+        "n": 33,
+        "mean_net_pct": 0.0383,
+        "profit_factor": 1.039,
+        "win_rate": 0.576
       },
       "sufficient_sample": true
     },
@@ -879,10 +879,10 @@
         "win_rate": 0.506
       },
       "holdout": {
-        "n": 42,
-        "mean_net_pct": -0.2016,
-        "profit_factor": 0.787,
-        "win_rate": 0.476
+        "n": 41,
+        "mean_net_pct": -0.2467,
+        "profit_factor": 0.746,
+        "win_rate": 0.463
       },
       "sufficient_sample": true
     },
@@ -898,10 +898,10 @@
         "win_rate": 0.5
       },
       "holdout": {
-        "n": 39,
-        "mean_net_pct": -0.349,
-        "profit_factor": 0.714,
-        "win_rate": 0.564
+        "n": 38,
+        "mean_net_pct": -0.3838,
+        "profit_factor": 0.694,
+        "win_rate": 0.553
       },
       "sufficient_sample": true
     },
@@ -1278,10 +1278,10 @@
         "win_rate": 0.5
       },
       "holdout": {
-        "n": 14,
-        "mean_net_pct": -0.8344,
-        "profit_factor": 0.579,
-        "win_rate": 0.429
+        "n": 15,
+        "mean_net_pct": -1.1549,
+        "profit_factor": 0.481,
+        "win_rate": 0.4
       },
       "sufficient_sample": false
     },
