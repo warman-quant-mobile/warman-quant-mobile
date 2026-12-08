@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-05T08:23:30.366317+00:00",
+  "generated_at_utc": "2026-12-08T11:14:50.785307+00:00",
   "status": "EXPLORATORY_NOT_VALIDATED",
   "methodology": "Prior completed bar; next open; 2ATR stop; 10R target; 20bps proxy friction; 60 sessions; conservative gaps; nonoverlapping events per strategy.",
   "results": {
@@ -126,7 +126,7 @@
         "targets_10r": 1,
         "stops": 7,
         "timeouts": 3,
-        "mean_realized_r": 0.849,
+        "mean_realized_r": 0.871,
         "insufficient_sample": true
       }
     },
@@ -232,19 +232,19 @@
         "insufficient_sample": true
       },
       "SHOCK_CONTINUATION": {
-        "events": 13,
+        "events": 14,
         "targets_10r": 0,
         "stops": 10,
-        "timeouts": 3,
-        "mean_realized_r": -0.288,
+        "timeouts": 4,
+        "mean_realized_r": 0.039,
         "insufficient_sample": true
       },
       "SHOCK_FADE": {
-        "events": 13,
+        "events": 14,
         "targets_10r": 0,
-        "stops": 11,
+        "stops": 12,
         "timeouts": 2,
-        "mean_realized_r": -0.847,
+        "mean_realized_r": -0.862,
         "insufficient_sample": true
       },
       "RANGE_CONTINUATION": {
@@ -290,11 +290,11 @@
         "insufficient_sample": true
       },
       "RANGE_CONTINUATION": {
-        "events": 8,
+        "events": 9,
         "targets_10r": 1,
-        "stops": 6,
+        "stops": 7,
         "timeouts": 1,
-        "mean_realized_r": 0.752,
+        "mean_realized_r": 0.558,
         "insufficient_sample": true
       }
     },
@@ -332,11 +332,11 @@
         "insufficient_sample": true
       },
       "RANGE_CONTINUATION": {
-        "events": 11,
+        "events": 12,
         "targets_10r": 1,
-        "stops": 9,
+        "stops": 10,
         "timeouts": 1,
-        "mean_realized_r": 0.159,
+        "mean_realized_r": 0.062,
         "insufficient_sample": true
       }
     },
@@ -554,9 +554,9 @@
       "GAP_CONTINUATION": {
         "events": 34,
         "targets_10r": 1,
-        "stops": 21,
-        "timeouts": 12,
-        "mean_realized_r": -0.189,
+        "stops": 23,
+        "timeouts": 10,
+        "mean_realized_r": -0.257,
         "insufficient_sample": false
       },
       "GAP_FADE": {
@@ -576,19 +576,19 @@
         "insufficient_sample": false
       },
       "SHOCK_FADE": {
-        "events": 33,
+        "events": 32,
         "targets_10r": 2,
         "stops": 18,
-        "timeouts": 13,
-        "mean_realized_r": 0.519,
+        "timeouts": 12,
+        "mean_realized_r": 0.534,
         "insufficient_sample": false
       },
       "RANGE_CONTINUATION": {
-        "events": 11,
+        "events": 12,
         "targets_10r": 1,
-        "stops": 8,
+        "stops": 9,
         "timeouts": 2,
-        "mean_realized_r": 0.117,
+        "mean_realized_r": 0.024,
         "insufficient_sample": true
       }
     },
@@ -906,25 +906,25 @@
       "SHOCK_CONTINUATION": {
         "events": 28,
         "targets_10r": 1,
-        "stops": 18,
-        "timeouts": 9,
-        "mean_realized_r": 0.606,
+        "stops": 17,
+        "timeouts": 10,
+        "mean_realized_r": 0.666,
         "insufficient_sample": true
       },
       "SHOCK_FADE": {
         "events": 28,
         "targets_10r": 1,
-        "stops": 19,
-        "timeouts": 8,
-        "mean_realized_r": 0.585,
+        "stops": 21,
+        "timeouts": 6,
+        "mean_realized_r": 0.307,
         "insufficient_sample": true
       },
       "RANGE_CONTINUATION": {
-        "events": 8,
+        "events": 7,
         "targets_10r": 0,
-        "stops": 8,
+        "stops": 7,
         "timeouts": 0,
-        "mean_realized_r": -1.006,
+        "mean_realized_r": -1.0,
         "insufficient_sample": true
       }
     },
@@ -962,11 +962,11 @@
         "insufficient_sample": true
       },
       "RANGE_CONTINUATION": {
-        "events": 10,
+        "events": 9,
         "targets_10r": 0,
-        "stops": 8,
+        "stops": 7,
         "timeouts": 2,
-        "mean_realized_r": -0.491,
+        "mean_realized_r": -0.43,
         "insufficient_sample": true
       }
     },
@@ -1156,11 +1156,11 @@
         "insufficient_sample": true
       },
       "SHOCK_CONTINUATION": {
-        "events": 45,
+        "events": 44,
         "targets_10r": 8,
-        "stops": 18,
+        "stops": 17,
         "timeouts": 19,
-        "mean_realized_r": 2.292,
+        "mean_realized_r": 2.39,
         "insufficient_sample": false
       },
       "SHOCK_FADE": {
@@ -1168,7 +1168,7 @@
         "targets_10r": 0,
         "stops": 40,
         "timeouts": 5,
-        "mean_realized_r": -0.741,
+        "mean_realized_r": -0.612,
         "insufficient_sample": false
       },
       "RANGE_CONTINUATION": {

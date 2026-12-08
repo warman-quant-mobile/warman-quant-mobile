@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T21:00:16.393966+00:00",
+  "generated_at_utc": "2026-12-08T11:14:50.160307+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -9,82 +9,60 @@
   },
   "observations": {
     "VIX": {
-      "session_date": "2026-12-04",
+      "session_date": "2026-12-07",
       "events": [
-        {
-          "type": "GAP",
-          "direction": "UP",
-          "magnitude_pct": 16.41,
-          "subtype": "GAP_CONTINUATION_WATCH",
-          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
-        },
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "UP",
-          "magnitude_pct": 17.39,
+          "magnitude_pct": 7.34,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
     },
-    "ATLAS_A": {
-      "session_date": "2026-12-04",
+    "GVZ": {
+      "session_date": "2026-12-07",
       "events": [
         {
           "type": "GAP",
-          "direction": "DOWN",
-          "magnitude_pct": -3.22,
+          "direction": "UP",
+          "magnitude_pct": 4.46,
           "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         }
       ]
     },
     "NVIDIA": {
-      "session_date": "2026-12-04",
+      "session_date": "2026-12-07",
       "events": [
         {
           "type": "GAP",
           "direction": "DOWN",
-          "magnitude_pct": -6.99,
+          "magnitude_pct": -6.58,
+          "subtype": "GAP_FADE_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        },
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "DOWN",
+          "magnitude_pct": -5.72,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "TESLA": {
+      "session_date": "2026-12-07",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "DOWN",
+          "magnitude_pct": -9.7,
           "subtype": "GAP_CONTINUATION_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         },
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -7.81,
-          "note": "Magnitude alone is not an entry signal."
-        }
-      ]
-    },
-    "BITCOIN": {
-      "session_date": "2026-12-06",
-      "events": [
-        {
-          "type": "EXTREME_DAILY_RETURN",
-          "direction": "UP",
-          "magnitude_pct": 7.88,
-          "note": "Magnitude alone is not an entry signal."
-        }
-      ]
-    },
-    "ETHEREUM": {
-      "session_date": "2026-12-06",
-      "events": [
-        {
-          "type": "EXTREME_DAILY_RETURN",
-          "direction": "UP",
-          "magnitude_pct": 7.79,
-          "note": "Magnitude alone is not an entry signal."
-        }
-      ]
-    },
-    "SOLANA": {
-      "session_date": "2026-12-06",
-      "events": [
-        {
-          "type": "EXTREME_DAILY_RETURN",
-          "direction": "UP",
-          "magnitude_pct": 8.32,
+          "magnitude_pct": -10.36,
           "note": "Magnitude alone is not an entry signal."
         }
       ]

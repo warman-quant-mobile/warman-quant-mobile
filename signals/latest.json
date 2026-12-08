@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-07T21:00:15.458300+00:00",
-  "source_manifest_utc": "2026-12-07T20:59:38.047162+00:00",
+  "generated_at_utc": "2026-12-08T11:14:14.003000+00:00",
+  "source_manifest_utc": "2026-12-08T11:13:35.609134+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
   "rejected": {},
   "screening_funnel": {
     "eligible": 30,
     "directional_breakouts": 1,
-    "positive_reference_reward": 0,
+    "positive_reference_reward": 1,
     "reference_10r": 0
   },
   "diagnostic_watchlist": [
     {
-      "symbol": "EURUSD",
+      "symbol": "OVX",
       "direction": "SHORT",
-      "session_date": "2026-12-04",
-      "reference_reward_risk_after_proxy_cost": -1.84,
+      "session_date": "2026-12-07",
+      "reference_reward_risk_after_proxy_cost": 2.72,
       "reason": "BELOW_10R_REFERENCE",
       "note": "Research diagnostics only; historical reference is not a validated target."
     }
