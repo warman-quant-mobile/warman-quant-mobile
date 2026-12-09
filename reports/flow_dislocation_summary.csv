@@ -10,7 +10,7 @@ INVESTOR_B,weekly_close_reversal,5,4,2.6069,0,,,False
 INVESTOR_B,weekly_close_reversal,10,3,0.5493,0,,,False
 INVESTOR_B,breakout,3,91,-0.2809,40,-0.0173,0.975,True
 INVESTOR_B,breakout,5,76,-0.0345,33,0.0383,1.039,True
-INVESTOR_B,breakout,10,62,-0.1414,27,0.4924,1.489,True
+INVESTOR_B,breakout,10,63,-0.0939,27,0.4924,1.489,True
 VOLVO_B,relative_reversal,3,7,0.5195,3,-1.7847,0.446,False
 VOLVO_B,relative_reversal,5,7,1.0932,3,0.3155,1.208,False
 VOLVO_B,relative_reversal,10,7,2.7348,3,2.6542,7.919,False
@@ -20,9 +20,9 @@ VOLVO_B,relative_momentum,10,5,2.2029,2,-2.9528,0.287,False
 VOLVO_B,weekly_close_reversal,3,14,-0.8951,11,-0.487,0.648,False
 VOLVO_B,weekly_close_reversal,5,14,0.4789,11,-0.5923,0.556,False
 VOLVO_B,weekly_close_reversal,10,12,-0.4805,11,0.1713,1.168,False
-VOLVO_B,breakout,3,77,-0.2391,31,-0.2473,0.789,True
+VOLVO_B,breakout,3,78,-0.2249,31,-0.2473,0.789,True
 VOLVO_B,breakout,5,65,0.1631,24,0.4549,1.366,True
-VOLVO_B,breakout,10,49,1.0576,19,1.2692,1.773,True
+VOLVO_B,breakout,10,50,1.1311,19,1.2692,1.773,True
 ATLAS_A,relative_reversal,3,6,-1.115,3,-0.5481,0.531,False
 ATLAS_A,relative_reversal,5,6,0.8068,3,0.0477,1.088,False
 ATLAS_A,relative_reversal,10,5,-0.9251,3,-2.4617,0.0,False
