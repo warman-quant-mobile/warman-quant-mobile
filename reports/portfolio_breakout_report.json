@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:49:52.345112+00:00",
+  "generated_at": "2026-12-10T09:32:24.023369+00:00",
   "research_only": true,
   "validated_edge": false,
   "capital": 100000,
@@ -10,7 +10,7 @@
     "ABB",
     "OMXS30"
   ],
-  "split_date": "2023-12-05",
+  "split_date": "2023-12-06",
   "rules": "Prior-close 20-day breakout; next-open entry; one long position; strongest breakout; 2/3 ATR trailing stop after close; full cash allocation; gap-aware stops; 20bp total costs",
   "limitations": "Survivorship, no ETP financing, no intraday stop execution proof, selection bias; benchmark excludes dividends; stop parameter comparison is exploratory",
   "results": {
@@ -27,11 +27,11 @@
         "mean_net_pct": 0.69,
         "win_rate": 0.308
       },
-      "holdout_portfolio_return": 0.1851,
+      "holdout_portfolio_return": 0.1804,
       "holdout_max_drawdown": 0.2246,
       "holdout_benchmarks_price_only": {
-        "INVESTOR_B": 0.8877,
-        "OMXS30": 0.4786
+        "INVESTOR_B": 0.8707,
+        "OMXS30": 0.4685
       },
       "trades": [
         {
@@ -986,11 +986,6 @@
         }
       ],
       "equity": [
-        {
-          "date": "2016-12-09",
-          "equity": 100000.0,
-          "drawdown": 0.0
-        },
         {
           "date": "2016-12-12",
           "equity": 100000.0,
@@ -13550,6 +13545,11 @@
           "date": "2026-12-08",
           "equity": 93564.9,
           "drawdown": 0.191865
+        },
+        {
+          "date": "2026-12-09",
+          "equity": 95064.34,
+          "drawdown": 0.178914
         }
       ]
     },
@@ -13566,11 +13566,11 @@
         "mean_net_pct": 1.512,
         "win_rate": 0.312
       },
-      "holdout_portfolio_return": 0.2257,
+      "holdout_portfolio_return": 0.2209,
       "holdout_max_drawdown": 0.2749,
       "holdout_benchmarks_price_only": {
-        "INVESTOR_B": 0.8877,
-        "OMXS30": 0.4786
+        "INVESTOR_B": 0.8707,
+        "OMXS30": 0.4685
       },
       "trades": [
         {
@@ -14055,11 +14055,6 @@
         }
       ],
       "equity": [
-        {
-          "date": "2016-12-09",
-          "equity": 100000.0,
-          "drawdown": 0.0
-        },
         {
           "date": "2016-12-12",
           "equity": 100000.0,
@@ -26619,6 +26614,11 @@
           "date": "2026-12-08",
           "equity": 224318.23,
           "drawdown": 0.244244
+        },
+        {
+          "date": "2026-12-09",
+          "equity": 227913.08,
+          "drawdown": 0.232133
         }
       ]
     }
