@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-09T22:44:36.305957+00:00",
+  "generated_at_utc": "2026-12-10T14:50:31.328735+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -9,37 +9,53 @@
   },
   "observations": {
     "VIX": {
-      "session_date": "2026-12-08",
+      "session_date": "2026-12-09",
       "events": [
         {
           "type": "GAP",
-          "direction": "DOWN",
-          "magnitude_pct": -3.74,
-          "subtype": "GAP_CONTINUATION_WATCH",
+          "direction": "UP",
+          "magnitude_pct": 4.03,
+          "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         },
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -6.15,
+          "magnitude_pct": -5.04,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
     },
-    "OVX": {
-      "session_date": "2026-12-08",
+    "GVZ": {
+      "session_date": "2026-12-09",
       "events": [
         {
           "type": "GAP",
-          "direction": "DOWN",
-          "magnitude_pct": -3.42,
-          "subtype": "GAP_CONTINUATION_WATCH",
+          "direction": "UP",
+          "magnitude_pct": 4.28,
+          "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
-        },
+        }
+      ]
+    },
+    "BITCOIN": {
+      "session_date": "2026-12-09",
+      "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -5.55,
+          "direction": "UP",
+          "magnitude_pct": 6.6,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "ETHEREUM": {
+      "session_date": "2026-12-09",
+      "events": [
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 5.65,
           "note": "Magnitude alone is not an entry signal."
         }
       ]

@@ -1628,10 +1628,10 @@
     "VOLVO_B": {
       "summary": {
         "all": {
-          "n": 18,
-          "mean_r": -0.289,
+          "n": 17,
+          "mean_r": -0.247,
           "median_r": -1.0,
-          "mean_geometric_r": 12.492,
+          "mean_geometric_r": 13.019,
           "target_hits": 1,
           "mfe_5r": 3,
           "mfe_10r": 0,
@@ -1641,17 +1641,17 @@
           "n": 10,
           "mean_r": -0.438,
           "median_r": -1.0,
-          "mean_geometric_r": 15.514,
+          "mean_geometric_r": 17.539,
           "target_hits": 1,
           "mfe_5r": 1,
           "mfe_10r": 0,
           "max_mfe_r": 6.302
         },
         "oos": {
-          "n": 8,
-          "mean_r": -0.102,
+          "n": 7,
+          "mean_r": 0.027,
           "median_r": -1.0,
-          "mean_geometric_r": 8.714,
+          "mean_geometric_r": 6.563,
           "target_hits": 0,
           "mfe_5r": 2,
           "mfe_10r": 0,
@@ -1686,20 +1686,20 @@
         },
         "DESCENDING": {
           "all": {
-            "n": 4,
+            "n": 3,
             "mean_r": -1.0,
             "median_r": -1.0,
-            "mean_geometric_r": 8.835,
+            "mean_geometric_r": 10.604,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
             "max_mfe_r": 4.448
           },
           "train": {
-            "n": 2,
+            "n": 1,
             "mean_r": -1.0,
             "median_r": -1.0,
-            "mean_geometric_r": 13.651,
+            "mean_geometric_r": 23.771,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
@@ -6546,27 +6546,6 @@
       "symbol": "INVESTOR_B"
     },
     {
-      "date": "2017-12-18",
-      "type": "DESCENDING",
-      "side": "LONG",
-      "geometric_r": 3.53,
-      "realized_r": -1.0,
-      "mfe_r": 1.328,
-      "outcome": "STOP",
-      "compression": 0.645,
-      "r2_high": 0.978,
-      "r2_low": 0.919,
-      "slope_high_atr": -0.0879,
-      "slope_low_atr": -0.0593,
-      "touches_high": 5,
-      "touches_low": 3,
-      "breakout_strength_atr": 0.3373,
-      "trend20_signed": -0.0076,
-      "gap_atr": -0.0337,
-      "atr_pct": 0.0185,
-      "symbol": "VOLVO_B"
-    },
-    {
       "date": "2018-03-02",
       "type": "SYMMETRICAL",
       "side": "SHORT",
@@ -10248,8 +10227,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "adb8c20b6d15f923d70ee952c3b057eb3f125d7f24ea69b48ba631d9fea878ea",
-      "manifest_bytes": 27673
+      "manifest_sha256": "d9edd9938cb517a10aec5867cfb971f205626db4fc0530a80d3ae7f81fa44dd0",
+      "manifest_bytes": 27635
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {

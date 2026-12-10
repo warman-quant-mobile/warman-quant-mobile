@@ -17,7 +17,7 @@
     "atr_pct"
   ],
   "split": {
-    "train": 187,
+    "train": 186,
     "validation": 62,
     "final_test": 63,
     "rule": "60/20/20 chronological; final test untouched by fitting"
@@ -28,7 +28,7 @@
       "validation": {
         "n": 62,
         "base_rate": 0.1935,
-        "brier": 0.1681,
+        "brier": 0.168,
         "top_quartile_n": 15,
         "top_quartile_hit_rate": 0.1333,
         "top_quartile_mean_realized_r": -1.079,
@@ -37,26 +37,26 @@
       "final_test": {
         "n": 63,
         "base_rate": 0.0952,
-        "brier": 0.0975,
+        "brier": 0.0974,
         "top_quartile_n": 15,
         "top_quartile_hit_rate": 0.2,
         "top_quartile_mean_realized_r": -1.003,
         "top_quartile_median_realized_r": -1.0
       },
       "coefficients": {
-        "intercept": -1.9699,
-        "geometric_r": 0.3265,
-        "compression": -0.0272,
-        "r2_high": -0.0521,
-        "r2_low": -0.124,
-        "slope_high_atr": -0.1239,
-        "slope_low_atr": 0.0042,
-        "touches_high": -0.1979,
-        "touches_low": 0.2698,
-        "breakout_strength_atr": -0.3779,
-        "trend20_signed": -0.0689,
-        "gap_atr": -0.3223,
-        "atr_pct": 0.1947
+        "intercept": -1.9644,
+        "geometric_r": 0.3267,
+        "compression": -0.0234,
+        "r2_high": -0.0507,
+        "r2_low": -0.1235,
+        "slope_high_atr": -0.1249,
+        "slope_low_atr": 0.0028,
+        "touches_high": -0.193,
+        "touches_low": 0.2672,
+        "breakout_strength_atr": -0.3796,
+        "trend20_signed": -0.0685,
+        "gap_atr": -0.3231,
+        "atr_pct": 0.1926
       }
     },
     "10": {
@@ -80,18 +80,18 @@
         "top_quartile_median_realized_r": -1.0
       },
       "coefficients": {
-        "intercept": -2.9577,
-        "geometric_r": 0.107,
-        "compression": -0.1813,
-        "r2_high": -0.0546,
-        "r2_low": -0.1724,
-        "slope_high_atr": -0.0989,
+        "intercept": -2.9568,
+        "geometric_r": 0.1072,
+        "compression": -0.1818,
+        "r2_high": -0.0547,
+        "r2_low": -0.1729,
+        "slope_high_atr": -0.0991,
         "slope_low_atr": 0.0475,
-        "touches_high": 0.0294,
-        "touches_low": 0.0444,
-        "breakout_strength_atr": -0.0964,
-        "trend20_signed": -0.0233,
-        "gap_atr": -0.0633,
+        "touches_high": 0.0295,
+        "touches_low": 0.0445,
+        "breakout_strength_atr": -0.0967,
+        "trend20_signed": -0.0234,
+        "gap_atr": -0.0635,
         "atr_pct": -0.0128
       }
     },
@@ -105,8 +105,8 @@
     "schema_version": 1,
     "engine": "pattern_ranker",
     "dataset": {
-      "manifest_sha256": "adb8c20b6d15f923d70ee952c3b057eb3f125d7f24ea69b48ba631d9fea878ea",
-      "manifest_bytes": 27673
+      "manifest_sha256": "d9edd9938cb517a10aec5867cfb971f205626db4fc0530a80d3ae7f81fa44dd0",
+      "manifest_bytes": 27635
     },
     "model_version": "logit-v1-frozen-2026-09-30",
     "reproducibility": {
