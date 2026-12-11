@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T14:50:31.328735+00:00",
+  "generated_at_utc": "2026-12-11T00:37:09.633977+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,33 +8,74 @@
     "daily_range_atr": 2.5
   },
   "observations": {
-    "VIX": {
-      "session_date": "2026-12-09",
+    "SILVER_FUT": {
+      "session_date": "2026-12-10",
       "events": [
         {
           "type": "GAP",
-          "direction": "UP",
-          "magnitude_pct": 4.03,
-          "subtype": "GAP_FADE_WATCH",
+          "direction": "DOWN",
+          "magnitude_pct": -5.05,
+          "subtype": "GAP_CONTINUATION_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         },
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -5.04,
+          "magnitude_pct": -5.85,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
     },
-    "GVZ": {
-      "session_date": "2026-12-09",
+    "VIX": {
+      "session_date": "2026-12-10",
       "events": [
         {
           "type": "GAP",
           "direction": "UP",
-          "magnitude_pct": 4.28,
+          "magnitude_pct": 4.68,
+          "subtype": "GAP_CONTINUATION_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        },
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 26.53,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "OVX": {
+      "session_date": "2026-12-10",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "DOWN",
+          "magnitude_pct": -3.19,
           "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        }
+      ]
+    },
+    "GVZ": {
+      "session_date": "2026-12-10",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "DOWN",
+          "magnitude_pct": -3.71,
+          "subtype": "GAP_FADE_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        }
+      ]
+    },
+    "NVIDIA": {
+      "session_date": "2026-12-10",
+      "events": [
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "DOWN",
+          "magnitude_pct": -5.46,
+          "note": "Magnitude alone is not an entry signal."
         }
       ]
     },

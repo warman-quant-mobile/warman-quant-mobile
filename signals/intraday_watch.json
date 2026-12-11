@@ -1,61 +1,48 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-10T14:56:36.453634+00:00",
+  "generated_at_utc": "2026-12-11T00:37:10.822058+00:00",
   "observations": [
     {
-      "symbol": "SP500",
-      "bar_start_utc": "2026-12-09T20:30:00+00:00",
-      "events": [
-        "HOURLY_SHOCK_2_5ATR"
-      ],
-      "gap_pct": -0.0,
-      "hourly_move_pct": 1.16,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "WTI_FUT",
-      "bar_start_utc": "2026-12-10T13:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": 0.0,
-      "hourly_move_pct": 0.17,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "BRENT_FUT",
-      "bar_start_utc": "2026-12-10T13:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": 0.08,
-      "hourly_move_pct": 0.06,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "ABB",
-      "bar_start_utc": "2026-12-10T13:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": -0.05,
-      "hourly_move_pct": -0.17,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "TESLA",
-      "bar_start_utc": "2026-12-09T20:30:00+00:00",
+      "symbol": "NVIDIA",
+      "bar_start_utc": "2026-12-10T20:30:00+00:00",
       "events": [
         "FAILED_LOW_20H"
       ],
-      "gap_pct": 0.01,
-      "hourly_move_pct": 0.02,
+      "gap_pct": -0.01,
+      "hourly_move_pct": -0.77,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "MICROSOFT",
+      "bar_start_utc": "2026-12-10T20:30:00+00:00",
+      "events": [
+        "FAILED_LOW_20H"
+      ],
+      "gap_pct": -0.01,
+      "hourly_move_pct": -0.16,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "BITCOIN",
+      "bar_start_utc": "2026-12-10T23:00:00+00:00",
+      "events": [
+        "FAILED_LOW_20H"
+      ],
+      "gap_pct": -0.04,
+      "hourly_move_pct": 0.37,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "ETHEREUM",
+      "bar_start_utc": "2026-12-10T23:00:00+00:00",
+      "events": [
+        "FAILED_LOW_20H"
+      ],
+      "gap_pct": -0.01,
+      "hourly_move_pct": 0.12,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     }
   ],
-  "excluded": {
-    "OVX": "STALE_HOURLY",
-    "GVZ": "STALE_HOURLY"
-  },
+  "excluded": {},
   "note": "Hourly data may be delayed; market sessions vary. Events require a separate validated 10R target and executable instrument quote before proposal."
 }
