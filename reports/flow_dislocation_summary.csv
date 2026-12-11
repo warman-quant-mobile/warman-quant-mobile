@@ -53,9 +53,9 @@ NVIDIA,relative_reversal,10,15,0.7481,7,2.8889,2.671,False
 NVIDIA,relative_momentum,3,17,1.2823,3,5.1412,,False
 NVIDIA,relative_momentum,5,16,3.5876,3,6.5195,,False
 NVIDIA,relative_momentum,10,15,3.0461,3,13.2081,,False
-NVIDIA,weekly_close_reversal,3,54,0.4336,24,1.1983,1.769,True
-NVIDIA,weekly_close_reversal,5,50,0.8064,21,2.5821,2.293,True
-NVIDIA,weekly_close_reversal,10,37,0.9231,18,4.3862,3.051,True
+NVIDIA,weekly_close_reversal,3,54,0.4336,24,1.2008,1.771,True
+NVIDIA,weekly_close_reversal,5,50,0.8064,20,2.4269,2.157,True
+NVIDIA,weekly_close_reversal,10,37,0.9231,17,4.2555,2.879,True
 NVIDIA,breakout,3,88,0.1293,37,0.6512,1.466,True
 NVIDIA,breakout,5,74,1.2176,32,0.3634,1.187,True
 NVIDIA,breakout,10,59,1.3362,23,1.7009,1.606,True

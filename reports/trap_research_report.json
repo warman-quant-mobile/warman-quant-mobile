@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:32:24.484662+00:00",
+  "generated_at": "2026-12-11T03:23:52.388204+00:00",
   "validated_edge": false,
   "research_only": true,
   "split_date": "2023-12-05",
@@ -1868,11 +1868,11 @@
         "mean_R": -0.121
       },
       "holdout": {
-        "n": 203,
-        "mean_net_pct": -0.57,
-        "profit_factor": 0.608,
-        "win_rate": 0.35,
-        "mean_R": -0.296
+        "n": 204,
+        "mean_net_pct": -0.571,
+        "profit_factor": 0.607,
+        "win_rate": 0.348,
+        "mean_R": -0.303
       },
       "holdout_trades": [
         {
@@ -2980,6 +2980,15 @@
           "exit_date": "2026-12-01",
           "return": -0.04776147486806415,
           "R": -1.0670219202750273,
+          "reason": "stop"
+        },
+        {
+          "symbol": "MICROSOFT",
+          "signal_date": "2026-12-02",
+          "entry_date": "2026-12-03",
+          "exit_date": "2026-12-03",
+          "return": -0.007762795275462861,
+          "R": -1.6298822070844776,
           "reason": "stop"
         },
         {
@@ -4865,11 +4874,11 @@
         "mean_R": -0.121
       },
       "holdout": {
-        "n": 125,
-        "mean_net_pct": -0.555,
-        "profit_factor": 0.646,
-        "win_rate": 0.352,
-        "mean_R": -0.217
+        "n": 126,
+        "mean_net_pct": -0.557,
+        "profit_factor": 0.643,
+        "win_rate": 0.349,
+        "mean_R": -0.228
       },
       "holdout_trades": [
         {
@@ -5527,6 +5536,15 @@
           "exit_date": "2026-12-01",
           "return": -0.04776147486806415,
           "R": -1.0670219202750273,
+          "reason": "stop"
+        },
+        {
+          "symbol": "MICROSOFT",
+          "signal_date": "2026-12-02",
+          "entry_date": "2026-12-03",
+          "exit_date": "2026-12-03",
+          "return": -0.007762795275462861,
+          "R": -1.6298822070844776,
           "reason": "stop"
         },
         {
