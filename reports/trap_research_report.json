@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T03:23:52.388204+00:00",
+  "generated_at": "2026-12-11T20:49:07.889232+00:00",
   "validated_edge": false,
   "research_only": true,
-  "split_date": "2023-12-05",
+  "split_date": "2023-12-06",
   "method": "Failed downside break and same-day reclaim of previous 10/20-session low, enter next open, stop at signal low, 3R target, 2/5 day timeout, adverse same-bar stop precedence, 20-30bp costs",
   "results": {
     "10d_2d": {
@@ -15,10 +15,10 @@
       },
       "holdout": {
         "n": 204,
-        "mean_net_pct": -0.357,
-        "profit_factor": 0.647,
-        "win_rate": 0.412,
-        "mean_R": -0.25
+        "mean_net_pct": -0.371,
+        "profit_factor": 0.638,
+        "win_rate": 0.407,
+        "mean_R": -0.257
       },
       "holdout_trades": [
         {
@@ -878,15 +878,6 @@
         },
         {
           "symbol": "MICROSOFT",
-          "signal_date": "2023-12-04",
-          "entry_date": "2023-12-05",
-          "exit_date": "2023-12-06",
-          "return": 0.0044128135015857346,
-          "R": 0.4555118931976259,
-          "reason": "time_exit_close"
-        },
-        {
-          "symbol": "MICROSOFT",
           "signal_date": "2024-02-21",
           "entry_date": "2024-02-22",
           "exit_date": "2024-02-23",
@@ -1444,6 +1435,15 @@
           "reason": "time_exit_close"
         },
         {
+          "symbol": "TESLA",
+          "signal_date": "2026-12-08",
+          "entry_date": "2026-12-09",
+          "exit_date": "2026-12-09",
+          "return": -0.024274804444509687,
+          "R": -1.1410118719457458,
+          "reason": "stop"
+        },
+        {
           "symbol": "AMAZON",
           "signal_date": "2024-04-25",
           "entry_date": "2024-04-26",
@@ -1868,11 +1868,11 @@
         "mean_R": -0.121
       },
       "holdout": {
-        "n": 204,
-        "mean_net_pct": -0.571,
-        "profit_factor": 0.607,
-        "win_rate": 0.348,
-        "mean_R": -0.303
+        "n": 203,
+        "mean_net_pct": -0.58,
+        "profit_factor": 0.603,
+        "win_rate": 0.345,
+        "mean_R": -0.31
       },
       "holdout_trades": [
         {
@@ -2729,15 +2729,6 @@
           "return": -0.04006554214587765,
           "R": -1.0809377072698145,
           "reason": "stop"
-        },
-        {
-          "symbol": "MICROSOFT",
-          "signal_date": "2023-12-04",
-          "entry_date": "2023-12-05",
-          "exit_date": "2023-12-11",
-          "return": 0.01123502640026497,
-          "R": 1.1597336130047136,
-          "reason": "time_exit_close"
         },
         {
           "symbol": "MICROSOFT",
