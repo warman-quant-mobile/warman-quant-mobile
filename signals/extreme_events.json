@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T00:37:09.633977+00:00",
+  "generated_at_utc": "2026-12-11T15:43:51.093215+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,24 +8,6 @@
     "daily_range_atr": 2.5
   },
   "observations": {
-    "SILVER_FUT": {
-      "session_date": "2026-12-10",
-      "events": [
-        {
-          "type": "GAP",
-          "direction": "DOWN",
-          "magnitude_pct": -5.05,
-          "subtype": "GAP_CONTINUATION_WATCH",
-          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
-        },
-        {
-          "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -5.85,
-          "note": "Magnitude alone is not an entry signal."
-        }
-      ]
-    },
     "VIX": {
       "session_date": "2026-12-10",
       "events": [
@@ -80,23 +62,23 @@
       ]
     },
     "BITCOIN": {
-      "session_date": "2026-12-09",
+      "session_date": "2026-12-10",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
-          "direction": "UP",
-          "magnitude_pct": 6.6,
+          "direction": "DOWN",
+          "magnitude_pct": -7.03,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
     },
-    "ETHEREUM": {
-      "session_date": "2026-12-09",
+    "SOLANA": {
+      "session_date": "2026-12-10",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
-          "direction": "UP",
-          "magnitude_pct": 5.65,
+          "direction": "DOWN",
+          "magnitude_pct": -7.22,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
