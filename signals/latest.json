@@ -1,16 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-11T15:43:19.479136+00:00",
-  "source_manifest_utc": "2026-12-11T15:42:39.176690+00:00",
+  "generated_at_utc": "2026-12-12T00:48:15.885078+00:00",
+  "source_manifest_utc": "2026-12-12T00:47:44.985440+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
   "rejected": {},
   "screening_funnel": {
     "eligible": 30,
-    "directional_breakouts": 0,
-    "positive_reference_reward": 0,
+    "directional_breakouts": 1,
+    "positive_reference_reward": 1,
     "reference_10r": 0
   },
-  "diagnostic_watchlist": [],
+  "diagnostic_watchlist": [
+    {
+      "symbol": "META",
+      "direction": "LONG",
+      "session_date": "2026-12-11",
+      "reference_reward_risk_after_proxy_cost": 1.71,
+      "reason": "BELOW_10R_REFERENCE",
+      "note": "Research diagnostics only; historical reference is not a validated target."
+    }
+  ],
   "warning": "Historical reference targets are NOT forecasts. 20bp proxy costs are NOT actual mini future costs. A 10R geometric ratio is not proven expected value. No automatic trading."
 }

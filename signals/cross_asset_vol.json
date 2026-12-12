@@ -6,6 +6,15 @@
       "underlying": "WTI_FUT",
       "observations": [
         {
+          "date": "2026-03-23",
+          "vol": 89.78,
+          "asset": 88.13,
+          "tags": [
+            "VOL_TOP_5PCT",
+            "ASSET_20D_MOVE_15PCT"
+          ]
+        },
+        {
           "date": "2026-03-24",
           "vol": 89.34,
           "asset": 92.35,
@@ -832,14 +841,6 @@
           "asset": 82.4,
           "tags": [
             "ASSET_20D_MOVE_15PCT"
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "vol": 41.63,
-          "asset": 76.37,
-          "tags": [
-            "ASSET_5D_MOVE_8PCT"
           ]
         }
       ]
