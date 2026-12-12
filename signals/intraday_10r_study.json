@@ -2,7 +2,7 @@
   "status": "RESEARCH_ONLY",
   "results": {
     "OMXS30": {
-      "hourly_bars": 535,
+      "hourly_bars": 536,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -40,7 +40,7 @@
       }
     },
     "DAX": {
-      "hourly_bars": 539,
+      "hourly_bars": 540,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -78,7 +78,7 @@
       }
     },
     "SP500": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -116,7 +116,7 @@
       }
     },
     "NASDAQ100": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -154,7 +154,7 @@
       }
     },
     "GOLD_FUT": {
-      "hourly_bars": 1129,
+      "hourly_bars": 1135,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -192,15 +192,15 @@
       }
     },
     "SILVER_FUT": {
-      "hourly_bars": 1125,
+      "hourly_bars": 1131,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 39,
+          "events": 40,
           "targets_10r": 0,
-          "stops": 19,
+          "stops": 20,
           "reached_10r_mfe": 0,
-          "mean_realized_r": 0.444,
+          "mean_realized_r": 0.407,
           "max_mfe_r": 6.263
         },
         "FAILED_LOW_20H": {
@@ -230,16 +230,16 @@
       }
     },
     "WTI_FUT": {
-      "hourly_bars": 1129,
+      "hourly_bars": 1135,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 63,
+          "events": 64,
           "targets_10r": 0,
           "stops": 37,
           "reached_10r_mfe": 0,
-          "mean_realized_r": 0.316,
-          "max_mfe_r": 5.52
+          "mean_realized_r": 0.392,
+          "max_mfe_r": 6.453
         },
         "FAILED_LOW_20H": {
           "events": 59,
@@ -268,7 +268,7 @@
       }
     },
     "BRENT_FUT": {
-      "hourly_bars": 1125,
+      "hourly_bars": 1131,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -280,11 +280,11 @@
           "max_mfe_r": 6.528
         },
         "FAILED_LOW_20H": {
-          "events": 55,
+          "events": 57,
           "targets_10r": 0,
-          "stops": 41,
+          "stops": 43,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.334,
+          "mean_realized_r": -0.358,
           "max_mfe_r": 4.3
         },
         "SHOCK_CONT": {
@@ -306,7 +306,7 @@
       }
     },
     "US30Y_BOND_FUT": {
-      "hourly_bars": 1126,
+      "hourly_bars": 1132,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -344,15 +344,15 @@
       }
     },
     "US10Y_NOTE_FUT": {
-      "hourly_bars": 1126,
+      "hourly_bars": 1132,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 49,
+          "events": 50,
           "targets_10r": 0,
-          "stops": 36,
+          "stops": 37,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.649,
+          "mean_realized_r": -0.656,
           "max_mfe_r": 2.72
         },
         "FAILED_LOW_20H": {
@@ -382,7 +382,7 @@
       }
     },
     "US30Y_YIELD": {
-      "hourly_bars": 412,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -420,7 +420,7 @@
       }
     },
     "US10Y_YIELD": {
-      "hourly_bars": 412,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -458,7 +458,7 @@
       }
     },
     "VIX": {
-      "hourly_bars": 826,
+      "hourly_bars": 832,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -496,7 +496,7 @@
       }
     },
     "OVX": {
-      "hourly_bars": 271,
+      "hourly_bars": 277,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -534,7 +534,7 @@
       }
     },
     "GVZ": {
-      "hourly_bars": 271,
+      "hourly_bars": 277,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -572,23 +572,23 @@
       }
     },
     "EURUSD": {
-      "hourly_bars": 1420,
+      "hourly_bars": 1427,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 35,
+          "events": 36,
           "targets_10r": 0,
-          "stops": 21,
+          "stops": 22,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.195,
+          "mean_realized_r": -0.217,
           "max_mfe_r": 3.429
         },
         "FAILED_LOW_20H": {
-          "events": 63,
+          "events": 64,
           "targets_10r": 0,
-          "stops": 51,
+          "stops": 52,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.723,
+          "mean_realized_r": -0.727,
           "max_mfe_r": 2.59
         },
         "SHOCK_CONT": {
@@ -610,23 +610,23 @@
       }
     },
     "USDSEK": {
-      "hourly_bars": 1421,
+      "hourly_bars": 1429,
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 97,
+          "events": 98,
           "targets_10r": 0,
-          "stops": 80,
+          "stops": 81,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.687,
+          "mean_realized_r": -0.691,
           "max_mfe_r": 3.413
         },
         "FAILED_LOW_20H": {
-          "events": 63,
+          "events": 64,
           "targets_10r": 0,
-          "stops": 35,
+          "stops": 36,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.121,
+          "mean_realized_r": -0.135,
           "max_mfe_r": 3.863
         },
         "SHOCK_CONT": {
@@ -648,7 +648,7 @@
       }
     },
     "INVESTOR_B": {
-      "hourly_bars": 534,
+      "hourly_bars": 535,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -686,7 +686,7 @@
       }
     },
     "VOLVO_B": {
-      "hourly_bars": 534,
+      "hourly_bars": 535,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -724,7 +724,7 @@
       }
     },
     "ATLAS_A": {
-      "hourly_bars": 534,
+      "hourly_bars": 535,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -762,7 +762,7 @@
       }
     },
     "ABB": {
-      "hourly_bars": 534,
+      "hourly_bars": 535,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -800,7 +800,7 @@
       }
     },
     "NVIDIA": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -838,7 +838,7 @@
       }
     },
     "MICROSOFT": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -876,7 +876,7 @@
       }
     },
     "APPLE": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -914,7 +914,7 @@
       }
     },
     "TESLA": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -952,7 +952,7 @@
       }
     },
     "AMAZON": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -990,7 +990,7 @@
       }
     },
     "META": {
-      "hourly_bars": 411,
+      "hourly_bars": 416,
       "sample_gate_passed": false,
       "setups": {
         "FAILED_HIGH_20H": {
@@ -1032,19 +1032,19 @@
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 71,
+          "events": 73,
           "targets_10r": 0,
           "stops": 34,
           "reached_10r_mfe": 0,
-          "mean_realized_r": 0.761,
+          "mean_realized_r": 0.856,
           "max_mfe_r": 7.993
         },
         "FAILED_LOW_20H": {
-          "events": 81,
+          "events": 82,
           "targets_10r": 0,
-          "stops": 64,
+          "stops": 65,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.642,
+          "mean_realized_r": -0.647,
           "max_mfe_r": 4.792
         },
         "SHOCK_CONT": {
@@ -1070,19 +1070,19 @@
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 56,
+          "events": 55,
           "targets_10r": 1,
           "stops": 33,
           "reached_10r_mfe": 1,
-          "mean_realized_r": 0.659,
+          "mean_realized_r": 0.646,
           "max_mfe_r": 12.115
         },
         "FAILED_LOW_20H": {
-          "events": 58,
+          "events": 57,
           "targets_10r": 0,
-          "stops": 42,
+          "stops": 41,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.317,
+          "mean_realized_r": -0.305,
           "max_mfe_r": 5.637
         },
         "SHOCK_CONT": {
@@ -1108,19 +1108,19 @@
       "sample_gate_passed": true,
       "setups": {
         "FAILED_HIGH_20H": {
-          "events": 55,
+          "events": 54,
           "targets_10r": 0,
           "stops": 32,
           "reached_10r_mfe": 0,
-          "mean_realized_r": 0.506,
+          "mean_realized_r": 0.515,
           "max_mfe_r": 7.991
         },
         "FAILED_LOW_20H": {
-          "events": 82,
+          "events": 81,
           "targets_10r": 0,
-          "stops": 58,
+          "stops": 57,
           "reached_10r_mfe": 0,
-          "mean_realized_r": -0.347,
+          "mean_realized_r": -0.339,
           "max_mfe_r": 4.399
         },
         "SHOCK_CONT": {

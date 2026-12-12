@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T00:48:16.500034+00:00",
+  "generated_at_utc": "2026-12-12T15:04:30.394916+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -14,7 +14,18 @@
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -6.06,
+          "magnitude_pct": -5.75,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "BRENT_FUT": {
+      "session_date": "2026-12-11",
+      "events": [
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "DOWN",
+          "magnitude_pct": -6.0,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
@@ -62,28 +73,6 @@
           "type": "EXTREME_DAILY_RETURN",
           "direction": "UP",
           "magnitude_pct": 5.85,
-          "note": "Magnitude alone is not an entry signal."
-        }
-      ]
-    },
-    "BITCOIN": {
-      "session_date": "2026-12-10",
-      "events": [
-        {
-          "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -7.03,
-          "note": "Magnitude alone is not an entry signal."
-        }
-      ]
-    },
-    "SOLANA": {
-      "session_date": "2026-12-10",
-      "events": [
-        {
-          "type": "EXTREME_DAILY_RETURN",
-          "direction": "DOWN",
-          "magnitude_pct": -7.22,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
