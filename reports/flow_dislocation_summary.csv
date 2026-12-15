@@ -8,7 +8,7 @@ INVESTOR_B,relative_momentum,10,0,,0,,,False
 INVESTOR_B,weekly_close_reversal,3,4,-1.4677,0,,,False
 INVESTOR_B,weekly_close_reversal,5,4,2.6069,0,,,False
 INVESTOR_B,weekly_close_reversal,10,3,0.5493,0,,,False
-INVESTOR_B,breakout,3,92,-0.2902,40,-0.0173,0.975,True
+INVESTOR_B,breakout,3,92,-0.2902,39,-0.0692,0.903,True
 INVESTOR_B,breakout,5,77,-0.0384,33,0.0383,1.039,True
 INVESTOR_B,breakout,10,63,-0.1177,26,0.3593,1.343,True
 VOLVO_B,relative_reversal,3,7,0.5195,3,-1.7847,0.446,False
@@ -22,7 +22,7 @@ VOLVO_B,weekly_close_reversal,5,14,0.4789,11,-0.5923,0.556,False
 VOLVO_B,weekly_close_reversal,10,12,-0.4805,11,0.1713,1.168,False
 VOLVO_B,breakout,3,78,-0.2663,30,-0.2886,0.762,True
 VOLVO_B,breakout,5,65,0.2868,24,0.4549,1.366,True
-VOLVO_B,breakout,10,50,1.0677,18,1.1569,1.668,True
+VOLVO_B,breakout,10,50,1.0677,19,1.1952,1.728,True
 ATLAS_A,relative_reversal,3,6,-1.115,3,-0.5481,0.531,False
 ATLAS_A,relative_reversal,5,6,0.8068,3,0.0477,1.088,False
 ATLAS_A,relative_reversal,10,5,-0.9251,3,-2.4617,0.0,False
@@ -44,7 +44,7 @@ ABB,relative_momentum,10,2,-3.9318,4,2.9206,11.876,False
 ABB,weekly_close_reversal,3,12,0.6138,9,0.1934,1.101,False
 ABB,weekly_close_reversal,5,12,0.6001,9,-0.5484,0.81,False
 ABB,weekly_close_reversal,10,12,2.7913,7,-1.6374,0.472,False
-ABB,breakout,3,86,-0.0215,42,-0.268,0.725,True
+ABB,breakout,3,86,-0.0215,41,-0.3301,0.67,True
 ABB,breakout,5,77,0.0207,39,-0.4605,0.648,True
 ABB,breakout,10,56,0.4588,27,0.7082,1.582,True
 NVIDIA,relative_reversal,3,17,0.1315,8,-3.2527,0.175,False
@@ -54,7 +54,7 @@ NVIDIA,relative_momentum,3,17,1.2823,3,5.1412,,False
 NVIDIA,relative_momentum,5,16,3.5876,3,6.5195,,False
 NVIDIA,relative_momentum,10,15,3.0461,3,13.2081,,False
 NVIDIA,weekly_close_reversal,3,54,0.4336,24,1.2008,1.771,True
-NVIDIA,weekly_close_reversal,5,50,0.8064,20,2.4269,2.157,True
+NVIDIA,weekly_close_reversal,5,50,0.8064,21,2.2148,2.058,True
 NVIDIA,weekly_close_reversal,10,37,0.9231,17,4.2555,2.879,True
 NVIDIA,breakout,3,88,0.1293,37,0.6512,1.466,True
 NVIDIA,breakout,5,74,1.2176,32,0.3634,1.187,True
@@ -80,7 +80,7 @@ APPLE,relative_momentum,10,4,6.2338,4,0.6497,2.986,False
 APPLE,weekly_close_reversal,3,16,1.2773,19,1.7456,4.303,False
 APPLE,weekly_close_reversal,5,16,0.7337,18,2.2925,4.691,False
 APPLE,weekly_close_reversal,10,15,0.8599,16,2.4633,2.511,False
-APPLE,breakout,3,104,0.0037,34,0.0412,1.048,True
+APPLE,breakout,3,105,-0.0048,34,0.0412,1.048,True
 APPLE,breakout,5,88,0.4013,30,-0.1936,0.874,True
 APPLE,breakout,10,65,1.4302,23,0.6004,1.511,True
 META,relative_reversal,3,16,-1.5732,9,-0.1834,0.92,False
@@ -89,12 +89,12 @@ META,relative_reversal,10,15,1.7347,9,1.93,1.749,False
 META,relative_momentum,3,10,-0.5691,8,0.8809,2.137,False
 META,relative_momentum,5,10,-1.4285,8,-0.4691,0.718,False
 META,relative_momentum,10,10,-2.4841,7,1.1635,1.404,False
-META,weekly_close_reversal,3,37,0.8627,19,0.5075,1.327,True
+META,weekly_close_reversal,3,38,0.8958,19,0.5075,1.327,True
 META,weekly_close_reversal,5,32,0.8543,18,0.7531,1.31,True
 META,weekly_close_reversal,10,28,2.9589,14,-0.303,0.887,False
-META,breakout,3,83,-0.1502,32,0.6354,1.602,True
-META,breakout,5,71,0.0924,27,0.0699,1.044,True
-META,breakout,10,57,1.5682,22,0.7833,1.339,True
+META,breakout,3,83,-0.1782,33,0.7273,1.71,True
+META,breakout,5,71,0.085,27,0.0699,1.044,True
+META,breakout,10,57,1.5712,22,0.7833,1.339,True
 AMAZON,relative_reversal,3,6,0.912,3,-0.0257,0.983,False
 AMAZON,relative_reversal,5,5,-1.9479,3,-1.5026,0.477,False
 AMAZON,relative_reversal,10,5,0.1518,3,1.7248,2.972,False
@@ -104,6 +104,6 @@ AMAZON,relative_momentum,10,6,0.6257,5,-2.2665,0.258,False
 AMAZON,weekly_close_reversal,3,21,0.7148,16,2.4015,3.239,False
 AMAZON,weekly_close_reversal,5,21,1.0311,14,2.9604,2.775,False
 AMAZON,weekly_close_reversal,10,17,3.0245,13,5.4698,5.428,False
-AMAZON,breakout,3,89,-0.2171,31,0.1134,1.102,True
-AMAZON,breakout,5,77,0.1953,29,-0.1769,0.9,True
-AMAZON,breakout,10,61,1.0109,22,0.8839,1.472,True
+AMAZON,breakout,3,89,-0.2428,31,0.1134,1.102,True
+AMAZON,breakout,5,77,0.1916,29,-0.1769,0.9,True
+AMAZON,breakout,10,61,1.0096,22,0.8839,1.472,True

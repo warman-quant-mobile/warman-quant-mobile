@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T13:58:35.532067+00:00",
+  "generated_at": "2026-12-15T11:25:13.018364+00:00",
   "validated_edge": false,
   "research_only": true,
-  "split_date": "2023-12-08",
+  "split_date": "2023-12-11",
   "symbols": [
     "INVESTOR_B",
     "VOLVO_B",
@@ -19,66 +19,66 @@
   ],
   "variants": {
     "63_absolute": {
-      "holdout_return": 0.0684,
-      "holdout_max_drawdown": 0.3298,
+      "holdout_return": -0.0,
+      "holdout_max_drawdown": 0.3368,
       "benchmarks_price_only": {
-        "INVESTOR_B": 0.8094,
-        "OMXS30": 0.4215
+        "INVESTOR_B": 0.7925,
+        "OMXS30": 0.4068
       },
-      "switches_total": 58,
-      "days_in_position_total": 2037,
+      "switches_total": 56,
+      "days_in_position_total": 2079,
       "total_days": 2513
     },
     "63_relative": {
-      "holdout_return": 0.227,
-      "holdout_max_drawdown": 0.3298,
+      "holdout_return": 0.1089,
+      "holdout_max_drawdown": 0.3368,
       "benchmarks_price_only": {
-        "INVESTOR_B": 0.8094,
-        "OMXS30": 0.4215
+        "INVESTOR_B": 0.7925,
+        "OMXS30": 0.4068
       },
-      "switches_total": 56,
-      "days_in_position_total": 2344,
+      "switches_total": 47,
+      "days_in_position_total": 2365,
       "total_days": 2513
     },
     "63_always": {
-      "holdout_return": 0.2214,
-      "holdout_max_drawdown": 0.3298,
+      "holdout_return": 0.1489,
+      "holdout_max_drawdown": 0.3368,
       "benchmarks_price_only": {
-        "INVESTOR_B": 0.8094,
-        "OMXS30": 0.4215
+        "INVESTOR_B": 0.7925,
+        "OMXS30": 0.4068
       },
-      "switches_total": 55,
+      "switches_total": 46,
       "days_in_position_total": 2449,
       "total_days": 2513
     },
     "126_absolute": {
-      "holdout_return": -0.0889,
-      "holdout_max_drawdown": 0.3378,
+      "holdout_return": -0.1371,
+      "holdout_max_drawdown": 0.3368,
       "benchmarks_price_only": {
-        "INVESTOR_B": 0.8094,
-        "OMXS30": 0.4215
+        "INVESTOR_B": 0.7925,
+        "OMXS30": 0.4068
       },
-      "switches_total": 44,
-      "days_in_position_total": 2113,
+      "switches_total": 40,
+      "days_in_position_total": 2155,
       "total_days": 2513
     },
     "126_relative": {
-      "holdout_return": -0.0144,
-      "holdout_max_drawdown": 0.3378,
+      "holdout_return": -0.0669,
+      "holdout_max_drawdown": 0.3368,
       "benchmarks_price_only": {
-        "INVESTOR_B": 0.8094,
-        "OMXS30": 0.4215
+        "INVESTOR_B": 0.7925,
+        "OMXS30": 0.4068
       },
       "switches_total": 42,
-      "days_in_position_total": 2323,
+      "days_in_position_total": 2302,
       "total_days": 2513
     },
     "126_always": {
-      "holdout_return": 0.0714,
-      "holdout_max_drawdown": 0.3378,
+      "holdout_return": -0.018,
+      "holdout_max_drawdown": 0.3368,
       "benchmarks_price_only": {
-        "INVESTOR_B": 0.8094,
-        "OMXS30": 0.4215
+        "INVESTOR_B": 0.7925,
+        "OMXS30": 0.4068
       },
       "switches_total": 40,
       "days_in_position_total": 2386,
