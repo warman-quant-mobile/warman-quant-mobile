@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T04:00:58.811149+00:00",
+  "generated_at_utc": "2026-12-15T19:50:19.976228+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -35,6 +35,17 @@
           "magnitude_pct": -4.42,
           "subtype": "GAP_FADE_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        }
+      ]
+    },
+    "ETHEREUM": {
+      "session_date": "2026-12-14",
+      "events": [
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "DOWN",
+          "magnitude_pct": -5.86,
+          "note": "Magnitude alone is not an entry signal."
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T15:04:02.707861+00:00",
+  "generated_at_utc": "2026-12-15T19:50:00.509685+00:00",
   "status": "RESEARCH_ONLY",
   "methodology": "251-session warmup; prior-close 20-day breakout plus MA50/MA200; next open; ATR20 x2; 10R gross-risk target; 20bps roundtrip friction; 60 sessions; stop first if same bar; worse gap fill; disjoint 60-session windows per side.",
   "results": {
@@ -115,12 +115,12 @@
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
       "SHORT": {
-        "events": 11,
+        "events": 10,
         "targets": 0,
-        "stops": 10,
+        "stops": 9,
         "timeouts": 1,
-        "mean_realized_r": -0.782,
-        "maximum_favorable_excursion_r": 3.473,
+        "mean_realized_r": -0.388,
+        "maximum_favorable_excursion_r": 6.351,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       }
     },
@@ -406,11 +406,11 @@
     },
     "ABB": {
       "LONG": {
-        "events": 21,
+        "events": 22,
         "targets": 0,
-        "stops": 10,
+        "stops": 11,
         "timeouts": 11,
-        "mean_realized_r": 1.144,
+        "mean_realized_r": 1.022,
         "maximum_favorable_excursion_r": 6.373,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
@@ -446,12 +446,12 @@
     },
     "MICROSOFT": {
       "LONG": {
-        "events": 24,
-        "targets": 0,
-        "stops": 13,
-        "timeouts": 11,
-        "mean_realized_r": 0.589,
-        "maximum_favorable_excursion_r": 6.076,
+        "events": 23,
+        "targets": 1,
+        "stops": 10,
+        "timeouts": 12,
+        "mean_realized_r": 1.024,
+        "maximum_favorable_excursion_r": 10.014,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
       "SHORT": {
@@ -486,11 +486,11 @@
     },
     "TESLA": {
       "LONG": {
-        "events": 16,
+        "events": 15,
         "targets": 2,
-        "stops": 13,
+        "stops": 12,
         "timeouts": 1,
-        "mean_realized_r": 0.808,
+        "mean_realized_r": 0.928,
         "maximum_favorable_excursion_r": 11.997,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },

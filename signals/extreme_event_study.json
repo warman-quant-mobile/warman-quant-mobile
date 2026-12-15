@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T15:04:30.969281+00:00",
+  "generated_at_utc": "2026-12-15T19:50:20.455813+00:00",
   "status": "EXPLORATORY_NOT_VALIDATED",
   "methodology": "Prior completed bar; next open; 2ATR stop; 10R target; 20bps proxy friction; 60 sessions; conservative gaps; nonoverlapping events per strategy.",
   "results": {
@@ -528,17 +528,17 @@
       "SHOCK_CONTINUATION": {
         "events": 35,
         "targets_10r": 3,
-        "stops": 21,
-        "timeouts": 11,
-        "mean_realized_r": 0.474,
+        "stops": 22,
+        "timeouts": 10,
+        "mean_realized_r": 0.462,
         "insufficient_sample": false
       },
       "SHOCK_FADE": {
         "events": 35,
         "targets_10r": 3,
-        "stops": 17,
-        "timeouts": 15,
-        "mean_realized_r": 0.845,
+        "stops": 19,
+        "timeouts": 13,
+        "mean_realized_r": 0.815,
         "insufficient_sample": false
       },
       "RANGE_CONTINUATION": {
@@ -554,17 +554,17 @@
       "GAP_CONTINUATION": {
         "events": 34,
         "targets_10r": 1,
-        "stops": 23,
-        "timeouts": 10,
-        "mean_realized_r": -0.257,
+        "stops": 22,
+        "timeouts": 11,
+        "mean_realized_r": -0.222,
         "insufficient_sample": false
       },
       "GAP_FADE": {
-        "events": 32,
-        "targets_10r": 3,
-        "stops": 17,
-        "timeouts": 12,
-        "mean_realized_r": 0.463,
+        "events": 31,
+        "targets_10r": 4,
+        "stops": 16,
+        "timeouts": 11,
+        "mean_realized_r": 1.001,
         "insufficient_sample": false
       },
       "SHOCK_CONTINUATION": {
@@ -612,17 +612,17 @@
       "SHOCK_CONTINUATION": {
         "events": 32,
         "targets_10r": 2,
-        "stops": 24,
-        "timeouts": 6,
-        "mean_realized_r": -0.052,
+        "stops": 23,
+        "timeouts": 7,
+        "mean_realized_r": -0.022,
         "insufficient_sample": false
       },
       "SHOCK_FADE": {
         "events": 32,
-        "targets_10r": 4,
-        "stops": 22,
+        "targets_10r": 3,
+        "stops": 23,
         "timeouts": 6,
-        "mean_realized_r": 0.618,
+        "mean_realized_r": 0.27,
         "insufficient_sample": false
       },
       "RANGE_CONTINUATION": {
