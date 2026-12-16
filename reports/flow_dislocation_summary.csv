@@ -80,9 +80,9 @@ APPLE,relative_momentum,10,4,6.2338,4,0.6497,2.986,False
 APPLE,weekly_close_reversal,3,16,1.2773,19,1.7456,4.303,False
 APPLE,weekly_close_reversal,5,16,0.7337,18,2.2925,4.691,False
 APPLE,weekly_close_reversal,10,15,0.8599,16,2.4633,2.511,False
-APPLE,breakout,3,105,-0.0048,34,0.0412,1.048,True
-APPLE,breakout,5,88,0.4013,30,-0.1936,0.874,True
-APPLE,breakout,10,65,1.4302,23,0.6004,1.511,True
+APPLE,breakout,3,104,0.0012,34,0.0412,1.048,True
+APPLE,breakout,5,88,0.3417,30,-0.1936,0.874,True
+APPLE,breakout,10,65,1.3739,23,0.6004,1.511,True
 META,relative_reversal,3,16,-1.5732,9,-0.1834,0.92,False
 META,relative_reversal,5,15,0.0782,9,0.8569,1.475,False
 META,relative_reversal,10,15,1.7347,9,1.93,1.749,False
@@ -92,9 +92,9 @@ META,relative_momentum,10,10,-2.4841,7,1.1635,1.404,False
 META,weekly_close_reversal,3,38,0.8958,19,0.5075,1.327,True
 META,weekly_close_reversal,5,32,0.8543,18,0.7531,1.31,True
 META,weekly_close_reversal,10,28,2.9589,14,-0.303,0.887,False
-META,breakout,3,83,-0.1782,33,0.7273,1.71,True
-META,breakout,5,71,0.085,27,0.0699,1.044,True
-META,breakout,10,57,1.5712,22,0.7833,1.339,True
+META,breakout,3,82,-0.1594,33,0.7273,1.71,True
+META,breakout,5,71,0.0527,27,0.0699,1.044,True
+META,breakout,10,57,1.5518,22,0.7833,1.339,True
 AMAZON,relative_reversal,3,6,0.912,3,-0.0257,0.983,False
 AMAZON,relative_reversal,5,5,-1.9479,3,-1.5026,0.477,False
 AMAZON,relative_reversal,10,5,0.1518,3,1.7248,2.972,False
@@ -104,6 +104,6 @@ AMAZON,relative_momentum,10,6,0.6257,5,-2.2665,0.258,False
 AMAZON,weekly_close_reversal,3,21,0.7148,16,2.4015,3.239,False
 AMAZON,weekly_close_reversal,5,21,1.0311,14,2.9604,2.775,False
 AMAZON,weekly_close_reversal,10,17,3.0245,13,5.4698,5.428,False
-AMAZON,breakout,3,89,-0.2428,31,0.1134,1.102,True
-AMAZON,breakout,5,77,0.1916,29,-0.1769,0.9,True
-AMAZON,breakout,10,61,1.0096,22,0.8839,1.472,True
+AMAZON,breakout,3,89,-0.24,31,0.1134,1.102,True
+AMAZON,breakout,5,77,0.14,29,-0.1769,0.9,True
+AMAZON,breakout,10,61,1.0073,22,0.8839,1.472,True
