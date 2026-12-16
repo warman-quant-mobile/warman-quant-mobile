@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-16T11:55:52.204106+00:00",
-  "source_manifest_utc": "2026-12-16T11:55:15.574442+00:00",
+  "generated_at_utc": "2026-12-16T18:21:08.010292+00:00",
+  "source_manifest_utc": "2026-12-16T18:20:24.952959+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
   "rejected": {},
@@ -15,8 +15,8 @@
     {
       "symbol": "NVIDIA",
       "direction": "SHORT",
-      "session_date": "2026-12-14",
-      "reference_reward_risk_after_proxy_cost": -1.13,
+      "session_date": "2026-12-15",
+      "reference_reward_risk_after_proxy_cost": -1.34,
       "reason": "BELOW_10R_REFERENCE",
       "note": "Research diagnostics only; historical reference is not a validated target."
     }
