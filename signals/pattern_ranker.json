@@ -105,8 +105,8 @@
     "schema_version": 1,
     "engine": "pattern_ranker",
     "dataset": {
-      "manifest_sha256": "4c721e541bed5953fbefa336b2ed98d84f84dcd8c33b9b26a063c4c828ce4731",
-      "manifest_bytes": 27641
+      "manifest_sha256": "559b159b393464fb23e85ab38d64581ca667e6c958ee536c32085e6762074026",
+      "manifest_bytes": 27647
     },
     "model_version": "logit-v1-frozen-2026-09-30",
     "reproducibility": {
