@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:09:54.496777+00:00",
+  "generated_at": "2026-12-16T23:26:54.144028+00:00",
   "validated_edge": false,
   "research_only": true,
   "split_date": "2023-12-11",
@@ -14,11 +14,11 @@
         "mean_R": -0.254
       },
       "holdout": {
-        "n": 208,
-        "mean_net_pct": -0.384,
-        "profit_factor": 0.629,
-        "win_rate": 0.404,
-        "mean_R": -0.261
+        "n": 206,
+        "mean_net_pct": -0.37,
+        "profit_factor": 0.64,
+        "win_rate": 0.408,
+        "mean_R": -0.257
       },
       "holdout_trades": [
         {
@@ -172,15 +172,6 @@
           "exit_date": "2026-10-27",
           "return": 0.022304686319150502,
           "R": 1.550078801866951,
-          "reason": "time_exit_close"
-        },
-        {
-          "symbol": "INVESTOR_B",
-          "signal_date": "2026-12-11",
-          "entry_date": "2026-12-14",
-          "exit_date": "2026-12-15",
-          "return": -0.0022454739936521566,
-          "R": -0.12531611247209645,
           "reason": "time_exit_close"
         },
         {
@@ -587,15 +578,6 @@
           "return": 0.014368672626777991,
           "R": 1.967521378134632,
           "reason": "time_exit_close"
-        },
-        {
-          "symbol": "ATLAS_A",
-          "signal_date": "2026-12-11",
-          "entry_date": "2026-12-14",
-          "exit_date": "2026-12-15",
-          "return": -0.03428318644928963,
-          "R": -1.0958981593790982,
-          "reason": "stop"
         },
         {
           "symbol": "ABB",
@@ -3758,10 +3740,10 @@
         "mean_R": -0.191
       },
       "holdout": {
-        "n": 129,
+        "n": 128,
         "mean_net_pct": -0.251,
-        "profit_factor": 0.757,
-        "win_rate": 0.457,
+        "profit_factor": 0.758,
+        "win_rate": 0.461,
         "mean_R": -0.169
       },
       "holdout_trades": [
@@ -3799,15 +3781,6 @@
           "exit_date": "2026-05-20",
           "return": 0.012307125835542944,
           "R": 0.5045914878236751,
-          "reason": "time_exit_close"
-        },
-        {
-          "symbol": "INVESTOR_B",
-          "signal_date": "2026-12-11",
-          "entry_date": "2026-12-14",
-          "exit_date": "2026-12-15",
-          "return": -0.0022454739936521566,
-          "R": -0.12531611247209645,
           "reason": "time_exit_close"
         },
         {

@@ -68,9 +68,9 @@ MICROSOFT,relative_momentum,10,3,4.3754,3,2.6734,2.218,False
 MICROSOFT,weekly_close_reversal,3,2,-0.0828,15,-1.1549,0.481,False
 MICROSOFT,weekly_close_reversal,5,2,1.3055,13,-1.6968,0.324,False
 MICROSOFT,weekly_close_reversal,10,2,-0.5237,13,-0.8788,0.695,False
-MICROSOFT,breakout,3,103,-0.1208,34,-0.0331,0.963,True
-MICROSOFT,breakout,5,83,0.0241,27,-0.3838,0.773,True
-MICROSOFT,breakout,10,63,0.753,22,-0.14,0.931,True
+MICROSOFT,breakout,3,103,-0.1415,34,-0.0331,0.963,True
+MICROSOFT,breakout,5,83,0.0187,27,-0.3838,0.773,True
+MICROSOFT,breakout,10,63,0.7457,22,-0.14,0.931,True
 APPLE,relative_reversal,3,4,0.3434,6,2.3809,28.399,False
 APPLE,relative_reversal,5,4,-1.0145,6,5.1813,29.566,False
 APPLE,relative_reversal,10,4,-3.4082,6,6.9391,33.311,False
@@ -92,9 +92,9 @@ META,relative_momentum,10,10,-2.4841,7,1.1635,1.404,False
 META,weekly_close_reversal,3,38,0.8958,19,0.5075,1.327,True
 META,weekly_close_reversal,5,32,0.8543,18,0.7531,1.31,True
 META,weekly_close_reversal,10,28,2.9589,14,-0.303,0.887,False
-META,breakout,3,82,-0.1594,33,0.7273,1.71,True
-META,breakout,5,71,0.0527,27,0.0699,1.044,True
-META,breakout,10,57,1.5518,22,0.7833,1.339,True
+META,breakout,3,82,-0.1644,33,0.7273,1.71,True
+META,breakout,5,71,0.0814,27,0.0699,1.044,True
+META,breakout,10,57,1.5311,22,0.7833,1.339,True
 AMAZON,relative_reversal,3,6,0.912,3,-0.0257,0.983,False
 AMAZON,relative_reversal,5,5,-1.9479,3,-1.5026,0.477,False
 AMAZON,relative_reversal,10,5,0.1518,3,1.7248,2.972,False
@@ -104,6 +104,6 @@ AMAZON,relative_momentum,10,6,0.6257,5,-2.2665,0.258,False
 AMAZON,weekly_close_reversal,3,21,0.7148,16,2.4015,3.239,False
 AMAZON,weekly_close_reversal,5,21,1.0311,14,2.9604,2.775,False
 AMAZON,weekly_close_reversal,10,17,3.0245,13,5.4698,5.428,False
-AMAZON,breakout,3,89,-0.24,31,0.1134,1.102,True
-AMAZON,breakout,5,77,0.14,29,-0.1769,0.9,True
-AMAZON,breakout,10,61,1.0073,22,0.8839,1.472,True
+AMAZON,breakout,3,88,-0.2272,31,0.1134,1.102,True
+AMAZON,breakout,5,76,0.1951,29,-0.1769,0.9,True
+AMAZON,breakout,10,60,1.0576,22,0.8839,1.472,True
