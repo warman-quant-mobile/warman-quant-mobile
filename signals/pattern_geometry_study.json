@@ -2189,20 +2189,20 @@
       "summary": {
         "all": {
           "n": 19,
-          "mean_r": 0.065,
+          "mean_r": 0.2,
           "median_r": -1.0,
-          "mean_geometric_r": 9.188,
-          "target_hits": 3,
+          "mean_geometric_r": 8.403,
+          "target_hits": 4,
           "mfe_5r": 3,
           "mfe_10r": 0,
           "max_mfe_r": 8.981
         },
         "train": {
           "n": 11,
-          "mean_r": -0.045,
+          "mean_r": 0.189,
           "median_r": -1.0,
-          "mean_geometric_r": 8.188,
-          "target_hits": 2,
+          "mean_geometric_r": 6.834,
+          "target_hits": 3,
           "mfe_5r": 1,
           "mfe_10r": 0,
           "max_mfe_r": 5.657
@@ -2221,10 +2221,10 @@
       "by_type": {
         "ASCENDING": {
           "all": {
-            "n": 6,
-            "mean_r": 1.473,
+            "n": 5,
+            "mean_r": 1.967,
             "median_r": -1.0,
-            "mean_geometric_r": 9.007,
+            "mean_geometric_r": 7.513,
             "target_hits": 2,
             "mfe_5r": 1,
             "mfe_10r": 0,
@@ -2232,20 +2232,20 @@
           },
           "train": {
             "n": 3,
-            "mean_r": -1.0,
+            "mean_r": 0.704,
             "median_r": -1.0,
-            "mean_geometric_r": 8.189,
-            "target_hits": 0,
+            "mean_geometric_r": 4.067,
+            "target_hits": 1,
             "mfe_5r": 0,
             "mfe_10r": 0,
-            "max_mfe_r": 0.898
+            "max_mfe_r": 4.562
           },
           "oos": {
-            "n": 3,
-            "mean_r": 3.945,
-            "median_r": 4.111,
-            "mean_geometric_r": 9.824,
-            "target_hits": 2,
+            "n": 2,
+            "mean_r": 3.862,
+            "median_r": 3.862,
+            "mean_geometric_r": 12.681,
+            "target_hits": 1,
             "mfe_5r": 1,
             "mfe_10r": 0,
             "max_mfe_r": 8.981
@@ -2317,21 +2317,21 @@
         },
         "RISING_WEDGE": {
           "all": {
-            "n": 8,
-            "mean_r": -0.649,
+            "n": 9,
+            "mean_r": -0.402,
             "median_r": -1.0,
-            "mean_geometric_r": 7.635,
-            "target_hits": 1,
+            "mean_geometric_r": 6.961,
+            "target_hits": 2,
             "mfe_5r": 0,
             "mfe_10r": 0,
             "max_mfe_r": 4.18
           },
           "train": {
-            "n": 4,
-            "mean_r": -0.299,
+            "n": 5,
+            "mean_r": 0.076,
             "median_r": -1.0,
-            "mean_geometric_r": 4.027,
-            "target_hits": 1,
+            "mean_geometric_r": 3.537,
+            "target_hits": 2,
             "mfe_5r": 0,
             "mfe_10r": 0,
             "max_mfe_r": 2.31
@@ -7701,24 +7701,24 @@
       "symbol": "ABB"
     },
     {
-      "date": "2017-12-29",
-      "type": "ASCENDING",
-      "side": "SHORT",
-      "geometric_r": 16.477,
-      "realized_r": -1.0,
-      "mfe_r": 0.678,
-      "outcome": "STOP",
-      "compression": 0.324,
-      "r2_high": 0.987,
+      "date": "2018-01-03",
+      "type": "RISING_WEDGE",
+      "side": "LONG",
+      "geometric_r": 1.575,
+      "realized_r": 1.575,
+      "mfe_r": 1.9,
+      "outcome": "MEASURED_TARGET",
+      "compression": 0.333,
+      "r2_high": 1.0,
       "r2_low": 0.966,
-      "slope_high_atr": 0.0761,
-      "slope_low_atr": 0.1431,
-      "touches_high": 5,
+      "slope_high_atr": 0.0856,
+      "slope_low_atr": 0.1477,
+      "touches_high": 6,
       "touches_low": 5,
-      "breakout_strength_atr": 0.069,
-      "trend20_signed": -0.005,
-      "gap_atr": -0.4054,
-      "atr_pct": 0.02872,
+      "breakout_strength_atr": 1.9523,
+      "trend20_signed": 0.0084,
+      "gap_atr": 0.6049,
+      "atr_pct": 0.02521,
       "symbol": "NVIDIA"
     },
     {
@@ -10227,8 +10227,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "559b159b393464fb23e85ab38d64581ca667e6c958ee536c32085e6762074026",
-      "manifest_bytes": 27647
+      "manifest_sha256": "20cdfe44c310cf0b1205c94c1d1df4144768ae823f5eb857d84d11910ce21a52",
+      "manifest_bytes": 27658
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T18:21:08.533130+00:00",
+  "generated_at_utc": "2026-12-17T06:33:18.045851+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,39 +8,33 @@
     "daily_range_atr": 2.5
   },
   "observations": {
+    "SILVER_FUT": {
+      "session_date": "2026-12-16",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "DOWN",
+          "magnitude_pct": -3.1,
+          "subtype": "GAP_CONTINUATION_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        }
+      ]
+    },
     "VIX": {
-      "session_date": "2026-12-15",
+      "session_date": "2026-12-16",
       "events": [
         {
           "type": "GAP",
           "direction": "DOWN",
-          "magnitude_pct": -3.54,
-          "subtype": "GAP_FADE_WATCH",
+          "magnitude_pct": -3.86,
+          "subtype": "GAP_CONTINUATION_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
-        }
-      ]
-    },
-    "GVZ": {
-      "session_date": "2026-12-15",
-      "events": [
+        },
         {
-          "type": "GAP",
+          "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -4.81,
-          "subtype": "GAP_FADE_WATCH",
-          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
-        }
-      ]
-    },
-    "TESLA": {
-      "session_date": "2026-12-15",
-      "events": [
-        {
-          "type": "GAP",
-          "direction": "UP",
-          "magnitude_pct": 3.62,
-          "subtype": "GAP_FADE_WATCH",
-          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+          "magnitude_pct": -6.42,
+          "note": "Magnitude alone is not an entry signal."
         }
       ]
     }
