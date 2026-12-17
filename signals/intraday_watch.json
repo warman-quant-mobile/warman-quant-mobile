@@ -1,65 +1,15 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-17T14:36:28.674513+00:00",
+  "generated_at_utc": "2026-12-17T20:45:50.011575+00:00",
   "observations": [
     {
-      "symbol": "GOLD_FUT",
-      "bar_start_utc": "2026-12-17T13:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": -0.0,
-      "hourly_move_pct": -0.35,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "SILVER_FUT",
-      "bar_start_utc": "2026-12-17T13:00:00+00:00",
+      "symbol": "NVIDIA",
+      "bar_start_utc": "2026-12-17T19:30:00+00:00",
       "events": [
         "FAILED_HIGH_20H"
       ],
       "gap_pct": 0.0,
-      "hourly_move_pct": -0.25,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "US10Y_NOTE_FUT",
-      "bar_start_utc": "2026-12-17T13:00:00+00:00",
-      "events": [
-        "FAILED_LOW_20H"
-      ],
-      "gap_pct": 0.0,
-      "hourly_move_pct": 0.03,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "VIX",
-      "bar_start_utc": "2026-12-17T13:00:00+00:00",
-      "events": [
-        "FAILED_LOW_20H"
-      ],
-      "gap_pct": 0.0,
-      "hourly_move_pct": 0.68,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "EURUSD",
-      "bar_start_utc": "2026-12-17T13:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": -0.01,
-      "hourly_move_pct": -0.16,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "INVESTOR_B",
-      "bar_start_utc": "2026-12-17T13:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": 0.0,
-      "hourly_move_pct": 0.09,
+      "hourly_move_pct": 0.45,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     }
   ],
