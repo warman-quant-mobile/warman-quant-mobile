@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T05:47:18.101150+00:00",
+  "generated_at": "2026-12-17T12:57:20.327303+00:00",
   "validated_edge": false,
   "research_only": true,
-  "split_date": "2023-12-11",
+  "split_date": "2023-12-12",
   "method": "Failed downside break and same-day reclaim of previous 10/20-session low, enter next open, stop at signal low, 3R target, 2/5 day timeout, adverse same-bar stop precedence, 20-30bp costs",
   "results": {
     "10d_2d": {
@@ -14,11 +14,11 @@
         "mean_R": -0.254
       },
       "holdout": {
-        "n": 206,
-        "mean_net_pct": -0.37,
-        "profit_factor": 0.64,
-        "win_rate": 0.408,
-        "mean_R": -0.257
+        "n": 208,
+        "mean_net_pct": -0.384,
+        "profit_factor": 0.629,
+        "win_rate": 0.404,
+        "mean_R": -0.261
       },
       "holdout_trades": [
         {
@@ -172,6 +172,15 @@
           "exit_date": "2026-10-27",
           "return": 0.022304686319150502,
           "R": 1.550078801866951,
+          "reason": "time_exit_close"
+        },
+        {
+          "symbol": "INVESTOR_B",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_date": "2026-12-15",
+          "return": -0.0022454739936521566,
+          "R": -0.12531611247209645,
           "reason": "time_exit_close"
         },
         {
@@ -578,6 +587,15 @@
           "return": 0.014368672626777991,
           "R": 1.967521378134632,
           "reason": "time_exit_close"
+        },
+        {
+          "symbol": "ATLAS_A",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_date": "2026-12-15",
+          "return": -0.03428318644928963,
+          "R": -1.0958981593790982,
+          "reason": "stop"
         },
         {
           "symbol": "ABB",
@@ -1879,11 +1897,11 @@
     },
     "10d_5d": {
       "train": {
-        "n": 565,
-        "mean_net_pct": 0.133,
-        "profit_factor": 1.092,
-        "win_rate": 0.414,
-        "mean_R": -0.13
+        "n": 566,
+        "mean_net_pct": 0.135,
+        "profit_factor": 1.094,
+        "win_rate": 0.415,
+        "mean_R": -0.127
       },
       "holdout": {
         "n": 204,
@@ -3740,10 +3758,10 @@
         "mean_R": -0.191
       },
       "holdout": {
-        "n": 128,
+        "n": 129,
         "mean_net_pct": -0.251,
-        "profit_factor": 0.758,
-        "win_rate": 0.461,
+        "profit_factor": 0.757,
+        "win_rate": 0.457,
         "mean_R": -0.169
       },
       "holdout_trades": [
@@ -3781,6 +3799,15 @@
           "exit_date": "2026-05-20",
           "return": 0.012307125835542944,
           "R": 0.5045914878236751,
+          "reason": "time_exit_close"
+        },
+        {
+          "symbol": "INVESTOR_B",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_date": "2026-12-15",
+          "return": -0.0022454739936521566,
+          "R": -0.12531611247209645,
           "reason": "time_exit_close"
         },
         {
