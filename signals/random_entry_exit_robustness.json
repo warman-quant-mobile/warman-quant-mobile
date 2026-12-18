@@ -27,172 +27,172 @@
     "stop_atr": 1.5,
     "horizon": 120
   },
-  "final_test_start": "2024-10-15",
+  "final_test_start": "2024-10-16",
   "robustness": {
     "20": {
       "trail20": {
-        "n": 3191,
+        "n": 3188,
         "pooled_mean_r": 0.197,
         "seed_mean_r": [
-          0.215,
-          0.234,
-          0.367,
-          0.126,
-          0.317,
-          0.365,
-          0.109,
-          -0.0,
-          0.18,
-          0.058
+          0.243,
+          0.272,
+          0.297,
+          0.185,
+          0.357,
+          0.342,
+          0.084,
+          -0.02,
+          0.208,
+          0.004
         ],
         "positive_seeds": 9,
-        "min_seed": -0.0,
-        "max_seed": 0.367
+        "min_seed": -0.02,
+        "max_seed": 0.357
       },
       "be2_trail20": {
-        "n": 3191,
-        "pooled_mean_r": 0.17,
+        "n": 3188,
+        "pooled_mean_r": 0.175,
         "seed_mean_r": [
-          0.216,
-          0.232,
-          0.379,
-          0.096,
+          0.252,
+          0.283,
+          0.301,
           0.155,
-          0.274,
-          0.093,
-          -0.019,
-          0.193,
-          0.076
+          0.202,
+          0.288,
+          0.096,
+          -0.038,
+          0.195,
+          0.013
         ],
         "positive_seeds": 9,
-        "min_seed": -0.019,
-        "max_seed": 0.379
+        "min_seed": -0.038,
+        "max_seed": 0.301
       }
     },
     "50": {
       "trail20": {
-        "n": 3191,
-        "pooled_mean_r": 0.099,
+        "n": 3188,
+        "pooled_mean_r": 0.1,
         "seed_mean_r": [
+          0.134,
+          0.171,
+          0.189,
+          0.093,
+          0.245,
+          0.233,
+          -0.007,
+          -0.095,
           0.109,
-          0.135,
-          0.253,
-          0.039,
-          0.201,
-          0.257,
-          0.016,
-          -0.076,
-          0.082,
-          -0.028
-        ],
-        "positive_seeds": 8,
-        "min_seed": -0.076,
-        "max_seed": 0.257
-      },
-      "be2_trail20": {
-        "n": 3191,
-        "pooled_mean_r": 0.073,
-        "seed_mean_r": [
-          0.102,
-          0.133,
-          0.248,
-          0.002,
-          0.064,
-          0.202,
-          -0.006,
-          -0.089,
-          0.087,
-          -0.012
+          -0.079
         ],
         "positive_seeds": 7,
-        "min_seed": -0.089,
-        "max_seed": 0.248
+        "min_seed": -0.095,
+        "max_seed": 0.245
+      },
+      "be2_trail20": {
+        "n": 3188,
+        "pooled_mean_r": 0.074,
+        "seed_mean_r": [
+          0.136,
+          0.169,
+          0.18,
+          0.057,
+          0.1,
+          0.199,
+          -0.003,
+          -0.105,
+          0.089,
+          -0.079
+        ],
+        "positive_seeds": 7,
+        "min_seed": -0.105,
+        "max_seed": 0.199
       }
     },
     "100": {
       "trail20": {
-        "n": 3191,
-        "pooled_mean_r": -0.03,
+        "n": 3188,
+        "pooled_mean_r": -0.029,
         "seed_mean_r": [
-          -0.029,
-          0.004,
-          0.103,
-          -0.075,
-          0.05,
-          0.114,
-          -0.106,
-          -0.177,
-          -0.045,
-          -0.14
+          -0.006,
+          0.038,
+          0.048,
+          -0.028,
+          0.098,
+          0.09,
+          -0.125,
+          -0.194,
+          -0.02,
+          -0.188
         ],
         "positive_seeds": 4,
-        "min_seed": -0.177,
-        "max_seed": 0.114
+        "min_seed": -0.194,
+        "max_seed": 0.098
       },
       "be2_trail20": {
-        "n": 3191,
-        "pooled_mean_r": -0.054,
+        "n": 3188,
+        "pooled_mean_r": -0.053,
         "seed_mean_r": [
-          -0.05,
-          -0.003,
-          0.088,
-          -0.112,
-          -0.066,
-          0.086,
+          -0.021,
+          0.03,
+          0.033,
+          -0.064,
+          -0.02,
+          0.07,
           -0.133,
-          -0.194,
+          -0.21,
           -0.032,
-          -0.122
+          -0.188
         ],
-        "positive_seeds": 2,
-        "min_seed": -0.194,
-        "max_seed": 0.088
+        "positive_seeds": 3,
+        "min_seed": -0.21,
+        "max_seed": 0.07
       }
     }
   },
   "side_attribution_20bps": {
     "trail20": {
-      "LONG": 0.763,
-      "SHORT": -0.388
+      "LONG": 0.757,
+      "SHORT": -0.38
     },
     "be2_trail20": {
-      "LONG": 0.702,
-      "SHORT": -0.381
+      "LONG": 0.706,
+      "SHORT": -0.374
     }
   },
   "symbol_attribution_20bps": {
     "trail20": {
-      "SP500": 0.134,
+      "SP500": 0.108,
       "GOLD_FUT": 1.0,
-      "SILVER_FUT": 2.721,
+      "SILVER_FUT": 2.805,
       "WTI_FUT": 0.235,
-      "BRENT_FUT": -0.319,
-      "INVESTOR_B": -0.362,
-      "VOLVO_B": 0.391,
-      "ATLAS_A": -0.081,
-      "ABB": -0.024,
-      "NVIDIA": -0.184,
-      "MICROSOFT": 0.056,
-      "APPLE": -0.124,
-      "TESLA": 0.215,
+      "BRENT_FUT": -0.281,
+      "INVESTOR_B": -0.414,
+      "VOLVO_B": 0.367,
+      "ATLAS_A": -0.112,
+      "ABB": 0.092,
+      "NVIDIA": -0.175,
+      "MICROSOFT": 0.015,
+      "APPLE": -0.118,
+      "TESLA": 0.151,
       "AMAZON": -0.282,
       "META": -0.429
     },
     "be2_trail20": {
-      "SP500": 0.177,
+      "SP500": 0.15,
       "GOLD_FUT": 0.945,
-      "SILVER_FUT": 2.469,
+      "SILVER_FUT": 2.544,
       "WTI_FUT": 0.221,
-      "BRENT_FUT": -0.324,
-      "INVESTOR_B": -0.382,
-      "VOLVO_B": 0.342,
-      "ATLAS_A": -0.085,
-      "ABB": 0.02,
-      "NVIDIA": -0.178,
-      "MICROSOFT": 0.055,
-      "APPLE": -0.079,
-      "TESLA": 0.081,
-      "AMAZON": -0.317,
+      "BRENT_FUT": -0.273,
+      "INVESTOR_B": -0.396,
+      "VOLVO_B": 0.375,
+      "ATLAS_A": -0.093,
+      "ABB": 0.107,
+      "NVIDIA": -0.168,
+      "MICROSOFT": 0.017,
+      "APPLE": -0.078,
+      "TESLA": -0.001,
+      "AMAZON": -0.318,
       "META": -0.415
     }
   },
@@ -201,8 +201,8 @@
     "schema_version": 1,
     "engine": "random_entry_exit_robustness",
     "dataset": {
-      "manifest_sha256": "20cdfe44c310cf0b1205c94c1d1df4144768ae823f5eb857d84d11910ce21a52",
-      "manifest_bytes": 27658
+      "manifest_sha256": "69508c513a53dc80e8353218fb7c7b1bab0efd56c16b6602940f3407b0c9121b",
+      "manifest_bytes": 27719
     },
     "model_version": "robustness-v1-frozen-2026-09-30",
     "reproducibility": {

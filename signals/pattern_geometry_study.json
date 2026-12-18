@@ -10227,8 +10227,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "20cdfe44c310cf0b1205c94c1d1df4144768ae823f5eb857d84d11910ce21a52",
-      "manifest_bytes": 27658
+      "manifest_sha256": "69508c513a53dc80e8353218fb7c7b1bab0efd56c16b6602940f3407b0c9121b",
+      "manifest_bytes": 27719
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {
