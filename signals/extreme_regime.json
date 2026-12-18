@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_WARNING_ONLY",
-  "generated_at_utc": "2026-12-18T05:57:11.559014+00:00",
+  "generated_at_utc": "2026-12-18T14:21:46.644536+00:00",
   "level": "EXTREME",
   "stress_score": 9,
   "cross_asset_tail_count": 0,
@@ -125,22 +125,22 @@
       "dd20": 0.01074
     },
     "BITCOIN": {
-      "ret1": -0.00556,
+      "ret1": 0.01782,
       "gap": 0.0,
-      "tail_rank": 0.2936,
-      "rv_rank": 0.9968,
-      "prior_rv_rank": 0.9976,
-      "atr_move": 0.07242,
-      "dd20": -0.27285
+      "tail_rank": 0.6584,
+      "rv_rank": 1.0,
+      "prior_rv_rank": 0.9968,
+      "atr_move": 0.22747,
+      "dd20": -0.25329
     },
     "VIX": {
-      "ret1": -0.06417,
-      "gap": -0.03858,
-      "tail_rank": 0.712,
-      "rv_rank": 0.9328,
-      "prior_rv_rank": 0.932,
-      "atr_move": 0.30883,
-      "dd20": -0.3377
+      "ret1": -0.14262,
+      "gap": -0.04249,
+      "tail_rank": 0.9416,
+      "rv_rank": 0.9304,
+      "prior_rv_rank": 0.9328,
+      "atr_move": 0.64621,
+      "dd20": -0.43215
     },
     "OVX": {
       "ret1": 0.03572,

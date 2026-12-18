@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T05:52:22.806982+00:00",
+  "generated_at_utc": "2026-12-18T14:21:45.361554+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -21,19 +21,19 @@
       ]
     },
     "VIX": {
-      "session_date": "2026-12-16",
+      "session_date": "2026-12-17",
       "events": [
         {
           "type": "GAP",
           "direction": "DOWN",
-          "magnitude_pct": -3.86,
+          "magnitude_pct": -4.25,
           "subtype": "GAP_CONTINUATION_WATCH",
           "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         },
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -6.42,
+          "magnitude_pct": -14.26,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
@@ -70,6 +70,17 @@
           "type": "EXTREME_DAILY_RETURN",
           "direction": "UP",
           "magnitude_pct": 11.75,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "ETHEREUM": {
+      "session_date": "2026-12-17",
+      "events": [
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 5.62,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
