@@ -30,7 +30,7 @@
     },
     "final_test": {
       "start": 36,
-      "end": 45
+      "end": 46
     }
   },
   "summary": {
@@ -60,9 +60,9 @@
         "hit_20r_before_stop": 0
       },
       "final_test": {
-        "n": 9,
-        "mean_r": 0.791,
-        "median_r": -1.0,
+        "n": 10,
+        "mean_r": 0.586,
+        "median_r": -0.421,
         "stops": 5,
         "measured_target_hits": 1,
         "hit_3r_before_stop": 4,
@@ -98,8 +98,8 @@
         "hit_20r_before_stop": 0
       },
       "final_test": {
-        "n": 6,
-        "mean_r": -0.199,
+        "n": 7,
+        "mean_r": -0.251,
         "median_r": -1.0,
         "stops": 5,
         "measured_target_hits": 0,
@@ -1418,7 +1418,7 @@
       "r2_low": 0.765,
       "weekly": {
         "risk": 1073.71458,
-        "realized_r": 2.95,
+        "realized_r": 1.54,
         "mfe_r": 4.256,
         "mae_r": 0.417,
         "fixed_r_before_stop": {
@@ -1432,6 +1432,45 @@
         "measured_target_r": 4.848
       },
       "weekly_context_daily_retest": null
+    },
+    {
+      "symbol": "APPLE",
+      "breakout_week": "2026-12-11",
+      "side": "SHORT",
+      "window": 40,
+      "compression": 0.605,
+      "r2_high": 0.753,
+      "r2_low": 0.865,
+      "weekly": {
+        "risk": 8.245283,
+        "realized_r": 0.157,
+        "mfe_r": 1.922,
+        "mae_r": 0.171,
+        "fixed_r_before_stop": {
+          "3": false,
+          "5": false,
+          "10": false,
+          "15": false,
+          "20": false
+        },
+        "exit_reason": "TIMEOUT",
+        "measured_target_r": 4.758
+      },
+      "weekly_context_daily_retest": {
+        "risk": 11.026084,
+        "realized_r": -0.564,
+        "mfe_r": 0.757,
+        "mae_r": 0.658,
+        "fixed_r_before_stop": {
+          "3": false,
+          "5": false,
+          "10": false,
+          "15": false,
+          "20": false
+        },
+        "exit_reason": "TIMEOUT",
+        "measured_target_r": 3.559
+      }
     }
   ],
   "note": "Corrected frozen baseline. v1 is invalid and must not be used as evidence: it failed to exit at stops and could credit targets on ambiguous stop bars.",
@@ -1439,8 +1478,8 @@
     "schema_version": 1,
     "engine": "weekly_pattern_mtf_v2",
     "dataset": {
-      "manifest_sha256": "69508c513a53dc80e8353218fb7c7b1bab0efd56c16b6602940f3407b0c9121b",
-      "manifest_bytes": 27719
+      "manifest_sha256": "543d9f571e1bf30b7f57fa235a43cd846dea244e2285f0008ffde9580e9b5dd1",
+      "manifest_bytes": 27666
     },
     "model_version": "rules-v2-corrected-2026-09-30",
     "reproducibility": {

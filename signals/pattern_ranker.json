@@ -17,7 +17,7 @@
     "atr_pct"
   ],
   "split": {
-    "train": 186,
+    "train": 187,
     "validation": 62,
     "final_test": 63,
     "rule": "60/20/20 chronological; final test untouched by fitting"
@@ -28,35 +28,35 @@
       "validation": {
         "n": 62,
         "base_rate": 0.1935,
-        "brier": 0.1677,
+        "brier": 0.1671,
         "top_quartile_n": 15,
         "top_quartile_hit_rate": 0.1333,
-        "top_quartile_mean_realized_r": -1.079,
+        "top_quartile_mean_realized_r": -1.074,
         "top_quartile_median_realized_r": -1.0
       },
       "final_test": {
         "n": 63,
         "base_rate": 0.0952,
-        "brier": 0.0975,
+        "brier": 0.0979,
         "top_quartile_n": 15,
         "top_quartile_hit_rate": 0.2,
         "top_quartile_mean_realized_r": -1.003,
         "top_quartile_median_realized_r": -1.0
       },
       "coefficients": {
-        "intercept": -1.9696,
-        "geometric_r": 0.3281,
-        "compression": -0.0232,
-        "r2_high": -0.0443,
-        "r2_low": -0.1176,
-        "slope_high_atr": -0.1188,
-        "slope_low_atr": 0.004,
-        "touches_high": -0.1791,
+        "intercept": -1.9728,
+        "geometric_r": 0.3325,
+        "compression": -0.0203,
+        "r2_high": -0.037,
+        "r2_low": -0.1057,
+        "slope_high_atr": -0.121,
+        "slope_low_atr": 0.0006,
+        "touches_high": -0.1914,
         "touches_low": 0.2774,
-        "breakout_strength_atr": -0.3871,
-        "trend20_signed": -0.0666,
-        "gap_atr": -0.3353,
-        "atr_pct": 0.1939
+        "breakout_strength_atr": -0.3852,
+        "trend20_signed": -0.0647,
+        "gap_atr": -0.3192,
+        "atr_pct": 0.1973
       }
     },
     "10": {
@@ -64,35 +64,35 @@
       "validation": {
         "n": 62,
         "base_rate": 0.0,
-        "brier": 0.003,
+        "brier": 0.0028,
         "top_quartile_n": 15,
         "top_quartile_hit_rate": 0.0,
-        "top_quartile_mean_realized_r": -0.6,
+        "top_quartile_mean_realized_r": -0.595,
         "top_quartile_median_realized_r": -1.0
       },
       "final_test": {
         "n": 63,
         "base_rate": 0.0476,
-        "brier": 0.0462,
+        "brier": 0.0463,
         "top_quartile_n": 15,
         "top_quartile_hit_rate": 0.0667,
-        "top_quartile_mean_realized_r": -1.458,
+        "top_quartile_mean_realized_r": -1.365,
         "top_quartile_median_realized_r": -1.0
       },
       "coefficients": {
-        "intercept": -2.9569,
-        "geometric_r": 0.1074,
-        "compression": -0.1818,
-        "r2_high": -0.0534,
-        "r2_low": -0.1717,
-        "slope_high_atr": -0.0982,
-        "slope_low_atr": 0.0477,
-        "touches_high": 0.0324,
-        "touches_low": 0.0468,
-        "breakout_strength_atr": -0.0967,
-        "trend20_signed": -0.0231,
-        "gap_atr": -0.0647,
-        "atr_pct": -0.0124
+        "intercept": -2.9575,
+        "geometric_r": 0.1091,
+        "compression": -0.1799,
+        "r2_high": -0.0504,
+        "r2_low": -0.1663,
+        "slope_high_atr": -0.0993,
+        "slope_low_atr": 0.0458,
+        "touches_high": 0.0274,
+        "touches_low": 0.0465,
+        "breakout_strength_atr": -0.0956,
+        "trend20_signed": -0.0227,
+        "gap_atr": -0.0581,
+        "atr_pct": -0.0101
       }
     },
     "15": {
@@ -105,8 +105,8 @@
     "schema_version": 1,
     "engine": "pattern_ranker",
     "dataset": {
-      "manifest_sha256": "69508c513a53dc80e8353218fb7c7b1bab0efd56c16b6602940f3407b0c9121b",
-      "manifest_bytes": 27719
+      "manifest_sha256": "543d9f571e1bf30b7f57fa235a43cd846dea244e2285f0008ffde9580e9b5dd1",
+      "manifest_bytes": 27666
     },
     "model_version": "logit-v1-frozen-2026-09-30",
     "reproducibility": {
