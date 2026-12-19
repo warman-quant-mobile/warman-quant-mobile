@@ -65,7 +65,7 @@ MICROSOFT,relative_reversal,10,0,,2,-1.576,0.575,False
 MICROSOFT,relative_momentum,3,3,0.5551,3,2.6778,4.411,False
 MICROSOFT,relative_momentum,5,3,1.8768,3,2.0503,1.977,False
 MICROSOFT,relative_momentum,10,3,4.3754,3,2.6734,2.218,False
-MICROSOFT,weekly_close_reversal,3,2,-0.0828,15,-1.1549,0.481,False
+MICROSOFT,weekly_close_reversal,3,2,-0.0828,16,-0.9375,0.551,False
 MICROSOFT,weekly_close_reversal,5,2,1.3055,13,-1.6968,0.324,False
 MICROSOFT,weekly_close_reversal,10,2,-0.5237,13,-0.8788,0.695,False
 MICROSOFT,breakout,3,103,-0.1415,34,-0.0331,0.963,True
