@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:28:49.695935+00:00",
+  "generated_at": "2026-12-21T05:31:17.700345+00:00",
   "research_only": true,
   "validated_edge": false,
   "capital": 100000,
@@ -10,7 +10,7 @@
     "ABB",
     "OMXS30"
   ],
-  "split_date": "2023-12-13",
+  "split_date": "2023-12-14",
   "rules": "Prior-close 20-day breakout; next-open entry; one long position; strongest breakout; 2/3 ATR trailing stop after close; full cash allocation; gap-aware stops; 20bp total costs",
   "limitations": "Survivorship, no ETP financing, no intraday stop execution proof, selection bias; benchmark excludes dividends; stop parameter comparison is exploratory",
   "results": {
@@ -27,11 +27,11 @@
         "mean_net_pct": 0.637,
         "win_rate": 0.296
       },
-      "holdout_portfolio_return": 0.1238,
+      "holdout_portfolio_return": 0.1121,
       "holdout_max_drawdown": 0.2246,
       "holdout_benchmarks_price_only": {
-        "INVESTOR_B": 0.8065,
-        "OMXS30": 0.3972
+        "INVESTOR_B": 0.8088,
+        "OMXS30": 0.3878
       },
       "trades": [
         {
@@ -13565,6 +13565,11 @@
           "date": "2026-12-17",
           "equity": 90265.16,
           "drawdown": 0.214527
+        },
+        {
+          "date": "2026-12-18",
+          "equity": 90265.16,
+          "drawdown": 0.214527
         }
       ]
     },
@@ -13581,11 +13586,11 @@
         "mean_net_pct": 1.512,
         "win_rate": 0.312
       },
-      "holdout_portfolio_return": 0.1509,
+      "holdout_portfolio_return": 0.1554,
       "holdout_max_drawdown": 0.2749,
       "holdout_benchmarks_price_only": {
-        "INVESTOR_B": 0.8065,
-        "OMXS30": 0.3972
+        "INVESTOR_B": 0.8088,
+        "OMXS30": 0.3878
       },
       "trades": [
         {
@@ -26639,6 +26644,11 @@
           "date": "2026-12-17",
           "equity": 214531.34,
           "drawdown": 0.272651
+        },
+        {
+          "date": "2026-12-18",
+          "equity": 217648.97,
+          "drawdown": 0.262081
         }
       ]
     }
