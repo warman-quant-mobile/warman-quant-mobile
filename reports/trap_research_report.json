@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T03:55:09.525811+00:00",
+  "generated_at": "2026-12-22T11:31:00.871063+00:00",
   "validated_edge": false,
   "research_only": true,
-  "split_date": "2023-12-14",
+  "split_date": "2023-12-15",
   "method": "Failed downside break and same-day reclaim of previous 10/20-session low, enter next open, stop at signal low, 3R target, 2/5 day timeout, adverse same-bar stop precedence, 20-30bp costs",
   "results": {
     "10d_2d": {
@@ -14,11 +14,11 @@
         "mean_R": -0.254
       },
       "holdout": {
-        "n": 210,
-        "mean_net_pct": -0.325,
-        "profit_factor": 0.683,
-        "win_rate": 0.41,
-        "mean_R": -0.249
+        "n": 209,
+        "mean_net_pct": -0.35,
+        "profit_factor": 0.66,
+        "win_rate": 0.407,
+        "mean_R": -0.255
       },
       "holdout_trades": [
         {
@@ -1301,15 +1301,6 @@
         },
         {
           "symbol": "TESLA",
-          "signal_date": "2023-12-13",
-          "entry_date": "2023-12-14",
-          "exit_date": "2023-12-15",
-          "return": 0.048907879600171844,
-          "R": 0.906110207798386,
-          "reason": "time_exit_close"
-        },
-        {
-          "symbol": "TESLA",
           "signal_date": "2024-01-05",
           "entry_date": "2024-01-08",
           "exit_date": "2024-01-08",
@@ -1922,11 +1913,11 @@
         "mean_R": -0.127
       },
       "holdout": {
-        "n": 206,
-        "mean_net_pct": -0.549,
-        "profit_factor": 0.625,
-        "win_rate": 0.345,
-        "mean_R": -0.304
+        "n": 207,
+        "mean_net_pct": -0.565,
+        "profit_factor": 0.617,
+        "win_rate": 0.343,
+        "mean_R": -0.305
       },
       "holdout_trades": [
         {
@@ -2080,6 +2071,15 @@
           "exit_date": "2026-10-30",
           "return": 0.03088997848492281,
           "R": 2.1467193106631717,
+          "reason": "time_exit_close"
+        },
+        {
+          "symbol": "INVESTOR_B",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_date": "2026-12-18",
+          "return": 0.018495842485548142,
+          "R": 1.0322217419295494,
           "reason": "time_exit_close"
         },
         {
@@ -2486,6 +2486,15 @@
           "return": 0.01890879263594181,
           "R": 2.5892060256558755,
           "reason": "target"
+        },
+        {
+          "symbol": "ATLAS_A",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_date": "2026-12-15",
+          "return": -0.03428318644928963,
+          "R": -1.0958981593790982,
+          "reason": "stop"
         },
         {
           "symbol": "ABB",
@@ -3178,15 +3187,6 @@
           "exit_date": "2026-10-08",
           "return": 0.019484736999032304,
           "R": 0.8716071144755512,
-          "reason": "time_exit_close"
-        },
-        {
-          "symbol": "TESLA",
-          "signal_date": "2023-12-13",
-          "entry_date": "2023-12-14",
-          "exit_date": "2023-12-20",
-          "return": 0.0225419042325965,
-          "R": 0.417631058540055,
           "reason": "time_exit_close"
         },
         {
@@ -4982,11 +4982,11 @@
         "mean_R": -0.121
       },
       "holdout": {
-        "n": 128,
-        "mean_net_pct": -0.494,
-        "profit_factor": 0.683,
-        "win_rate": 0.352,
-        "mean_R": -0.213
+        "n": 129,
+        "mean_net_pct": -0.476,
+        "profit_factor": 0.692,
+        "win_rate": 0.357,
+        "mean_R": -0.203
       },
       "holdout_trades": [
         {
@@ -5023,6 +5023,15 @@
           "exit_date": "2026-05-25",
           "return": 0.05277578666654237,
           "R": 2.1638043740665682,
+          "reason": "time_exit_close"
+        },
+        {
+          "symbol": "INVESTOR_B",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_date": "2026-12-18",
+          "return": 0.018495842485548142,
+          "R": 1.0322217419295494,
           "reason": "time_exit_close"
         },
         {
