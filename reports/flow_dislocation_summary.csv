@@ -55,7 +55,7 @@ NVIDIA,relative_momentum,5,16,3.5876,3,6.5195,,False
 NVIDIA,relative_momentum,10,15,3.0461,3,13.2081,,False
 NVIDIA,weekly_close_reversal,3,55,0.4358,25,1.2422,1.83,True
 NVIDIA,weekly_close_reversal,5,51,0.902,21,2.2148,2.058,True
-NVIDIA,weekly_close_reversal,10,37,0.9231,17,4.2555,2.879,True
+NVIDIA,weekly_close_reversal,10,37,0.9231,18,4.6652,3.181,True
 NVIDIA,breakout,3,88,0.1293,37,0.6512,1.466,True
 NVIDIA,breakout,5,74,1.2176,32,0.3634,1.187,True
 NVIDIA,breakout,10,59,1.3362,23,1.7009,1.606,True
