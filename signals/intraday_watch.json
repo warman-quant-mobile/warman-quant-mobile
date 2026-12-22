@@ -1,36 +1,45 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-22T15:17:20.592702+00:00",
+  "generated_at_utc": "2026-12-22T21:40:22.637930+00:00",
   "observations": [
     {
-      "symbol": "NASDAQ100",
-      "bar_start_utc": "2026-12-22T14:30:00+00:00",
-      "events": [
-        "HOURLY_SHOCK_2_5ATR"
-      ],
-      "gap_pct": -1.39,
-      "hourly_move_pct": -1.55,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "US10Y_NOTE_FUT",
-      "bar_start_utc": "2026-12-22T14:00:00+00:00",
+      "symbol": "VOLVO_B",
+      "bar_start_utc": "2026-12-22T16:00:00+00:00",
       "events": [
         "FAILED_HIGH_20H"
       ],
-      "gap_pct": 0.01,
-      "hourly_move_pct": 0.1,
+      "gap_pct": 0.0,
+      "hourly_move_pct": -0.17,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     },
     {
-      "symbol": "NVIDIA",
-      "bar_start_utc": "2026-12-22T14:30:00+00:00",
+      "symbol": "BITCOIN",
+      "bar_start_utc": "2026-12-22T20:00:00+00:00",
       "events": [
-        "GAP_3PCT",
         "HOURLY_SHOCK_2_5ATR"
       ],
-      "gap_pct": -4.97,
-      "hourly_move_pct": -4.17,
+      "gap_pct": -0.01,
+      "hourly_move_pct": 3.55,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "ETHEREUM",
+      "bar_start_utc": "2026-12-22T20:00:00+00:00",
+      "events": [
+        "HOURLY_SHOCK_2_5ATR"
+      ],
+      "gap_pct": 0.02,
+      "hourly_move_pct": 2.91,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "SOLANA",
+      "bar_start_utc": "2026-12-22T20:00:00+00:00",
+      "events": [
+        "HOURLY_SHOCK_2_5ATR"
+      ],
+      "gap_pct": -0.05,
+      "hourly_move_pct": 3.28,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     }
   ],
