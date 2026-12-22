@@ -2002,7 +2002,7 @@
           "n": 20,
           "mean_r": 0.387,
           "median_r": -1.0,
-          "mean_geometric_r": 17.236,
+          "mean_geometric_r": 18.036,
           "target_hits": 4,
           "mfe_5r": 4,
           "mfe_10r": 3,
@@ -2012,7 +2012,7 @@
           "n": 12,
           "mean_r": -0.564,
           "median_r": -1.0,
-          "mean_geometric_r": 10.18,
+          "mean_geometric_r": 11.513,
           "target_hits": 1,
           "mfe_5r": 1,
           "mfe_10r": 1,
@@ -2032,10 +2032,10 @@
       "by_type": {
         "ASCENDING": {
           "all": {
-            "n": 2,
+            "n": 3,
             "mean_r": -1.0,
             "median_r": -1.0,
-            "mean_geometric_r": 36.572,
+            "mean_geometric_r": 31.599,
             "target_hits": 0,
             "mfe_5r": 1,
             "mfe_10r": 1,
@@ -2045,17 +2045,17 @@
             "n": 1,
             "mean_r": -1.0,
             "median_r": -1.0,
-            "mean_geometric_r": 5.65,
+            "mean_geometric_r": 21.655,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
-            "max_mfe_r": 0.504
+            "max_mfe_r": 1.176
           },
           "oos": {
-            "n": 1,
+            "n": 2,
             "mean_r": -1.0,
             "median_r": -1.0,
-            "mean_geometric_r": 67.493,
+            "mean_geometric_r": 36.572,
             "target_hits": 0,
             "mfe_5r": 1,
             "mfe_10r": 1,
@@ -2121,10 +2121,10 @@
         },
         "RISING_WEDGE": {
           "all": {
-            "n": 13,
-            "mean_r": -0.081,
+            "n": 12,
+            "mean_r": -0.005,
             "median_r": -1.0,
-            "mean_geometric_r": 18.211,
+            "mean_geometric_r": 19.258,
             "target_hits": 3,
             "mfe_5r": 2,
             "mfe_10r": 1,
@@ -2134,17 +2134,17 @@
             "n": 7,
             "mean_r": -0.25,
             "median_r": -1.0,
-            "mean_geometric_r": 5.027,
+            "mean_geometric_r": 4.629,
             "target_hits": 1,
             "mfe_5r": 0,
             "mfe_10r": 0,
             "max_mfe_r": 4.592
           },
           "oos": {
-            "n": 6,
-            "mean_r": 0.116,
+            "n": 5,
+            "mean_r": 0.339,
             "median_r": -1.0,
-            "mean_geometric_r": 33.593,
+            "mean_geometric_r": 39.738,
             "target_hits": 2,
             "mfe_5r": 2,
             "mfe_10r": 1,
@@ -2188,21 +2188,21 @@
     "NVIDIA": {
       "summary": {
         "all": {
-          "n": 19,
-          "mean_r": 0.2,
+          "n": 18,
+          "mean_r": 0.124,
           "median_r": -1.0,
-          "mean_geometric_r": 8.403,
-          "target_hits": 4,
+          "mean_geometric_r": 8.783,
+          "target_hits": 3,
           "mfe_5r": 3,
           "mfe_10r": 0,
           "max_mfe_r": 8.981
         },
         "train": {
-          "n": 11,
-          "mean_r": 0.189,
+          "n": 10,
+          "mean_r": 0.051,
           "median_r": -1.0,
-          "mean_geometric_r": 6.834,
-          "target_hits": 3,
+          "mean_geometric_r": 7.359,
+          "target_hits": 2,
           "mfe_5r": 1,
           "mfe_10r": 0,
           "max_mfe_r": 5.657
@@ -2317,21 +2317,21 @@
         },
         "RISING_WEDGE": {
           "all": {
-            "n": 9,
-            "mean_r": -0.402,
+            "n": 8,
+            "mean_r": -0.649,
             "median_r": -1.0,
-            "mean_geometric_r": 6.961,
-            "target_hits": 2,
+            "mean_geometric_r": 7.635,
+            "target_hits": 1,
             "mfe_5r": 0,
             "mfe_10r": 0,
             "max_mfe_r": 4.18
           },
           "train": {
-            "n": 5,
-            "mean_r": 0.076,
+            "n": 4,
+            "mean_r": -0.299,
             "median_r": -1.0,
-            "mean_geometric_r": 3.537,
-            "target_hits": 2,
+            "mean_geometric_r": 4.027,
+            "target_hits": 1,
             "mfe_5r": 0,
             "mfe_10r": 0,
             "max_mfe_r": 2.31
@@ -2856,7 +2856,7 @@
       "summary": {
         "all": {
           "n": 18,
-          "mean_r": -0.066,
+          "mean_r": -0.028,
           "median_r": -1.0,
           "mean_geometric_r": 5.802,
           "target_hits": 2,
@@ -2876,7 +2876,7 @@
         },
         "oos": {
           "n": 8,
-          "mean_r": 0.498,
+          "mean_r": 0.585,
           "median_r": -1.0,
           "mean_geometric_r": 6.32,
           "target_hits": 1,
@@ -3003,8 +3003,8 @@
         "SYMMETRICAL": {
           "all": {
             "n": 2,
-            "mean_r": -0.304,
-            "median_r": -0.304,
+            "mean_r": 0.043,
+            "median_r": 0.043,
             "mean_geometric_r": 10.472,
             "target_hits": 0,
             "mfe_5r": 0,
@@ -3023,13 +3023,13 @@
           },
           "oos": {
             "n": 1,
-            "mean_r": 0.392,
-            "median_r": 0.392,
+            "mean_r": 1.086,
+            "median_r": 1.086,
             "mean_geometric_r": 9.505,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
-            "max_mfe_r": 0.7
+            "max_mfe_r": 1.162
           }
         }
       }
@@ -7288,24 +7288,24 @@
       "symbol": "ATLAS_A"
     },
     {
-      "date": "2017-12-29",
-      "type": "RISING_WEDGE",
+      "date": "2018-01-22",
+      "type": "ASCENDING",
       "side": "SHORT",
-      "geometric_r": 5.657,
+      "geometric_r": 21.655,
       "realized_r": -1.0,
-      "mfe_r": 0.623,
+      "mfe_r": 1.176,
       "outcome": "STOP",
-      "compression": 0.626,
-      "r2_high": 0.876,
-      "r2_low": 0.87,
-      "slope_high_atr": 0.1174,
-      "slope_low_atr": 0.1465,
+      "compression": 0.26,
+      "r2_high": 0.954,
+      "r2_low": 0.796,
+      "slope_high_atr": 0.0575,
+      "slope_low_atr": 0.1483,
       "touches_high": 4,
-      "touches_low": 4,
-      "breakout_strength_atr": 0.0257,
-      "trend20_signed": -0.0284,
-      "gap_atr": -0.0,
-      "atr_pct": 0.01394,
+      "touches_low": 3,
+      "breakout_strength_atr": 0.1364,
+      "trend20_signed": -0.0085,
+      "gap_atr": -0.5263,
+      "atr_pct": 0.01094,
       "symbol": "ABB"
     },
     {
@@ -7706,27 +7706,6 @@
       "gap_atr": -0.619,
       "atr_pct": 0.02246,
       "symbol": "ABB"
-    },
-    {
-      "date": "2018-01-03",
-      "type": "RISING_WEDGE",
-      "side": "LONG",
-      "geometric_r": 1.575,
-      "realized_r": 1.575,
-      "mfe_r": 1.9,
-      "outcome": "MEASURED_TARGET",
-      "compression": 0.333,
-      "r2_high": 1.0,
-      "r2_low": 0.966,
-      "slope_high_atr": 0.0856,
-      "slope_low_atr": 0.1477,
-      "touches_high": 6,
-      "touches_low": 5,
-      "breakout_strength_atr": 1.9523,
-      "trend20_signed": 0.0084,
-      "gap_atr": 0.6049,
-      "atr_pct": 0.02521,
-      "symbol": "NVIDIA"
     },
     {
       "date": "2018-05-03",
@@ -9119,8 +9098,8 @@
       "type": "SYMMETRICAL",
       "side": "LONG",
       "geometric_r": 9.505,
-      "realized_r": 0.392,
-      "mfe_r": 0.7,
+      "realized_r": 1.086,
+      "mfe_r": 1.162,
       "outcome": "TIMEOUT",
       "compression": 0.093,
       "r2_high": 0.986,
@@ -10255,8 +10234,8 @@
       "type": "SYMMETRICAL",
       "side": "LONG",
       "geometric_r": 9.505,
-      "realized_r": 0.392,
-      "mfe_r": 0.7,
+      "realized_r": 1.086,
+      "mfe_r": 1.162,
       "outcome": "TIMEOUT",
       "compression": 0.093,
       "r2_high": 0.986,
@@ -10277,8 +10256,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "543d9f571e1bf30b7f57fa235a43cd846dea244e2285f0008ffde9580e9b5dd1",
-      "manifest_bytes": 27666
+      "manifest_sha256": "2c5d84262b992ddaf4611dbc79acf4dfb74fbb6fe7992c6e087c002bff17d421",
+      "manifest_bytes": 27607
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {

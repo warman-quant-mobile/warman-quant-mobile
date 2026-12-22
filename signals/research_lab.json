@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-19T05:42:04.057651+00:00",
+  "generated_at_utc": "2026-12-22T07:00:21.708555+00:00",
   "status": "RESEARCH_ONLY",
   "methodology": "251-session warmup; prior-close 20-day breakout plus MA50/MA200; next open; ATR20 x2; 10R gross-risk target; 20bps roundtrip friction; 60 sessions; stop first if same bar; worse gap fill; disjoint 60-session windows per side.",
   "results": {
@@ -51,7 +51,7 @@
         "stops": 15,
         "timeouts": 10,
         "mean_realized_r": 0.318,
-        "maximum_favorable_excursion_r": 5.031,
+        "maximum_favorable_excursion_r": 5.182,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
       "SHORT": {
@@ -70,7 +70,7 @@
         "targets": 0,
         "stops": 13,
         "timeouts": 12,
-        "mean_realized_r": 0.755,
+        "mean_realized_r": 0.719,
         "maximum_favorable_excursion_r": 5.485,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
@@ -215,11 +215,11 @@
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
       "SHORT": {
-        "events": 12,
+        "events": 11,
         "targets": 0,
-        "stops": 10,
+        "stops": 9,
         "timeouts": 2,
-        "mean_realized_r": -0.329,
+        "mean_realized_r": -0.267,
         "maximum_favorable_excursion_r": 5.418,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       }
@@ -315,12 +315,12 @@
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
       "SHORT": {
-        "events": 12,
+        "events": 13,
         "targets": 0,
         "stops": 9,
-        "timeouts": 3,
-        "mean_realized_r": -0.566,
-        "maximum_favorable_excursion_r": 2.331,
+        "timeouts": 4,
+        "mean_realized_r": -0.05,
+        "maximum_favorable_excursion_r": 6.88,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       }
     },
@@ -468,9 +468,9 @@
       "LONG": {
         "events": 22,
         "targets": 0,
-        "stops": 13,
-        "timeouts": 9,
-        "mean_realized_r": 1.093,
+        "stops": 14,
+        "timeouts": 8,
+        "mean_realized_r": 0.834,
         "maximum_favorable_excursion_r": 7.686,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
