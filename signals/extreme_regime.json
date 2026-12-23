@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_WARNING_ONLY",
-  "generated_at_utc": "2026-12-22T21:40:23.129763+00:00",
+  "generated_at_utc": "2026-12-23T06:35:35.799357+00:00",
   "level": "WATCH",
   "stress_score": 3,
   "cross_asset_tail_count": 0,
@@ -38,67 +38,67 @@
       "dd20": 0.00256
     },
     "GOLD_FUT": {
-      "ret1": -0.01142,
-      "gap": 0.0,
-      "tail_rank": 0.7248,
-      "rv_rank": 0.8928,
-      "prior_rv_rank": 0.9432,
-      "atr_move": 0.34937,
-      "dd20": -0.04364
+      "ret1": -0.00787,
+      "gap": -8e-05,
+      "tail_rank": 0.5936,
+      "rv_rank": 0.8688,
+      "prior_rv_rank": 0.8928,
+      "atr_move": 0.2486,
+      "dd20": -0.05116
     },
     "SILVER_FUT": {
-      "ret1": -0.01921,
-      "gap": -0.00073,
-      "tail_rank": 0.6992,
-      "rv_rank": 0.916,
-      "prior_rv_rank": 0.9472,
-      "atr_move": 0.42206,
-      "dd20": -0.08712
+      "ret1": -0.02261,
+      "gap": -0.02516,
+      "tail_rank": 0.76,
+      "rv_rank": 0.8896,
+      "prior_rv_rank": 0.916,
+      "atr_move": 0.52178,
+      "dd20": -0.10776
     },
     "WTI_FUT": {
-      "ret1": 0.00849,
-      "gap": 0.00406,
-      "tail_rank": 0.3064,
-      "rv_rank": 0.72,
-      "prior_rv_rank": 0.7224,
-      "atr_move": 0.22215,
-      "dd20": -0.05805
+      "ret1": 0.02929,
+      "gap": -0.00183,
+      "tail_rank": 0.8048,
+      "rv_rank": 0.6592,
+      "prior_rv_rank": 0.72,
+      "atr_move": 0.78637,
+      "dd20": -0.03046
     },
     "BRENT_FUT": {
-      "ret1": 0.00655,
-      "gap": 0.00722,
-      "tail_rank": 0.2584,
-      "rv_rank": 0.6856,
-      "prior_rv_rank": 0.6848,
-      "atr_move": 0.17814,
-      "dd20": -0.05279
+      "ret1": 0.03631,
+      "gap": 0.0021,
+      "tail_rank": 0.8792,
+      "rv_rank": 0.6824,
+      "prior_rv_rank": 0.6856,
+      "atr_move": 1.01449,
+      "dd20": -0.0184
     },
     "US30Y_BOND_FUT": {
-      "ret1": -0.00438,
-      "gap": 0.00088,
-      "tail_rank": 0.472,
-      "rv_rank": 0.2984,
-      "prior_rv_rank": 0.4448,
-      "atr_move": 0.53097,
-      "dd20": -0.02011
+      "ret1": -0.00557,
+      "gap": -0.00469,
+      "tail_rank": 0.5928,
+      "rv_rank": 0.3152,
+      "prior_rv_rank": 0.2984,
+      "atr_move": 0.6947,
+      "dd20": -0.02557
     },
     "EURUSD": {
-      "ret1": -0.00467,
-      "gap": -0.00487,
-      "tail_rank": 0.7368,
-      "rv_rank": 0.4568,
-      "prior_rv_rank": 0.4368,
-      "atr_move": 0.71466,
-      "dd20": -0.02888
+      "ret1": 0.00244,
+      "gap": 0.00216,
+      "tail_rank": 0.464,
+      "rv_rank": 0.4872,
+      "prior_rv_rank": 0.4568,
+      "atr_move": 0.37092,
+      "dd20": -0.02604
     },
     "USDSEK": {
-      "ret1": -0.0009,
-      "gap": -0.00077,
-      "tail_rank": 0.12,
-      "rv_rank": 0.1576,
-      "prior_rv_rank": 0.1544,
-      "atr_move": 0.09906,
-      "dd20": -0.01096
+      "ret1": -0.00332,
+      "gap": -0.00328,
+      "tail_rank": 0.4072,
+      "rv_rank": 0.1824,
+      "prior_rv_rank": 0.1584,
+      "atr_move": 0.36742,
+      "dd20": -0.01424
     },
     "BITCOIN": {
       "ret1": -0.03064,

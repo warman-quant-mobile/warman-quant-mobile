@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T07:00:48.682019+00:00",
+  "generated_at_utc": "2026-12-23T06:30:19.340106+00:00",
   "status": "EXPLORATORY_NOT_VALIDATED",
   "methodology": "Prior completed bar; next open; 2ATR stop; 10R target; 20bps proxy friction; 60 sessions; conservative gaps; nonoverlapping events per strategy.",
   "results": {
@@ -530,7 +530,7 @@
         "targets_10r": 3,
         "stops": 22,
         "timeouts": 10,
-        "mean_realized_r": 0.462,
+        "mean_realized_r": 0.499,
         "insufficient_sample": false
       },
       "SHOCK_FADE": {
@@ -618,11 +618,11 @@
         "insufficient_sample": false
       },
       "SHOCK_FADE": {
-        "events": 32,
+        "events": 31,
         "targets_10r": 3,
         "stops": 23,
-        "timeouts": 6,
-        "mean_realized_r": 0.289,
+        "timeouts": 5,
+        "mean_realized_r": 0.28,
         "insufficient_sample": false
       },
       "RANGE_CONTINUATION": {

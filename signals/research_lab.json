@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T07:00:21.708555+00:00",
+  "generated_at_utc": "2026-12-23T06:29:58.276395+00:00",
   "status": "RESEARCH_ONLY",
   "methodology": "251-session warmup; prior-close 20-day breakout plus MA50/MA200; next open; ATR20 x2; 10R gross-risk target; 20bps roundtrip friction; 60 sessions; stop first if same bar; worse gap fill; disjoint 60-session windows per side.",
   "results": {
@@ -177,9 +177,9 @@
       "SHORT": {
         "events": 17,
         "targets": 0,
-        "stops": 12,
-        "timeouts": 5,
-        "mean_realized_r": -0.038,
+        "stops": 11,
+        "timeouts": 6,
+        "mean_realized_r": 0.109,
         "maximum_favorable_excursion_r": 5.149,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       }
@@ -199,7 +199,7 @@
         "targets": 0,
         "stops": 7,
         "timeouts": 9,
-        "mean_realized_r": 1.054,
+        "mean_realized_r": 1.024,
         "maximum_favorable_excursion_r": 6.627,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       }
@@ -230,7 +230,7 @@
         "targets": 0,
         "stops": 12,
         "timeouts": 6,
-        "mean_realized_r": 0.607,
+        "mean_realized_r": 0.625,
         "maximum_favorable_excursion_r": 8.562,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
