@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:39:34.764294+00:00",
+  "generated_at": "2026-12-24T01:25:34.304413+00:00",
   "research_only": true,
   "validated_edge": false,
   "capital": 100000,
@@ -31,7 +31,7 @@
       "holdout_max_drawdown": 0.2246,
       "holdout_benchmarks_price_only": {
         "INVESTOR_B": 0.815,
-        "OMXS30": 0.3854
+        "OMXS30": 0.3921
       },
       "trades": [
         {
@@ -13560,7 +13560,7 @@
       "holdout_max_drawdown": 0.2749,
       "holdout_benchmarks_price_only": {
         "INVESTOR_B": 0.815,
-        "OMXS30": 0.3854
+        "OMXS30": 0.3921
       },
       "trades": [
         {

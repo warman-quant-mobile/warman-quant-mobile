@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T20:39:35.058239+00:00",
+  "generated_at": "2026-12-24T01:25:34.728742+00:00",
   "validated_edge": false,
   "research_only": true,
-  "split_date": "2023-12-15",
+  "split_date": "2023-12-18",
   "method": "Failed downside break and same-day reclaim of previous 10/20-session low, enter next open, stop at signal low, 3R target, 2/5 day timeout, adverse same-bar stop precedence, 20-30bp costs",
   "results": {
     "10d_2d": {
       "train": {
-        "n": 566,
-        "mean_net_pct": -0.18,
-        "profit_factor": 0.842,
-        "win_rate": 0.443,
-        "mean_R": -0.254
+        "n": 567,
+        "mean_net_pct": -0.171,
+        "profit_factor": 0.85,
+        "win_rate": 0.444,
+        "mean_R": -0.252
       },
       "holdout": {
         "n": 209,
