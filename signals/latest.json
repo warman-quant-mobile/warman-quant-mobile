@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-24T06:40:25.249733+00:00",
-  "source_manifest_utc": "2026-12-24T06:39:51.449107+00:00",
+  "generated_at_utc": "2026-12-24T15:05:26.972384+00:00",
+  "source_manifest_utc": "2026-12-24T15:04:51.895567+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
   "rejected": {},
   "screening_funnel": {
     "eligible": 30,
-    "directional_breakouts": 4,
-    "positive_reference_reward": 4,
+    "directional_breakouts": 5,
+    "positive_reference_reward": 5,
     "reference_10r": 0
   },
   "diagnostic_watchlist": [
@@ -25,6 +25,14 @@
       "direction": "SHORT",
       "session_date": "2026-12-23",
       "reference_reward_risk_after_proxy_cost": 1.58,
+      "reason": "BELOW_10R_REFERENCE",
+      "note": "Research diagnostics only; historical reference is not a validated target."
+    },
+    {
+      "symbol": "INVESTOR_B",
+      "direction": "LONG",
+      "session_date": "2026-12-23",
+      "reference_reward_risk_after_proxy_cost": 0.95,
       "reason": "BELOW_10R_REFERENCE",
       "note": "Research diagnostics only; historical reference is not a validated target."
     },
