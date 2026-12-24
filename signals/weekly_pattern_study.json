@@ -30,7 +30,7 @@
     },
     "final_test": {
       "start": 36,
-      "end": 46
+      "end": 45
     }
   },
   "summary": {
@@ -60,10 +60,10 @@
         "hit_20r_before_stop": 0
       },
       "final_test": {
-        "n": 10,
-        "mean_r": 0.699,
-        "median_r": -0.421,
-        "stops": 5,
+        "n": 9,
+        "mean_r": 0.888,
+        "median_r": 0.157,
+        "stops": 4,
         "measured_target_hits": 1,
         "hit_3r_before_stop": 4,
         "hit_5r_before_stop": 3,
@@ -74,10 +74,10 @@
     },
     "weekly_context_daily_retest": {
       "train": {
-        "n": 5,
-        "mean_r": 3.926,
+        "n": 6,
+        "mean_r": 3.105,
         "median_r": -1.0,
-        "stops": 3,
+        "stops": 4,
         "measured_target_hits": 2,
         "hit_3r_before_stop": 3,
         "hit_5r_before_stop": 2,
@@ -86,10 +86,10 @@
         "hit_20r_before_stop": 1
       },
       "validation": {
-        "n": 3,
+        "n": 2,
         "mean_r": -1.0,
         "median_r": -1.0,
-        "stops": 3,
+        "stops": 2,
         "measured_target_hits": 0,
         "hit_3r_before_stop": 1,
         "hit_5r_before_stop": 1,
@@ -112,31 +112,6 @@
     }
   },
   "observations": [
-    {
-      "symbol": "BITCOIN",
-      "breakout_week": "2018-03-23",
-      "side": "LONG",
-      "window": 40,
-      "compression": 0.074,
-      "r2_high": 0.998,
-      "r2_low": 0.814,
-      "weekly": {
-        "risk": 1521.763861,
-        "realized_r": -1.0,
-        "mfe_r": 0.05,
-        "mae_r": 1.469,
-        "fixed_r_before_stop": {
-          "3": false,
-          "5": false,
-          "10": false,
-          "15": false,
-          "20": false
-        },
-        "exit_reason": "STOP",
-        "measured_target_r": 19.422
-      },
-      "weekly_context_daily_retest": null
-    },
     {
       "symbol": "INVESTOR_B",
       "breakout_week": "2018-04-20",
@@ -1478,8 +1453,8 @@
     "schema_version": 1,
     "engine": "weekly_pattern_mtf_v2",
     "dataset": {
-      "manifest_sha256": "dbc9967a1edb6c80a7d6478745bdb0f0c76615a4b98cfdf6906b64ea7d106611",
-      "manifest_bytes": 27646
+      "manifest_sha256": "d853accc188153018810cae296b272eaf777493db2f2f63e5963ea5ada6aadc5",
+      "manifest_bytes": 27662
     },
     "model_version": "rules-v2-corrected-2026-09-30",
     "reproducibility": {

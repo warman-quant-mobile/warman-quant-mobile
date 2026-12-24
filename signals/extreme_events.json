@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T21:31:52.534953+00:00",
+  "generated_at_utc": "2026-12-24T06:41:00.847020+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,15 +8,14 @@
     "daily_range_atr": 2.5
   },
   "observations": {
-    "GVZ": {
-      "session_date": "2026-12-21",
+    "VIX": {
+      "session_date": "2026-12-23",
       "events": [
         {
-          "type": "GAP",
-          "direction": "UP",
-          "magnitude_pct": 3.43,
-          "subtype": "GAP_FADE_WATCH",
-          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "DOWN",
+          "magnitude_pct": -9.63,
+          "note": "Magnitude alone is not an entry signal."
         }
       ]
     },

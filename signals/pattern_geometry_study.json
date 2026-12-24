@@ -2856,7 +2856,7 @@
       "summary": {
         "all": {
           "n": 18,
-          "mean_r": -0.028,
+          "mean_r": -0.001,
           "median_r": -1.0,
           "mean_geometric_r": 5.802,
           "target_hits": 2,
@@ -2876,7 +2876,7 @@
         },
         "oos": {
           "n": 8,
-          "mean_r": 0.585,
+          "mean_r": 0.645,
           "median_r": -1.0,
           "mean_geometric_r": 6.32,
           "target_hits": 1,
@@ -3003,8 +3003,8 @@
         "SYMMETRICAL": {
           "all": {
             "n": 2,
-            "mean_r": 0.043,
-            "median_r": 0.043,
+            "mean_r": 0.282,
+            "median_r": 0.282,
             "mean_geometric_r": 10.472,
             "target_hits": 0,
             "mfe_5r": 0,
@@ -3023,13 +3023,13 @@
           },
           "oos": {
             "n": 1,
-            "mean_r": 1.086,
-            "median_r": 1.086,
+            "mean_r": 1.565,
+            "median_r": 1.565,
             "mean_geometric_r": 9.505,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
-            "max_mfe_r": 1.162
+            "max_mfe_r": 1.599
           }
         }
       }
@@ -9098,8 +9098,8 @@
       "type": "SYMMETRICAL",
       "side": "LONG",
       "geometric_r": 9.505,
-      "realized_r": 1.086,
-      "mfe_r": 1.162,
+      "realized_r": 1.565,
+      "mfe_r": 1.599,
       "outcome": "TIMEOUT",
       "compression": 0.093,
       "r2_high": 0.986,
@@ -10234,8 +10234,8 @@
       "type": "SYMMETRICAL",
       "side": "LONG",
       "geometric_r": 9.505,
-      "realized_r": 1.086,
-      "mfe_r": 1.162,
+      "realized_r": 1.565,
+      "mfe_r": 1.599,
       "outcome": "TIMEOUT",
       "compression": 0.093,
       "r2_high": 0.986,
@@ -10256,8 +10256,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "dbc9967a1edb6c80a7d6478745bdb0f0c76615a4b98cfdf6906b64ea7d106611",
-      "manifest_bytes": 27646
+      "manifest_sha256": "d853accc188153018810cae296b272eaf777493db2f2f63e5963ea5ada6aadc5",
+      "manifest_bytes": 27662
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {

@@ -595,7 +595,7 @@
     },
     "SILVER_FUT": {
       "SHOCK_TREND_CONTINUATION": {
-        "events": 30,
+        "events": 31,
         "sample_qualified": true,
         "train": {
           "n": 18,
@@ -629,28 +629,28 @@
           }
         },
         "oos": {
-          "n": 12,
-          "mean_r": -0.092,
+          "n": 13,
+          "mean_r": 0.365,
           "median_r": -1.0,
-          "hit_5r": 1,
+          "hit_5r": 2,
           "hit_10r": 1,
           "hit_15r": 0,
           "hit_20r": 0,
-          "p50_mfe": 0.411,
-          "p75_mfe": 1.728,
-          "p90_mfe": 3.215,
+          "p50_mfe": 0.415,
+          "p75_mfe": 3.048,
+          "p90_mfe": 5.707,
           "max_mfe": 10.11,
           "fixed_target_ev": {
             "5": {
-              "mean_r": -0.509,
-              "wins": 1
+              "mean_r": -0.088,
+              "wins": 2
             },
             "10": {
-              "mean_r": -0.092,
+              "mean_r": 0.365,
               "wins": 1
             },
             "15": {
-              "mean_r": -0.306,
+              "mean_r": 0.168,
               "wins": 0
             },
             "20": {
@@ -661,28 +661,28 @@
         },
         "oos_positive": false,
         "all": {
-          "n": 30,
-          "mean_r": -0.251,
+          "n": 31,
+          "mean_r": -0.053,
           "median_r": -1.0,
-          "hit_5r": 2,
+          "hit_5r": 3,
           "hit_10r": 2,
           "hit_15r": 0,
           "hit_20r": 0,
-          "p50_mfe": 0.411,
-          "p75_mfe": 2.229,
-          "p90_mfe": 3.302,
+          "p50_mfe": 0.415,
+          "p75_mfe": 2.639,
+          "p90_mfe": 3.917,
           "max_mfe": 10.541,
           "fixed_target_ev": {
             "5": {
-              "mean_r": -0.584,
-              "wins": 2
+              "mean_r": -0.405,
+              "wins": 3
             },
             "10": {
-              "mean_r": -0.251,
+              "mean_r": -0.053,
               "wins": 2
             },
             "15": {
-              "mean_r": -0.445,
+              "mean_r": -0.235,
               "wins": 0
             },
             "20": {

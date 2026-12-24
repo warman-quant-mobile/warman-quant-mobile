@@ -1,8 +1,8 @@
 {
   "status": "RESEARCH_WARNING_ONLY",
-  "generated_at_utc": "2026-12-23T21:31:54.882111+00:00",
+  "generated_at_utc": "2026-12-24T06:49:34.024692+00:00",
   "level": "WATCH",
-  "stress_score": 3,
+  "stress_score": 1,
   "cross_asset_tail_count": 0,
   "events": [
     {
@@ -10,95 +10,89 @@
       "tags": [
         "VOL_TOP_5PCT"
       ]
-    },
-    {
-      "symbol": "GVZ",
-      "tags": [
-        "GAP_3PCT"
-      ]
     }
   ],
   "metrics": {
     "SP500": {
-      "ret1": 0.00655,
-      "gap": 0.00602,
-      "tail_rank": 0.5624,
-      "rv_rank": 0.9008,
-      "prior_rv_rank": 0.9528,
-      "atr_move": 0.32802,
-      "dd20": -0.00767
+      "ret1": 0.00825,
+      "gap": -0.00016,
+      "tail_rank": 0.6576,
+      "rv_rank": 0.82,
+      "prior_rv_rank": 0.8184,
+      "atr_move": 0.51331,
+      "dd20": -0.00372
     },
     "NASDAQ100": {
-      "ret1": 0.00256,
-      "gap": 0.00321,
-      "tail_rank": 0.1928,
-      "rv_rank": 0.9312,
-      "prior_rv_rank": 0.9704,
-      "atr_move": 0.09089,
-      "dd20": 0.00256
+      "ret1": 0.01223,
+      "gap": -0.00144,
+      "tail_rank": 0.6536,
+      "rv_rank": 0.8112,
+      "prior_rv_rank": 0.8256,
+      "atr_move": 0.51708,
+      "dd20": -0.00118
     },
     "GOLD_FUT": {
-      "ret1": -0.00787,
-      "gap": -8e-05,
-      "tail_rank": 0.5936,
-      "rv_rank": 0.8688,
-      "prior_rv_rank": 0.8928,
-      "atr_move": 0.2486,
-      "dd20": -0.05116
+      "ret1": 0.00313,
+      "gap": 0.00244,
+      "tail_rank": 0.252,
+      "rv_rank": 0.8432,
+      "prior_rv_rank": 0.8688,
+      "atr_move": 0.1033,
+      "dd20": -0.04819
     },
     "SILVER_FUT": {
-      "ret1": -0.02261,
-      "gap": -0.02516,
-      "tail_rank": 0.76,
-      "rv_rank": 0.8896,
-      "prior_rv_rank": 0.916,
-      "atr_move": 0.52178,
-      "dd20": -0.10776
+      "ret1": 0.01181,
+      "gap": 0.00264,
+      "tail_rank": 0.496,
+      "rv_rank": 0.8648,
+      "prior_rv_rank": 0.8896,
+      "atr_move": 0.27437,
+      "dd20": -0.09722
     },
     "WTI_FUT": {
-      "ret1": 0.02929,
-      "gap": -0.00183,
-      "tail_rank": 0.8048,
-      "rv_rank": 0.6592,
-      "prior_rv_rank": 0.72,
-      "atr_move": 0.78637,
-      "dd20": -0.03046
+      "ret1": -0.03616,
+      "gap": 0.00047,
+      "tail_rank": 0.8744,
+      "rv_rank": 0.7008,
+      "prior_rv_rank": 0.6592,
+      "atr_move": 1.00279,
+      "dd20": -0.06552
     },
     "BRENT_FUT": {
-      "ret1": 0.03631,
-      "gap": 0.0021,
-      "tail_rank": 0.8792,
-      "rv_rank": 0.6824,
-      "prior_rv_rank": 0.6856,
-      "atr_move": 1.01449,
-      "dd20": -0.0184
+      "ret1": -0.03461,
+      "gap": -0.00032,
+      "tail_rank": 0.8704,
+      "rv_rank": 0.7152,
+      "prior_rv_rank": 0.6824,
+      "atr_move": 1.00869,
+      "dd20": -0.05237
     },
     "US30Y_BOND_FUT": {
-      "ret1": -0.00557,
-      "gap": -0.00469,
-      "tail_rank": 0.5928,
-      "rv_rank": 0.3152,
-      "prior_rv_rank": 0.2984,
-      "atr_move": 0.6947,
-      "dd20": -0.02557
+      "ret1": -0.00236,
+      "gap": -0.00059,
+      "tail_rank": 0.2592,
+      "rv_rank": 0.316,
+      "prior_rv_rank": 0.3152,
+      "atr_move": 0.29466,
+      "dd20": -0.02787
     },
     "EURUSD": {
-      "ret1": 0.00244,
-      "gap": 0.00216,
-      "tail_rank": 0.464,
+      "ret1": -0.00034,
+      "gap": -0.00032,
+      "tail_rank": 0.0672,
       "rv_rank": 0.4872,
-      "prior_rv_rank": 0.4568,
-      "atr_move": 0.37092,
-      "dd20": -0.02604
+      "prior_rv_rank": 0.4872,
+      "atr_move": 0.05216,
+      "dd20": -0.02453
     },
     "USDSEK": {
-      "ret1": -0.00332,
-      "gap": -0.00328,
-      "tail_rank": 0.4072,
-      "rv_rank": 0.1824,
-      "prior_rv_rank": 0.1584,
-      "atr_move": 0.36742,
-      "dd20": -0.01424
+      "ret1": 0.00084,
+      "gap": 0.00103,
+      "tail_rank": 0.1152,
+      "rv_rank": 0.1816,
+      "prior_rv_rank": 0.1832,
+      "atr_move": 0.09331,
+      "dd20": -0.01341
     },
     "BITCOIN": {
       "ret1": 0.06667,
@@ -110,49 +104,49 @@
       "dd20": -0.1849
     },
     "VIX": {
-      "ret1": -0.02243,
-      "gap": 0.02013,
-      "tail_rank": 0.3,
-      "rv_rank": 0.8696,
-      "prior_rv_rank": 0.9144,
-      "atr_move": 0.08451,
-      "dd20": -0.39908
+      "ret1": -0.09625,
+      "gap": -0.00519,
+      "tail_rank": 0.8488,
+      "rv_rank": 0.868,
+      "prior_rv_rank": 0.8712,
+      "atr_move": 0.49328,
+      "dd20": -0.44574
     },
     "OVX": {
-      "ret1": 0.02219,
-      "gap": 0.00185,
-      "tail_rank": 0.3912,
-      "rv_rank": 0.3032,
-      "prior_rv_rank": 0.376,
-      "atr_move": 0.34646,
-      "dd20": -0.28492
+      "ret1": -0.04278,
+      "gap": -0.01535,
+      "tail_rank": 0.6616,
+      "rv_rank": 0.2592,
+      "prior_rv_rank": 0.2448,
+      "atr_move": 0.78813,
+      "dd20": -0.2298
     },
     "GVZ": {
-      "ret1": 0.02212,
-      "gap": 0.03429,
-      "tail_rank": 0.4288,
-      "rv_rank": 0.6624,
-      "prior_rv_rank": 0.844,
-      "atr_move": 0.26327,
-      "dd20": -0.22656
+      "ret1": -0.03022,
+      "gap": -0.00504,
+      "tail_rank": 0.5592,
+      "rv_rank": 0.5184,
+      "prior_rv_rank": 0.5728,
+      "atr_move": 0.45677,
+      "dd20": -0.24777
     },
     "US30Y_YIELD": {
-      "ret1": 0.00503,
-      "gap": 0.00521,
-      "tail_rank": 0.3176,
+      "ret1": 0.00296,
+      "gap": 0.00111,
+      "tail_rank": 0.196,
       "rv_rank": 0.2136,
-      "prior_rv_rank": 0.328,
-      "atr_move": 0.432,
-      "dd20": -0.00479
+      "prior_rv_rank": 0.2136,
+      "atr_move": 0.27658,
+      "dd20": 0.00018
     },
     "US10Y_YIELD": {
-      "ret1": 0.00623,
-      "gap": 0.00562,
-      "tail_rank": 0.3224,
-      "rv_rank": 0.2192,
-      "prior_rv_rank": 0.3616,
-      "atr_move": 0.42263,
-      "dd20": -0.013
+      "ret1": 0.00339,
+      "gap": 0.0022,
+      "tail_rank": 0.1632,
+      "rv_rank": 0.2184,
+      "prior_rv_rank": 0.2208,
+      "atr_move": 0.2566,
+      "dd20": -0.00946
     }
   },
   "interpretation": "Fragility/tail-state indicator, not a crash forecast and never an automatic trade.",

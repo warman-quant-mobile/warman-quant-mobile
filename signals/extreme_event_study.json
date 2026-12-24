@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T06:30:19.340106+00:00",
+  "generated_at_utc": "2026-12-24T06:41:01.432313+00:00",
   "status": "EXPLORATORY_NOT_VALIDATED",
   "methodology": "Prior completed bar; next open; 2ATR stop; 10R target; 20bps proxy friction; 60 sessions; conservative gaps; nonoverlapping events per strategy.",
   "results": {
@@ -519,10 +519,10 @@
       },
       "GAP_FADE": {
         "events": 30,
-        "targets_10r": 3,
-        "stops": 19,
-        "timeouts": 8,
-        "mean_realized_r": 0.582,
+        "targets_10r": 2,
+        "stops": 15,
+        "timeouts": 13,
+        "mean_realized_r": 0.308,
         "insufficient_sample": false
       },
       "SHOCK_CONTINUATION": {
@@ -561,10 +561,10 @@
       },
       "GAP_FADE": {
         "events": 31,
-        "targets_10r": 4,
-        "stops": 16,
+        "targets_10r": 3,
+        "stops": 17,
         "timeouts": 11,
-        "mean_realized_r": 1.001,
+        "mean_realized_r": 0.442,
         "insufficient_sample": false
       },
       "SHOCK_CONTINUATION": {
@@ -578,9 +578,9 @@
       "SHOCK_FADE": {
         "events": 32,
         "targets_10r": 3,
-        "stops": 18,
-        "timeouts": 11,
-        "mean_realized_r": 0.825,
+        "stops": 19,
+        "timeouts": 10,
+        "mean_realized_r": 0.788,
         "insufficient_sample": false
       },
       "RANGE_CONTINUATION": {
@@ -610,11 +610,11 @@
         "insufficient_sample": false
       },
       "SHOCK_CONTINUATION": {
-        "events": 32,
+        "events": 33,
         "targets_10r": 2,
-        "stops": 23,
+        "stops": 24,
         "timeouts": 7,
-        "mean_realized_r": 0.017,
+        "mean_realized_r": -0.014,
         "insufficient_sample": false
       },
       "SHOCK_FADE": {
