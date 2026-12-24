@@ -1,48 +1,7 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-24T15:05:28.915592+00:00",
-  "observations": [
-    {
-      "symbol": "WTI_FUT",
-      "bar_start_utc": "2026-12-24T14:30:00+00:00",
-      "events": [
-        "FAILED_LOW_20H"
-      ],
-      "gap_pct": -0.59,
-      "hourly_move_pct": -0.22,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "MICROSOFT",
-      "bar_start_utc": "2026-12-24T14:30:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": 1.01,
-      "hourly_move_pct": 0.62,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "TESLA",
-      "bar_start_utc": "2026-12-24T14:30:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": 1.28,
-      "hourly_move_pct": 0.54,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
-    {
-      "symbol": "ETHEREUM",
-      "bar_start_utc": "2026-12-24T14:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": 0.01,
-      "hourly_move_pct": 0.47,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    }
-  ],
+  "generated_at_utc": "2026-12-24T21:29:05.607652+00:00",
+  "observations": [],
   "excluded": {},
   "note": "Hourly data may be delayed; market sessions vary. Events require a separate validated 10R target and executable instrument quote before proposal."
 }
