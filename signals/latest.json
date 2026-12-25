@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-24T21:29:03.576760+00:00",
-  "source_manifest_utc": "2026-12-24T21:28:31.153104+00:00",
+  "generated_at_utc": "2026-12-25T06:55:19.650194+00:00",
+  "source_manifest_utc": "2026-12-25T06:54:47.490564+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
   "rejected": {},
@@ -13,18 +13,18 @@
   },
   "diagnostic_watchlist": [
     {
-      "symbol": "US30Y_BOND_FUT",
-      "direction": "SHORT",
-      "session_date": "2026-12-23",
-      "reference_reward_risk_after_proxy_cost": 2.33,
+      "symbol": "SP500",
+      "direction": "LONG",
+      "session_date": "2026-12-24",
+      "reference_reward_risk_after_proxy_cost": 1.73,
       "reason": "BELOW_10R_REFERENCE",
       "note": "Research diagnostics only; historical reference is not a validated target."
     },
     {
       "symbol": "GVZ",
       "direction": "SHORT",
-      "session_date": "2026-12-23",
-      "reference_reward_risk_after_proxy_cost": 1.58,
+      "session_date": "2026-12-24",
+      "reference_reward_risk_after_proxy_cost": 1.37,
       "reason": "BELOW_10R_REFERENCE",
       "note": "Research diagnostics only; historical reference is not a validated target."
     },
@@ -47,8 +47,8 @@
     {
       "symbol": "AMAZON",
       "direction": "LONG",
-      "session_date": "2026-12-23",
-      "reference_reward_risk_after_proxy_cost": 0.86,
+      "session_date": "2026-12-24",
+      "reference_reward_risk_after_proxy_cost": 0.88,
       "reason": "BELOW_10R_REFERENCE",
       "note": "Research diagnostics only; historical reference is not a validated target."
     }

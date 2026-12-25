@@ -2856,7 +2856,7 @@
       "summary": {
         "all": {
           "n": 18,
-          "mean_r": -0.001,
+          "mean_r": 0.006,
           "median_r": -1.0,
           "mean_geometric_r": 5.802,
           "target_hits": 2,
@@ -2876,7 +2876,7 @@
         },
         "oos": {
           "n": 8,
-          "mean_r": 0.645,
+          "mean_r": 0.661,
           "median_r": -1.0,
           "mean_geometric_r": 6.32,
           "target_hits": 1,
@@ -3003,8 +3003,8 @@
         "SYMMETRICAL": {
           "all": {
             "n": 2,
-            "mean_r": 0.282,
-            "median_r": 0.282,
+            "mean_r": 0.347,
+            "median_r": 0.347,
             "mean_geometric_r": 10.472,
             "target_hits": 0,
             "mfe_5r": 0,
@@ -3023,13 +3023,13 @@
           },
           "oos": {
             "n": 1,
-            "mean_r": 1.565,
-            "median_r": 1.565,
+            "mean_r": 1.693,
+            "median_r": 1.693,
             "mean_geometric_r": 9.505,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
-            "max_mfe_r": 1.599
+            "max_mfe_r": 1.877
           }
         }
       }
@@ -9098,8 +9098,8 @@
       "type": "SYMMETRICAL",
       "side": "LONG",
       "geometric_r": 9.505,
-      "realized_r": 1.565,
-      "mfe_r": 1.599,
+      "realized_r": 1.693,
+      "mfe_r": 1.877,
       "outcome": "TIMEOUT",
       "compression": 0.093,
       "r2_high": 0.986,
@@ -10228,36 +10228,14 @@
       "symbol": "SOLANA"
     }
   ],
-  "recent_patterns": [
-    {
-      "date": "2026-12-17",
-      "type": "SYMMETRICAL",
-      "side": "LONG",
-      "geometric_r": 9.505,
-      "realized_r": 1.565,
-      "mfe_r": 1.599,
-      "outcome": "TIMEOUT",
-      "compression": 0.093,
-      "r2_high": 0.986,
-      "r2_low": 0.88,
-      "slope_high_atr": -0.1111,
-      "slope_low_atr": 0.0732,
-      "touches_high": 5,
-      "touches_low": 3,
-      "breakout_strength_atr": 0.4847,
-      "trend20_signed": -0.0295,
-      "gap_atr": 0.1615,
-      "atr_pct": 0.03488,
-      "symbol": "AMAZON"
-    }
-  ],
+  "recent_patterns": [],
   "note": "Frozen first-pass geometry. No parameter optimization. Results must survive OOS/robustness and Nordnet-KF execution checks before promotion.",
   "research_contract": {
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "d853accc188153018810cae296b272eaf777493db2f2f63e5963ea5ada6aadc5",
-      "manifest_bytes": 27662
+      "manifest_sha256": "5eb820cb260a01ac271b5ef633cd0dac22494aabb11b6a2933cfb4fdbe326706",
+      "manifest_bytes": 27681
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {

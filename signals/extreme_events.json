@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T21:29:04.302260+00:00",
+  "generated_at_utc": "2026-12-25T06:55:44.300480+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -9,12 +9,23 @@
   },
   "observations": {
     "VIX": {
-      "session_date": "2026-12-23",
+      "session_date": "2026-12-24",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "DOWN",
-          "magnitude_pct": -9.63,
+          "magnitude_pct": -5.48,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "GVZ": {
+      "session_date": "2026-12-24",
+      "events": [
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "DOWN",
+          "magnitude_pct": -5.08,
           "note": "Magnitude alone is not an entry signal."
         }
       ]
