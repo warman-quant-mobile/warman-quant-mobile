@@ -1,17 +1,10 @@
 {
   "status": "RESEARCH_WARNING_ONLY",
-  "generated_at_utc": "2026-12-25T07:02:17.796862+00:00",
-  "level": "WATCH",
-  "stress_score": 1,
+  "generated_at_utc": "2026-12-25T15:09:18.523630+00:00",
+  "level": "NORMAL",
+  "stress_score": 0,
   "cross_asset_tail_count": 0,
-  "events": [
-    {
-      "symbol": "BITCOIN",
-      "tags": [
-        "VOL_TOP_5PCT"
-      ]
-    }
-  ],
+  "events": [],
   "metrics": {
     "SP500": {
       "ret1": 0.00711,
@@ -95,13 +88,13 @@
       "dd20": -0.01315
     },
     "BITCOIN": {
-      "ret1": -0.02052,
+      "ret1": 0.04657,
       "gap": 0.0,
-      "tail_rank": 0.7016,
-      "rv_rank": 0.992,
-      "prior_rv_rank": 1.0,
-      "atr_move": 0.28151,
-      "dd20": -0.10921
+      "tail_rank": 0.932,
+      "rv_rank": 0.9344,
+      "prior_rv_rank": 0.992,
+      "atr_move": 0.69312,
+      "dd20": -0.02445
     },
     "VIX": {
       "ret1": -0.05485,
