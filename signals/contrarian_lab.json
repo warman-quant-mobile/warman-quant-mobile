@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T06:55:43.713929+00:00",
+  "generated_at_utc": "2026-12-26T06:35:10.885432+00:00",
   "status": "RESEARCH_ONLY",
   "crash_threshold_pct": -20,
   "results": {
@@ -86,32 +86,32 @@
     },
     "BITCOIN": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -45.73,
+      "drawdown_pct": -43.2,
       "reclaim": false,
-      "proxy_close": 46998.785156,
-      "invalidation_reference": 44517.30625,
+      "proxy_close": 49187.496094,
+      "invalidation_reference": 45513.94248,
       "former_peak_reference": 86602.914062,
-      "recovery_reference_r_after_proxy_cost": 15.34,
+      "recovery_reference_r_after_proxy_cost": 9.89,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "ETHEREUM": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -45.11,
+      "drawdown_pct": -43.81,
       "reclaim": false,
-      "proxy_close": 1524.112183,
-      "invalidation_reference": 1430.468713,
+      "proxy_close": 1559.995728,
+      "invalidation_reference": 1473.387494,
       "former_peak_reference": 2776.468262,
-      "recovery_reference_r_after_proxy_cost": 12.92,
+      "recovery_reference_r_after_proxy_cost": 13.52,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "SOLANA": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -51.54,
+      "drawdown_pct": -49.81,
       "reclaim": false,
-      "proxy_close": 59.145077,
-      "invalidation_reference": 56.06623,
+      "proxy_close": 61.257629,
+      "invalidation_reference": 57.128988,
       "former_peak_reference": 122.058701,
-      "recovery_reference_r_after_proxy_cost": 19.64,
+      "recovery_reference_r_after_proxy_cost": 14.27,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     }
   },
