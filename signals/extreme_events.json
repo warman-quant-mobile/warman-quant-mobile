@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T06:35:11.384068+00:00",
+  "generated_at_utc": "2026-12-28T18:08:51.572007+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -31,6 +31,13 @@
       ]
     }
   },
-  "rejected": {},
+  "rejected": {
+    "OMXS30": "invalid completed daily history",
+    "DAX": "invalid completed daily history",
+    "INVESTOR_B": "invalid completed daily history",
+    "VOLVO_B": "invalid completed daily history",
+    "ATLAS_A": "invalid completed daily history",
+    "ABB": "invalid completed daily history"
+  },
   "warning": "Research diagnostics only; no 10R qualification, product check, or order. Market-specific gap thresholds require out-of-sample validation."
 }

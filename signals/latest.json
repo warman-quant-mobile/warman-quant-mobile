@@ -1,14 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-26T06:34:51.393756+00:00",
-  "source_manifest_utc": "2026-12-26T06:34:20.197302+00:00",
+  "generated_at_utc": "2026-12-28T18:08:50.703201+00:00",
+  "source_manifest_utc": "2026-12-28T18:08:17.607106+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
-  "rejected": {},
+  "rejected": {
+    "OMXS30": "stale daily bar",
+    "DAX": "stale daily bar",
+    "INVESTOR_B": "stale daily bar",
+    "VOLVO_B": "stale daily bar",
+    "ATLAS_A": "stale daily bar",
+    "ABB": "stale daily bar"
+  },
   "screening_funnel": {
     "eligible": 30,
-    "directional_breakouts": 5,
-    "positive_reference_reward": 5,
+    "directional_breakouts": 3,
+    "positive_reference_reward": 3,
     "reference_10r": 0
   },
   "diagnostic_watchlist": [
@@ -25,22 +32,6 @@
       "direction": "SHORT",
       "session_date": "2026-12-24",
       "reference_reward_risk_after_proxy_cost": 1.37,
-      "reason": "BELOW_10R_REFERENCE",
-      "note": "Research diagnostics only; historical reference is not a validated target."
-    },
-    {
-      "symbol": "INVESTOR_B",
-      "direction": "LONG",
-      "session_date": "2026-12-23",
-      "reference_reward_risk_after_proxy_cost": 0.95,
-      "reason": "BELOW_10R_REFERENCE",
-      "note": "Research diagnostics only; historical reference is not a validated target."
-    },
-    {
-      "symbol": "DAX",
-      "direction": "LONG",
-      "session_date": "2026-12-23",
-      "reference_reward_risk_after_proxy_cost": 0.89,
       "reason": "BELOW_10R_REFERENCE",
       "note": "Research diagnostics only; historical reference is not a validated target."
     },
