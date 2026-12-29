@@ -1,15 +1,35 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-29T15:57:10.940754+00:00",
+  "generated_at_utc": "2026-12-29T22:23:29.455413+00:00",
   "observations": [
     {
-      "symbol": "VIX",
-      "bar_start_utc": "2026-12-29T14:00:00+00:00",
+      "symbol": "DAX",
+      "bar_start_utc": "2026-12-29T16:00:00+00:00",
+      "events": [
+        "FAILED_HIGH_20H"
+      ],
+      "gap_pct": 0.0,
+      "hourly_move_pct": -0.08,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "BRENT_FUT",
+      "bar_start_utc": "2026-12-29T21:00:00+00:00",
       "events": [
         "FAILED_LOW_20H"
       ],
       "gap_pct": 0.06,
-      "hourly_move_pct": -1.53,
+      "hourly_move_pct": 0.02,
+      "status": "INTRADAY_WATCH_NOT_ORDER"
+    },
+    {
+      "symbol": "META",
+      "bar_start_utc": "2026-12-29T20:30:00+00:00",
+      "events": [
+        "FAILED_LOW_20H"
+      ],
+      "gap_pct": -0.02,
+      "hourly_move_pct": -0.03,
       "status": "INTRADAY_WATCH_NOT_ORDER"
     }
   ],
