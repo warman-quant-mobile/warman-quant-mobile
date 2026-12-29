@@ -8,9 +8,9 @@ INVESTOR_B,relative_momentum,10,0,,0,,,False
 INVESTOR_B,weekly_close_reversal,3,4,-1.4677,0,,,False
 INVESTOR_B,weekly_close_reversal,5,4,2.6069,0,,,False
 INVESTOR_B,weekly_close_reversal,10,3,0.5493,0,,,False
-INVESTOR_B,breakout,3,92,-0.2774,38,-0.0737,0.899,True
+INVESTOR_B,breakout,3,93,-0.2733,38,-0.0737,0.899,True
 INVESTOR_B,breakout,5,77,-0.0155,32,0.0012,1.001,True
-INVESTOR_B,breakout,10,62,-0.1352,26,0.3593,1.343,True
+INVESTOR_B,breakout,10,63,-0.0703,26,0.3593,1.343,True
 VOLVO_B,relative_reversal,3,7,0.5195,3,-1.7847,0.446,False
 VOLVO_B,relative_reversal,5,7,1.0932,3,0.3155,1.208,False
 VOLVO_B,relative_reversal,10,7,2.7348,3,2.6542,7.919,False
@@ -22,7 +22,7 @@ VOLVO_B,weekly_close_reversal,5,14,0.4789,11,-0.5923,0.556,False
 VOLVO_B,weekly_close_reversal,10,12,-0.4805,11,0.1713,1.168,False
 VOLVO_B,breakout,3,78,-0.2222,29,-0.3069,0.755,True
 VOLVO_B,breakout,5,65,0.2262,23,0.4058,1.313,True
-VOLVO_B,breakout,10,49,1.0109,19,1.1952,1.728,True
+VOLVO_B,breakout,10,50,1.0565,19,1.1952,1.728,True
 ATLAS_A,relative_reversal,3,6,-1.115,3,-0.5481,0.531,False
 ATLAS_A,relative_reversal,5,6,0.8068,3,0.0477,1.088,False
 ATLAS_A,relative_reversal,10,5,-0.9251,3,-2.4617,0.0,False
@@ -32,9 +32,9 @@ ATLAS_A,relative_momentum,10,3,0.2686,1,6.915,,False
 ATLAS_A,weekly_close_reversal,3,22,-0.3394,13,0.6486,1.424,False
 ATLAS_A,weekly_close_reversal,5,22,0.7181,13,0.622,1.371,False
 ATLAS_A,weekly_close_reversal,10,20,-0.24,11,-1.1898,0.705,False
-ATLAS_A,breakout,3,79,0.01,27,-0.2519,0.727,True
+ATLAS_A,breakout,3,80,0.0129,27,-0.2519,0.727,True
 ATLAS_A,breakout,5,69,-0.2552,24,-0.1452,0.869,True
-ATLAS_A,breakout,10,52,0.2632,20,0.1061,1.073,True
+ATLAS_A,breakout,10,53,0.3335,20,0.1061,1.073,True
 ABB,relative_reversal,3,1,0.0472,5,-0.9818,0.607,False
 ABB,relative_reversal,5,1,-0.4119,5,-1.2856,0.525,False
 ABB,relative_reversal,10,1,4.8141,5,-1.7596,0.088,False
@@ -44,7 +44,7 @@ ABB,relative_momentum,10,2,-3.9318,4,2.9206,11.876,False
 ABB,weekly_close_reversal,3,12,0.6138,9,0.1934,1.101,False
 ABB,weekly_close_reversal,5,12,0.6001,9,-0.5484,0.81,False
 ABB,weekly_close_reversal,10,12,2.7913,7,-1.6374,0.472,False
-ABB,breakout,3,86,0.0029,40,-0.3187,0.683,True
+ABB,breakout,3,87,-0.0062,40,-0.3187,0.683,True
 ABB,breakout,5,77,0.0267,38,-0.4644,0.652,True
 ABB,breakout,10,56,0.6209,28,0.6052,1.484,True
 NVIDIA,relative_reversal,3,17,0.1315,8,-3.2527,0.175,False
@@ -66,7 +66,7 @@ MICROSOFT,relative_momentum,3,3,0.5551,3,2.6778,4.411,False
 MICROSOFT,relative_momentum,5,3,1.8768,3,2.0503,1.977,False
 MICROSOFT,relative_momentum,10,3,4.3754,3,2.6734,2.218,False
 MICROSOFT,weekly_close_reversal,3,3,0.6187,15,-1.1314,0.492,False
-MICROSOFT,weekly_close_reversal,5,2,1.3055,13,-1.3713,0.453,False
+MICROSOFT,weekly_close_reversal,5,3,1.4243,13,-1.3713,0.453,False
 MICROSOFT,weekly_close_reversal,10,2,-0.5237,12,-1.0946,0.649,False
 MICROSOFT,breakout,3,102,-0.1045,34,-0.0331,0.963,True
 MICROSOFT,breakout,5,82,0.0621,27,-0.3838,0.773,True
@@ -81,7 +81,7 @@ APPLE,weekly_close_reversal,3,16,1.2773,20,1.9394,4.862,False
 APPLE,weekly_close_reversal,5,16,0.7337,19,2.4443,5.154,False
 APPLE,weekly_close_reversal,10,15,0.8599,16,2.4633,2.511,False
 APPLE,breakout,3,105,-0.0402,33,0.077,1.09,True
-APPLE,breakout,5,88,0.3461,29,-0.1524,0.901,True
+APPLE,breakout,5,89,0.3266,29,-0.1524,0.901,True
 APPLE,breakout,10,65,1.3574,23,0.6004,1.511,True
 META,relative_reversal,3,16,-1.5732,9,-0.1834,0.92,False
 META,relative_reversal,5,15,0.0782,9,0.8569,1.475,False
@@ -92,8 +92,8 @@ META,relative_momentum,10,10,-2.4841,7,1.1635,1.404,False
 META,weekly_close_reversal,3,38,0.8958,19,0.5075,1.327,True
 META,weekly_close_reversal,5,33,0.9353,18,0.7531,1.31,True
 META,weekly_close_reversal,10,29,3.1362,14,-0.303,0.887,False
-META,breakout,3,81,-0.1549,33,0.7431,1.726,True
-META,breakout,5,70,0.0718,27,-0.0037,0.998,True
+META,breakout,3,82,-0.1201,33,0.7431,1.726,True
+META,breakout,5,70,0.0718,28,0.0679,1.045,True
 META,breakout,10,56,1.564,22,1.2993,1.568,True
 AMAZON,relative_reversal,3,6,0.912,3,-0.0257,0.983,False
 AMAZON,relative_reversal,5,5,-1.9479,3,-1.5026,0.477,False
@@ -104,6 +104,6 @@ AMAZON,relative_momentum,10,6,0.6257,5,-2.2665,0.258,False
 AMAZON,weekly_close_reversal,3,21,0.7148,16,2.4015,3.239,False
 AMAZON,weekly_close_reversal,5,21,1.0311,14,2.9604,2.775,False
 AMAZON,weekly_close_reversal,10,17,3.0245,13,5.4698,5.428,False
-AMAZON,breakout,3,88,-0.2272,30,0.1374,1.122,True
+AMAZON,breakout,3,89,-0.2315,31,0.1425,1.131,True
 AMAZON,breakout,5,76,0.1951,28,-0.1566,0.913,True
 AMAZON,breakout,10,60,1.0576,21,1.2072,1.718,True
