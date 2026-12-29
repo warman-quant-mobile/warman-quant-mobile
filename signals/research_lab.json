@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T06:34:52.119014+00:00",
+  "generated_at_utc": "2026-12-29T07:38:53.151219+00:00",
   "status": "RESEARCH_ONLY",
   "methodology": "251-session warmup; prior-close 20-day breakout plus MA50/MA200; next open; ATR20 x2; 10R gross-risk target; 20bps roundtrip friction; 60 sessions; stop first if same bar; worse gap fill; disjoint 60-session windows per side.",
   "results": {
@@ -126,11 +126,11 @@
     },
     "WTI_FUT": {
       "LONG": {
-        "events": 16,
+        "events": 15,
         "targets": 1,
-        "stops": 13,
+        "stops": 12,
         "timeouts": 2,
-        "mean_realized_r": 0.246,
+        "mean_realized_r": 0.292,
         "maximum_favorable_excursion_r": 10.787,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
@@ -146,11 +146,11 @@
     },
     "BRENT_FUT": {
       "LONG": {
-        "events": 15,
+        "events": 14,
         "targets": 1,
-        "stops": 11,
-        "timeouts": 3,
-        "mean_realized_r": 0.535,
+        "stops": 9,
+        "timeouts": 4,
+        "mean_realized_r": 0.821,
         "maximum_favorable_excursion_r": 12.039,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
@@ -206,11 +206,11 @@
     },
     "US30Y_YIELD": {
       "LONG": {
-        "events": 19,
+        "events": 20,
         "targets": 0,
-        "stops": 13,
+        "stops": 14,
         "timeouts": 6,
-        "mean_realized_r": -0.021,
+        "mean_realized_r": -0.095,
         "maximum_favorable_excursion_r": 5.561,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       },
@@ -341,86 +341,6 @@
         "timeouts": 3,
         "mean_realized_r": -0.413,
         "maximum_favorable_excursion_r": 2.82,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      }
-    },
-    "INVESTOR_B": {
-      "LONG": {
-        "events": 21,
-        "targets": 0,
-        "stops": 13,
-        "timeouts": 8,
-        "mean_realized_r": 0.047,
-        "maximum_favorable_excursion_r": 5.267,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      },
-      "SHORT": {
-        "events": 7,
-        "targets": 0,
-        "stops": 6,
-        "timeouts": 1,
-        "mean_realized_r": -0.581,
-        "maximum_favorable_excursion_r": 3.376,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      }
-    },
-    "VOLVO_B": {
-      "LONG": {
-        "events": 18,
-        "targets": 0,
-        "stops": 16,
-        "timeouts": 2,
-        "mean_realized_r": -0.737,
-        "maximum_favorable_excursion_r": 5.098,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      },
-      "SHORT": {
-        "events": 9,
-        "targets": 0,
-        "stops": 9,
-        "timeouts": 0,
-        "mean_realized_r": -1.004,
-        "maximum_favorable_excursion_r": 2.819,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      }
-    },
-    "ATLAS_A": {
-      "LONG": {
-        "events": 18,
-        "targets": 0,
-        "stops": 13,
-        "timeouts": 5,
-        "mean_realized_r": 0.074,
-        "maximum_favorable_excursion_r": 5.043,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      },
-      "SHORT": {
-        "events": 8,
-        "targets": 0,
-        "stops": 6,
-        "timeouts": 2,
-        "mean_realized_r": -0.408,
-        "maximum_favorable_excursion_r": 6.527,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      }
-    },
-    "ABB": {
-      "LONG": {
-        "events": 22,
-        "targets": 0,
-        "stops": 11,
-        "timeouts": 11,
-        "mean_realized_r": 1.016,
-        "maximum_favorable_excursion_r": 6.373,
-        "note": "Exploratory overlapping-market selection bias; not independently validated."
-      },
-      "SHORT": {
-        "events": 9,
-        "targets": 0,
-        "stops": 8,
-        "timeouts": 1,
-        "mean_realized_r": -0.985,
-        "maximum_favorable_excursion_r": 3.478,
         "note": "Exploratory overlapping-market selection bias; not independently validated."
       }
     },
@@ -605,6 +525,11 @@
       }
     }
   },
-  "excluded": {},
+  "excluded": {
+    "INVESTOR_B": "stale daily history",
+    "VOLVO_B": "stale daily history",
+    "ATLAS_A": "stale daily history",
+    "ABB": "stale daily history"
+  },
   "warning": "Exploratory event study, not an unbiased out-of-sample test, expected return forecast, Nordnet product simulation or executable order."
 }

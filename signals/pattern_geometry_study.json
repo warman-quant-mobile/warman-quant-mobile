@@ -1817,10 +1817,10 @@
     "ATLAS_A": {
       "summary": {
         "all": {
-          "n": 18,
-          "mean_r": 0.452,
+          "n": 17,
+          "mean_r": 0.537,
           "median_r": -1.0,
-          "mean_geometric_r": 8.489,
+          "mean_geometric_r": 8.769,
           "target_hits": 1,
           "mfe_5r": 2,
           "mfe_10r": 1,
@@ -1830,17 +1830,17 @@
           "n": 10,
           "mean_r": 1.647,
           "median_r": -1.0,
-          "mean_geometric_r": 10.373,
+          "mean_geometric_r": 10.367,
           "target_hits": 1,
           "mfe_5r": 2,
           "mfe_10r": 1,
           "max_mfe_r": 22.66
         },
         "oos": {
-          "n": 8,
-          "mean_r": -1.043,
+          "n": 7,
+          "mean_r": -1.049,
           "median_r": -1.0,
-          "mean_geometric_r": 6.135,
+          "mean_geometric_r": 6.485,
           "target_hits": 0,
           "mfe_5r": 0,
           "mfe_10r": 0,
@@ -1875,20 +1875,20 @@
         },
         "DESCENDING": {
           "all": {
-            "n": 4,
-            "mean_r": -0.199,
+            "n": 3,
+            "mean_r": 0.068,
             "median_r": -1.0,
-            "mean_geometric_r": 7.459,
+            "mean_geometric_r": 8.697,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
             "max_mfe_r": 4.702
           },
           "train": {
-            "n": 2,
-            "mean_r": 0.603,
-            "median_r": 0.603,
-            "mean_geometric_r": 4.186,
+            "n": 1,
+            "mean_r": 2.205,
+            "median_r": 2.205,
+            "mean_geometric_r": 4.628,
             "target_hits": 0,
             "mfe_5r": 0,
             "mfe_10r": 0,
@@ -2856,7 +2856,7 @@
       "summary": {
         "all": {
           "n": 18,
-          "mean_r": 0.006,
+          "mean_r": 0.005,
           "median_r": -1.0,
           "mean_geometric_r": 5.802,
           "target_hits": 2,
@@ -2876,7 +2876,7 @@
         },
         "oos": {
           "n": 8,
-          "mean_r": 0.661,
+          "mean_r": 0.658,
           "median_r": -1.0,
           "mean_geometric_r": 6.32,
           "target_hits": 1,
@@ -3003,8 +3003,8 @@
         "SYMMETRICAL": {
           "all": {
             "n": 2,
-            "mean_r": 0.347,
-            "median_r": 0.347,
+            "mean_r": 0.336,
+            "median_r": 0.336,
             "mean_geometric_r": 10.472,
             "target_hits": 0,
             "mfe_5r": 0,
@@ -3023,8 +3023,8 @@
           },
           "oos": {
             "n": 1,
-            "mean_r": 1.693,
-            "median_r": 1.693,
+            "mean_r": 1.671,
+            "median_r": 1.671,
             "mean_geometric_r": 9.505,
             "target_hits": 0,
             "mfe_5r": 0,
@@ -6910,27 +6910,6 @@
       "symbol": "VOLVO_B"
     },
     {
-      "date": "2018-01-04",
-      "type": "DESCENDING",
-      "side": "LONG",
-      "geometric_r": 3.743,
-      "realized_r": -1.0,
-      "mfe_r": 2.67,
-      "outcome": "STOP",
-      "compression": 0.602,
-      "r2_high": 0.991,
-      "r2_low": 0.932,
-      "slope_high_atr": -0.1024,
-      "slope_low_atr": -0.0578,
-      "touches_high": 3,
-      "touches_low": 3,
-      "breakout_strength_atr": 0.6805,
-      "trend20_signed": 0.0073,
-      "gap_atr": 0.0865,
-      "atr_pct": 0.01584,
-      "symbol": "ATLAS_A"
-    },
-    {
       "date": "2019-01-04",
       "type": "DESCENDING",
       "side": "LONG",
@@ -9098,7 +9077,7 @@
       "type": "SYMMETRICAL",
       "side": "LONG",
       "geometric_r": 9.505,
-      "realized_r": 1.693,
+      "realized_r": 1.671,
       "mfe_r": 1.877,
       "outcome": "TIMEOUT",
       "compression": 0.093,
@@ -10234,8 +10213,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "151f254dfaee2632e5df8ae62a3a1fb3c495b5230f05931f990cbb8d1a61c6d7",
-      "manifest_bytes": 27685
+      "manifest_sha256": "dd0fbd1fbb6d8da6c0d21d2d5236eeeac48bf5498110e646fc0b5baa4fec9f92",
+      "manifest_bytes": 27661
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {

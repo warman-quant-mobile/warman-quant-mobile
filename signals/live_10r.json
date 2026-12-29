@@ -1,20 +1,18 @@
 {
   "schema_version": 1,
   "status": "NO_10R_PROPOSALS",
-  "generated_at_utc": "2026-12-28T18:08:54.247996+00:00",
+  "generated_at_utc": "2026-12-29T07:47:58.754439+00:00",
   "minimum_net_r": 10,
   "proposals": [],
   "raw_signal_counts": {
     "turtle_55": 0,
     "volatility_contraction": 0,
-    "failed_breakout": 2,
+    "failed_breakout": 1,
     "momentum_ignition": 0,
     "time_series_momentum": 8,
-    "rsi2_reversal": 0
+    "rsi2_reversal": 1
   },
   "excluded": {
-    "OMXS30": "STALE_DAILY_HISTORY",
-    "DAX": "STALE_DAILY_HISTORY",
     "INVESTOR_B": "STALE_DAILY_HISTORY",
     "VOLVO_B": "STALE_DAILY_HISTORY",
     "ATLAS_A": "STALE_DAILY_HISTORY",

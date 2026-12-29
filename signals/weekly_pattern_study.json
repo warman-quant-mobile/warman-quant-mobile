@@ -61,8 +61,8 @@
       },
       "final_test": {
         "n": 9,
-        "mean_r": 0.888,
-        "median_r": 0.157,
+        "mean_r": 0.763,
+        "median_r": -0.803,
         "stops": 4,
         "measured_target_hits": 1,
         "hit_3r_before_stop": 4,
@@ -1393,7 +1393,7 @@
       "r2_low": 0.765,
       "weekly": {
         "risk": 1073.71458,
-        "realized_r": 1.54,
+        "realized_r": 1.375,
         "mfe_r": 4.256,
         "mae_r": 0.417,
         "fixed_r_before_stop": {
@@ -1418,9 +1418,9 @@
       "r2_low": 0.865,
       "weekly": {
         "risk": 8.245283,
-        "realized_r": 0.157,
+        "realized_r": -0.803,
         "mfe_r": 1.922,
-        "mae_r": 0.171,
+        "mae_r": 0.822,
         "fixed_r_before_stop": {
           "3": false,
           "5": false,
@@ -1453,8 +1453,8 @@
     "schema_version": 1,
     "engine": "weekly_pattern_mtf_v2",
     "dataset": {
-      "manifest_sha256": "151f254dfaee2632e5df8ae62a3a1fb3c495b5230f05931f990cbb8d1a61c6d7",
-      "manifest_bytes": 27685
+      "manifest_sha256": "dd0fbd1fbb6d8da6c0d21d2d5236eeeac48bf5498110e646fc0b5baa4fec9f92",
+      "manifest_bytes": 27661
     },
     "model_version": "rules-v2-corrected-2026-09-30",
     "reproducibility": {
