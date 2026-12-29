@@ -1,15 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-29T07:38:52.525506+00:00",
-  "source_manifest_utc": "2026-12-29T07:38:22.095178+00:00",
+  "generated_at_utc": "2026-12-29T15:57:08.902738+00:00",
+  "source_manifest_utc": "2026-12-29T15:56:36.445851+00:00",
   "status": "NO_QUALIFIED_CANDIDATES",
   "candidates": [],
-  "rejected": {
-    "INVESTOR_B": "stale daily bar",
-    "VOLVO_B": "stale daily bar",
-    "ATLAS_A": "stale daily bar",
-    "ABB": "stale daily bar"
-  },
+  "rejected": {},
   "screening_funnel": {
     "eligible": 30,
     "directional_breakouts": 1,

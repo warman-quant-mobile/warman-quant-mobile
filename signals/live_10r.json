@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "NO_10R_PROPOSALS",
-  "generated_at_utc": "2026-12-29T07:47:58.754439+00:00",
+  "generated_at_utc": "2026-12-29T15:57:11.841774+00:00",
   "minimum_net_r": 10,
   "proposals": [],
   "raw_signal_counts": {
@@ -9,14 +9,9 @@
     "volatility_contraction": 0,
     "failed_breakout": 1,
     "momentum_ignition": 0,
-    "time_series_momentum": 8,
+    "time_series_momentum": 11,
     "rsi2_reversal": 1
   },
-  "excluded": {
-    "INVESTOR_B": "STALE_DAILY_HISTORY",
-    "VOLVO_B": "STALE_DAILY_HISTORY",
-    "ATLAS_A": "STALE_DAILY_HISTORY",
-    "ABB": "STALE_DAILY_HISTORY"
-  },
+  "excluded": {},
   "note": "Completed daily bars only. Research sensors and unmapped underlyings cannot become proposals. A proposal remains blocked until a specific Nordnet-KF instrument, executable quote and product economics are verified and net R is recomputed >=10. No broker orders."
 }
