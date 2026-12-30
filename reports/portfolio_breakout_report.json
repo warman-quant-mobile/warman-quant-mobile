@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:13:55.885502+00:00",
+  "generated_at": "2026-12-30T15:04:12.919665+00:00",
   "research_only": true,
   "validated_edge": false,
   "capital": 100000,
@@ -27,10 +27,10 @@
         "mean_net_pct": 0.637,
         "win_rate": 0.296
       },
-      "holdout_portfolio_return": 0.0879,
+      "holdout_portfolio_return": 0.0901,
       "holdout_max_drawdown": 0.2246,
       "holdout_benchmarks_price_only": {
-        "INVESTOR_B": 0.8409,
+        "INVESTOR_B": 0.8405,
         "OMXS30": 0.4221
       },
       "trades": [
@@ -986,11 +986,6 @@
         }
       ],
       "equity": [
-        {
-          "date": "2016-12-29",
-          "equity": 100000.0,
-          "drawdown": 0.0
-        },
         {
           "date": "2016-12-30",
           "equity": 100000.0,
@@ -13548,8 +13543,8 @@
         },
         {
           "date": "2026-12-29",
-          "equity": 90234.12,
-          "drawdown": 0.215311
+          "equity": 90413.11,
+          "drawdown": 0.213755
         }
       ]
     },
@@ -13566,10 +13561,10 @@
         "mean_net_pct": 1.512,
         "win_rate": 0.312
       },
-      "holdout_portfolio_return": 0.1335,
+      "holdout_portfolio_return": 0.194,
       "holdout_max_drawdown": 0.2749,
       "holdout_benchmarks_price_only": {
-        "INVESTOR_B": 0.8409,
+        "INVESTOR_B": 0.8405,
         "OMXS30": 0.4221
       },
       "trades": [
@@ -14045,11 +14040,6 @@
         }
       ],
       "equity": [
-        {
-          "date": "2016-12-29",
-          "equity": 100000.0,
-          "drawdown": 0.0
-        },
         {
           "date": "2016-12-30",
           "equity": 100000.0,
@@ -26607,8 +26597,8 @@
         },
         {
           "date": "2026-12-29",
-          "equity": 217693.14,
-          "drawdown": 0.26076
+          "equity": 229300.84,
+          "drawdown": 0.221342
         }
       ]
     }
