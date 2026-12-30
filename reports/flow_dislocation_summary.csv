@@ -72,7 +72,7 @@ MICROSOFT,breakout,3,102,-0.1045,34,-0.0331,0.963,True
 MICROSOFT,breakout,5,82,0.0621,27,-0.3838,0.773,True
 MICROSOFT,breakout,10,62,0.7965,22,-0.14,0.931,True
 APPLE,relative_reversal,3,4,0.3434,7,2.3257,32.226,False
-APPLE,relative_reversal,5,4,-1.0145,6,5.1813,29.566,False
+APPLE,relative_reversal,5,4,-1.0145,7,4.7572,31.598,False
 APPLE,relative_reversal,10,4,-3.4082,6,6.9391,33.311,False
 APPLE,relative_momentum,3,3,3.6583,4,0.6546,3.612,False
 APPLE,relative_momentum,5,3,4.8906,4,0.4087,1.735,False
