@@ -76,7 +76,7 @@
         "brier": 0.047,
         "top_quartile_n": 15,
         "top_quartile_hit_rate": 0.0667,
-        "top_quartile_mean_realized_r": -1.28,
+        "top_quartile_mean_realized_r": -1.281,
         "top_quartile_median_realized_r": -1.0
       },
       "coefficients": {
@@ -105,8 +105,8 @@
     "schema_version": 1,
     "engine": "pattern_ranker",
     "dataset": {
-      "manifest_sha256": "dd0fbd1fbb6d8da6c0d21d2d5236eeeac48bf5498110e646fc0b5baa4fec9f92",
-      "manifest_bytes": 27661
+      "manifest_sha256": "1a85a7eb7a2aa773812aadd9efc00189a385f9bcfbb203020fb00dd0d9bc834e",
+      "manifest_bytes": 27657
     },
     "model_version": "logit-v1-frozen-2026-09-30",
     "reproducibility": {

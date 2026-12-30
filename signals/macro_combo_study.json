@@ -216,7 +216,7 @@
         "p75_mfe_r": 0.895,
         "p90_mfe_r": 1.446,
         "max_mfe_r": 3.476,
-        "first_event": "2017-12-28",
+        "first_event": "2018-01-22",
         "last_event": "2026-09-09"
       },
       "FADE": {
@@ -226,7 +226,7 @@
         "chronological_split_60_40": {
           "train": {
             "events": 9,
-            "mean_realized_r": -0.156,
+            "mean_realized_r": -0.272,
             "median_realized_r": -1.0,
             "reached_10r_mfe": 0
           },
@@ -241,12 +241,12 @@
         "targets_10r": 0,
         "reached_5r_mfe": 0,
         "reached_10r_mfe": 0,
-        "mean_realized_r": -0.16,
+        "mean_realized_r": -0.225,
         "median_realized_r": -1.0,
-        "p75_mfe_r": 3.212,
-        "p90_mfe_r": 3.838,
+        "p75_mfe_r": 2.951,
+        "p90_mfe_r": 3.516,
         "max_mfe_r": 4.771,
-        "first_event": "2017-12-28",
+        "first_event": "2018-01-22",
         "last_event": "2026-09-09"
       }
     }

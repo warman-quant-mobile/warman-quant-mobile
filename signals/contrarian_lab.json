@@ -1,97 +1,87 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-29T07:39:10.788307+00:00",
+  "generated_at_utc": "2026-12-30T07:11:47.531904+00:00",
   "status": "RESEARCH_ONLY",
   "crash_threshold_pct": -20,
   "results": {
     "GOLD_FUT": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -32.25,
+      "drawdown_pct": -32.98,
       "reclaim": false,
-      "proxy_close": 3603.100098,
-      "invalidation_reference": 3545.837598,
+      "proxy_close": 3564.199951,
+      "invalidation_reference": 3502.16745,
       "former_peak_reference": 5318.399902,
-      "recovery_reference_r_after_proxy_cost": 26.49,
+      "recovery_reference_r_after_proxy_cost": 25.26,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "SILVER_FUT": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -63.89,
+      "drawdown_pct": -64.26,
       "reclaim": false,
-      "proxy_close": 41.553001,
-      "invalidation_reference": 40.793301,
+      "proxy_close": 41.132999,
+      "invalidation_reference": 40.410499,
       "former_peak_reference": 115.080002,
-      "recovery_reference_r_after_proxy_cost": 87.14,
+      "recovery_reference_r_after_proxy_cost": 91.78,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "WTI_FUT": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -29.27,
+      "drawdown_pct": -30.12,
       "reclaim": false,
-      "proxy_close": 79.889999,
-      "invalidation_reference": 77.912998,
+      "proxy_close": 78.93,
+      "invalidation_reference": 77.224253,
       "former_peak_reference": 112.949997,
-      "recovery_reference_r_after_proxy_cost": 15.4,
+      "recovery_reference_r_after_proxy_cost": 18.17,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "BRENT_FUT": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -23.83,
+      "drawdown_pct": -24.49,
       "reclaim": false,
-      "proxy_close": 90.150002,
-      "invalidation_reference": 87.923752,
+      "proxy_close": 89.370003,
+      "invalidation_reference": 87.493504,
       "former_peak_reference": 118.349998,
-      "recovery_reference_r_after_proxy_cost": 11.64,
+      "recovery_reference_r_after_proxy_cost": 14.01,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "VIX": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -57.01,
+      "drawdown_pct": -56.67,
       "reclaim": false,
-      "proxy_close": 15.43,
-      "invalidation_reference": 13.9455,
+      "proxy_close": 15.55,
+      "invalidation_reference": 13.984,
       "former_peak_reference": 35.889999,
-      "recovery_reference_r_after_proxy_cost": 13.48,
+      "recovery_reference_r_after_proxy_cost": 12.72,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "OVX": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -69.01,
+      "drawdown_pct": -68.17,
       "reclaim": false,
-      "proxy_close": 37.470001,
-      "invalidation_reference": 36.242751,
+      "proxy_close": 38.48,
+      "invalidation_reference": 35.79325,
       "former_peak_reference": 120.910004,
-      "recovery_reference_r_after_proxy_cost": 64.02,
+      "recovery_reference_r_after_proxy_cost": 29.8,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "GVZ": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -42.09,
+      "drawdown_pct": -41.33,
       "reclaim": false,
-      "proxy_close": 26.65,
-      "invalidation_reference": 25.37975,
+      "proxy_close": 27.0,
+      "invalidation_reference": 25.97825,
       "former_peak_reference": 46.02,
-      "recovery_reference_r_after_proxy_cost": 14.59,
+      "recovery_reference_r_after_proxy_cost": 17.63,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "NVIDIA": {
       "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -40.71,
+      "drawdown_pct": -41.44,
       "reclaim": false,
-      "proxy_close": 141.850006,
-      "invalidation_reference": 134.081757,
+      "proxy_close": 140.110001,
+      "invalidation_reference": 135.771003,
       "former_peak_reference": 239.240005,
-      "recovery_reference_r_after_proxy_cost": 12.06,
-      "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
-    },
-    "TESLA": {
-      "stage": "CRASH_ONLY_NO_ENTRY",
-      "drawdown_pct": -20.51,
-      "reclaim": false,
-      "proxy_close": 385.829987,
-      "invalidation_reference": 371.644498,
-      "former_peak_reference": 485.399994,
-      "recovery_reference_r_after_proxy_cost": 6.61,
+      "recovery_reference_r_after_proxy_cost": 21.4,
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     },
     "BITCOIN": {
@@ -125,11 +115,6 @@
       "note": "Historical peak is NOT a forecast; require independent thesis, confirmation and actual product checks."
     }
   },
-  "rejected": {
-    "INVESTOR_B": "stale/short history",
-    "VOLVO_B": "stale/short history",
-    "ATLAS_A": "stale/short history",
-    "ABB": "stale/short history"
-  },
+  "rejected": {},
   "warning": "No executable signals. Reclaim is only a research condition. Crash regime, peak recovery and 10R must be independently validated."
 }
