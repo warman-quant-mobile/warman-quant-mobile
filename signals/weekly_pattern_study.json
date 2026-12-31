@@ -1453,8 +1453,8 @@
     "schema_version": 1,
     "engine": "weekly_pattern_mtf_v2",
     "dataset": {
-      "manifest_sha256": "1a85a7eb7a2aa773812aadd9efc00189a385f9bcfbb203020fb00dd0d9bc834e",
-      "manifest_bytes": 27657
+      "manifest_sha256": "3e7860c50a56db2e2d4ec01e683ad402477bdff223cd07abf81500f82556b96b",
+      "manifest_bytes": 27744
     },
     "model_version": "rules-v2-corrected-2026-09-30",
     "reproducibility": {

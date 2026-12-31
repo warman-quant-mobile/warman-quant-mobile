@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T22:26:59.599307+00:00",
+  "generated_at_utc": "2026-12-31T07:15:35.521438+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
     "daily_return_abs_pct": 5,
     "daily_range_atr": 2.5
   },
-  "observations": {},
+  "observations": {
+    "VIX": {
+      "session_date": "2026-12-30",
+      "events": [
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 8.17,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    }
+  },
   "rejected": {},
   "warning": "Research diagnostics only; no 10R qualification, product check, or order. Market-specific gap thresholds require out-of-sample validation."
 }
