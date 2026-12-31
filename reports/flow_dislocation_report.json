@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:38:23.920033+00:00",
+  "generated_at": "2026-12-31T10:46:26.490418+00:00",
   "research_only": true,
   "validated_edge": false,
   "roundtrip_cost_bps": 20,
@@ -664,10 +664,10 @@
       "family": "breakout",
       "hold_sessions": 5,
       "train": {
-        "n": 69,
-        "mean_net_pct": -0.2552,
-        "profit_factor": 0.819,
-        "win_rate": 0.478
+        "n": 70,
+        "mean_net_pct": -0.2469,
+        "profit_factor": 0.822,
+        "win_rate": 0.486
       },
       "holdout": {
         "n": 24,

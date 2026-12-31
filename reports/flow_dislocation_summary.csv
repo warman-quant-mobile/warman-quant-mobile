@@ -33,7 +33,7 @@ ATLAS_A,weekly_close_reversal,3,22,-0.3394,13,0.6486,1.424,False
 ATLAS_A,weekly_close_reversal,5,22,0.7181,13,0.622,1.371,False
 ATLAS_A,weekly_close_reversal,10,20,-0.24,11,-1.1898,0.705,False
 ATLAS_A,breakout,3,80,0.0129,27,-0.2519,0.727,True
-ATLAS_A,breakout,5,69,-0.2552,24,-0.1452,0.869,True
+ATLAS_A,breakout,5,70,-0.2469,24,-0.1452,0.869,True
 ATLAS_A,breakout,10,53,0.3335,20,0.1061,1.073,True
 ABB,relative_reversal,3,1,0.0472,5,-0.9818,0.607,False
 ABB,relative_reversal,5,1,-0.4119,5,-1.2856,0.525,False
