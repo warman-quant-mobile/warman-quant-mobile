@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_WARNING_ONLY",
-  "generated_at_utc": "2026-12-31T07:21:11.329576+00:00",
+  "generated_at_utc": "2026-12-31T15:42:43.573230+00:00",
   "level": "NORMAL",
   "stress_score": 0,
   "cross_asset_tail_count": 0,
@@ -88,13 +88,13 @@
       "dd20": -0.00819
     },
     "BITCOIN": {
-      "ret1": -0.01903,
+      "ret1": 0.03966,
       "gap": 0.0,
-      "tail_rank": 0.676,
-      "rv_rank": 0.856,
-      "prior_rv_rank": 0.8936,
-      "atr_move": 0.40042,
-      "dd20": -0.04734
+      "tail_rank": 0.896,
+      "rv_rank": 0.7928,
+      "prior_rv_rank": 0.856,
+      "atr_move": 0.86845,
+      "dd20": 0.00165
     },
     "VIX": {
       "ret1": 0.08167,
