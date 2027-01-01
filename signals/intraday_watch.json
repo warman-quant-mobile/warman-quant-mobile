@@ -1,17 +1,7 @@
 {
   "status": "RESEARCH_WATCH_ONLY",
-  "generated_at_utc": "2026-12-31T22:10:18.263074+00:00",
+  "generated_at_utc": "2027-01-01T07:44:13.884601+00:00",
   "observations": [
-    {
-      "symbol": "USDSEK",
-      "bar_start_utc": "2026-12-31T21:00:00+00:00",
-      "events": [
-        "FAILED_HIGH_20H"
-      ],
-      "gap_pct": -0.0,
-      "hourly_move_pct": -0.1,
-      "status": "INTRADAY_WATCH_NOT_ORDER"
-    },
     {
       "symbol": "TESLA",
       "bar_start_utc": "2026-12-31T20:30:00+00:00",

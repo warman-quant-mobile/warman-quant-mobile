@@ -2856,7 +2856,7 @@
       "summary": {
         "all": {
           "n": 18,
-          "mean_r": -0.011,
+          "mean_r": -0.025,
           "median_r": -1.0,
           "mean_geometric_r": 5.802,
           "target_hits": 2,
@@ -2876,7 +2876,7 @@
         },
         "oos": {
           "n": 8,
-          "mean_r": 0.622,
+          "mean_r": 0.592,
           "median_r": -1.0,
           "mean_geometric_r": 6.32,
           "target_hits": 1,
@@ -3003,8 +3003,8 @@
         "SYMMETRICAL": {
           "all": {
             "n": 2,
-            "mean_r": 0.19,
-            "median_r": 0.19,
+            "mean_r": 0.07,
+            "median_r": 0.07,
             "mean_geometric_r": 10.472,
             "target_hits": 0,
             "mfe_5r": 0,
@@ -3023,8 +3023,8 @@
           },
           "oos": {
             "n": 1,
-            "mean_r": 1.38,
-            "median_r": 1.38,
+            "mean_r": 1.139,
+            "median_r": 1.139,
             "mean_geometric_r": 9.505,
             "target_hits": 0,
             "mfe_5r": 0,
@@ -9077,7 +9077,7 @@
       "type": "SYMMETRICAL",
       "side": "LONG",
       "geometric_r": 9.505,
-      "realized_r": 1.38,
+      "realized_r": 1.139,
       "mfe_r": 1.877,
       "outcome": "TIMEOUT",
       "compression": 0.093,
@@ -10213,8 +10213,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "3e7860c50a56db2e2d4ec01e683ad402477bdff223cd07abf81500f82556b96b",
-      "manifest_bytes": 27744
+      "manifest_sha256": "5bd763ec99b6fb1d3dfb6e969f52bfcce4a3371ce942223d44028a16991b22f9",
+      "manifest_bytes": 27682
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {

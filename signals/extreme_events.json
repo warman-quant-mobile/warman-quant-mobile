@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-31T22:10:16.978924+00:00",
+  "generated_at_utc": "2027-01-01T07:35:35.502941+00:00",
   "status": "RESEARCH_ONLY",
   "parameters": {
     "gap_abs_pct": 3,
@@ -8,14 +8,80 @@
     "daily_range_atr": 2.5
   },
   "observations": {
-    "VIX": {
-      "session_date": "2026-12-30",
+    "SILVER_FUT": {
+      "session_date": "2026-12-31",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "UP",
+          "magnitude_pct": 4.83,
+          "subtype": "GAP_CONTINUATION_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        },
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 5.38,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "WTI_FUT": {
+      "session_date": "2026-12-31",
       "events": [
         {
           "type": "EXTREME_DAILY_RETURN",
           "direction": "UP",
-          "magnitude_pct": 8.17,
+          "magnitude_pct": 5.91,
           "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "VIX": {
+      "session_date": "2026-12-31",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "UP",
+          "magnitude_pct": 4.76,
+          "subtype": "GAP_CONTINUATION_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        },
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 5.17,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "OVX": {
+      "session_date": "2026-12-31",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "UP",
+          "magnitude_pct": 8.11,
+          "subtype": "GAP_CONTINUATION_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
+        },
+        {
+          "type": "EXTREME_DAILY_RETURN",
+          "direction": "UP",
+          "magnitude_pct": 12.55,
+          "note": "Magnitude alone is not an entry signal."
+        }
+      ]
+    },
+    "GVZ": {
+      "session_date": "2026-12-31",
+      "events": [
+        {
+          "type": "GAP",
+          "direction": "UP",
+          "magnitude_pct": 3.35,
+          "subtype": "GAP_CONTINUATION_WATCH",
+          "note": "Requires independently verified catalyst and actual bid/ask; never infer earnings from price."
         }
       ]
     }

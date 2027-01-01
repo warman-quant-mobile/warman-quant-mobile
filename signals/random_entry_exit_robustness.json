@@ -27,173 +27,173 @@
     "stop_atr": 1.5,
     "horizon": 120
   },
-  "final_test_start": "2024-10-25",
+  "final_test_start": "2024-10-28",
   "robustness": {
     "20": {
       "trail20": {
-        "n": 3194,
-        "pooled_mean_r": 0.169,
+        "n": 3195,
+        "pooled_mean_r": 0.168,
         "seed_mean_r": [
-          0.076,
-          0.574,
+          0.173,
+          0.488,
           0.11,
           0.338,
-          0.096,
-          0.173,
-          0.05,
-          0.031,
+          0.093,
+          0.166,
+          0.047,
+          0.018,
           0.332,
           -0.09
         ],
         "positive_seeds": 9,
         "min_seed": -0.09,
-        "max_seed": 0.574
+        "max_seed": 0.488
       },
       "be2_trail20": {
-        "n": 3194,
-        "pooled_mean_r": 0.147,
+        "n": 3195,
+        "pooled_mean_r": 0.145,
         "seed_mean_r": [
-          0.029,
-          0.475,
+          0.125,
+          0.394,
           0.1,
           0.334,
-          0.063,
-          0.185,
-          0.072,
-          -0.038,
+          0.059,
+          0.178,
+          0.069,
+          -0.058,
           0.325,
           -0.076
         ],
         "positive_seeds": 8,
         "min_seed": -0.076,
-        "max_seed": 0.475
+        "max_seed": 0.394
       }
     },
     "50": {
       "trail20": {
-        "n": 3194,
-        "pooled_mean_r": 0.075,
+        "n": 3195,
+        "pooled_mean_r": 0.073,
         "seed_mean_r": [
-          -0.009,
-          0.438,
+          0.075,
+          0.363,
           0.018,
           0.227,
-          0.011,
-          0.082,
-          -0.034,
-          -0.046,
+          0.007,
+          0.075,
+          -0.037,
+          -0.058,
           0.22,
           -0.157
         ],
-        "positive_seeds": 6,
+        "positive_seeds": 7,
         "min_seed": -0.157,
-        "max_seed": 0.438
+        "max_seed": 0.363
       },
       "be2_trail20": {
-        "n": 3194,
-        "pooled_mean_r": 0.051,
+        "n": 3195,
+        "pooled_mean_r": 0.049,
         "seed_mean_r": [
-          -0.047,
-          0.343,
+          0.037,
+          0.272,
           -0.003,
           0.224,
-          -0.014,
-          0.088,
-          -0.023,
-          -0.115,
+          -0.019,
+          0.081,
+          -0.026,
+          -0.133,
           0.217,
           -0.156
         ],
-        "positive_seeds": 4,
+        "positive_seeds": 5,
         "min_seed": -0.156,
-        "max_seed": 0.343
+        "max_seed": 0.272
       }
     },
     "100": {
       "trail20": {
-        "n": 3194,
-        "pooled_mean_r": -0.049,
+        "n": 3195,
+        "pooled_mean_r": -0.051,
         "seed_mean_r": [
-          -0.122,
-          0.262,
+          -0.052,
+          0.199,
           -0.104,
           0.082,
-          -0.101,
-          -0.04,
-          -0.144,
-          -0.149,
+          -0.107,
+          -0.046,
+          -0.147,
+          -0.16,
           0.073,
           -0.248
         ],
         "positive_seeds": 3,
         "min_seed": -0.248,
-        "max_seed": 0.262
+        "max_seed": 0.199
       },
       "be2_trail20": {
-        "n": 3194,
-        "pooled_mean_r": -0.072,
+        "n": 3195,
+        "pooled_mean_r": -0.074,
         "seed_mean_r": [
-          -0.136,
-          0.177,
+          -0.066,
+          0.117,
           -0.114,
           0.072,
-          -0.129,
-          -0.038,
-          -0.144,
-          -0.222,
+          -0.135,
+          -0.044,
+          -0.147,
+          -0.238,
           0.071,
           -0.254
         ],
         "positive_seeds": 3,
         "min_seed": -0.254,
-        "max_seed": 0.177
+        "max_seed": 0.117
       }
     }
   },
   "side_attribution_20bps": {
     "trail20": {
-      "LONG": 0.713,
-      "SHORT": -0.393
+      "LONG": 0.709,
+      "SHORT": -0.392
     },
     "be2_trail20": {
-      "LONG": 0.668,
-      "SHORT": -0.391
+      "LONG": 0.663,
+      "SHORT": -0.39
     }
   },
   "symbol_attribution_20bps": {
     "trail20": {
-      "SP500": -0.182,
-      "GOLD_FUT": 1.203,
-      "SILVER_FUT": 2.684,
-      "WTI_FUT": 0.112,
+      "SP500": -0.185,
+      "GOLD_FUT": 1.068,
+      "SILVER_FUT": 2.841,
+      "WTI_FUT": 0.111,
       "BRENT_FUT": 0.011,
-      "INVESTOR_B": -0.22,
-      "VOLVO_B": 0.264,
-      "ATLAS_A": -0.271,
-      "ABB": -0.119,
-      "NVIDIA": -0.009,
+      "INVESTOR_B": -0.244,
+      "VOLVO_B": 0.263,
+      "ATLAS_A": -0.275,
+      "ABB": -0.113,
+      "NVIDIA": -0.013,
       "MICROSOFT": 0.047,
       "APPLE": -0.281,
       "TESLA": 0.131,
-      "AMAZON": -0.417,
-      "META": -0.444
+      "AMAZON": -0.419,
+      "META": -0.437
     },
     "be2_trail20": {
-      "SP500": -0.151,
-      "GOLD_FUT": 1.159,
-      "SILVER_FUT": 2.354,
-      "WTI_FUT": 0.125,
+      "SP500": -0.155,
+      "GOLD_FUT": 1.024,
+      "SILVER_FUT": 2.508,
+      "WTI_FUT": 0.124,
       "BRENT_FUT": 0.03,
-      "INVESTOR_B": -0.231,
+      "INVESTOR_B": -0.259,
       "VOLVO_B": 0.258,
-      "ATLAS_A": -0.258,
-      "ABB": -0.061,
-      "NVIDIA": 0.022,
+      "ATLAS_A": -0.262,
+      "ABB": -0.057,
+      "NVIDIA": 0.018,
       "MICROSOFT": 0.03,
       "APPLE": -0.259,
       "TESLA": 0.023,
-      "AMAZON": -0.437,
-      "META": -0.424
+      "AMAZON": -0.44,
+      "META": -0.416
     }
   },
   "note": "Falsification pass only. Parameters frozen before inspection. No execution or candidate promotion.",
@@ -201,8 +201,8 @@
     "schema_version": 1,
     "engine": "random_entry_exit_robustness",
     "dataset": {
-      "manifest_sha256": "3e7860c50a56db2e2d4ec01e683ad402477bdff223cd07abf81500f82556b96b",
-      "manifest_bytes": 27744
+      "manifest_sha256": "5bd763ec99b6fb1d3dfb6e969f52bfcce4a3371ce942223d44028a16991b22f9",
+      "manifest_bytes": 27682
     },
     "model_version": "robustness-v1-frozen-2026-09-30",
     "reproducibility": {
