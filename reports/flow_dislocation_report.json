@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:42:01.011612+00:00",
+  "generated_at": "2027-01-01T00:28:53.987897+00:00",
   "research_only": true,
   "validated_edge": false,
   "roundtrip_cost_bps": 20,
@@ -1791,10 +1791,10 @@
         "win_rate": 0.476
       },
       "holdout": {
-        "n": 33,
-        "mean_net_pct": 0.7431,
-        "profit_factor": 1.726,
-        "win_rate": 0.576
+        "n": 32,
+        "mean_net_pct": 0.9004,
+        "profit_factor": 1.977,
+        "win_rate": 0.594
       },
       "sufficient_sample": true
     },
