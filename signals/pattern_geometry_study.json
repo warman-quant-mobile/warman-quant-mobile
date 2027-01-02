@@ -10213,8 +10213,8 @@
     "schema_version": 1,
     "engine": "pattern_geometry_v2",
     "dataset": {
-      "manifest_sha256": "5bd763ec99b6fb1d3dfb6e969f52bfcce4a3371ce942223d44028a16991b22f9",
-      "manifest_bytes": 27682
+      "manifest_sha256": "ce198c12e1e71af85280c1d6e740ccaa73ee461ae263faaa0c5c66a73ab03192",
+      "manifest_bytes": 27685
     },
     "model_version": "rules-v2-frozen-2026-09-30",
     "reproducibility": {
